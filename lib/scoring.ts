@@ -1,4 +1,5 @@
 import { DOMAIN_IDS, type DomainId } from "./domains";
+import type { Miss } from "./miss";
 
 /**
  * Confidence levels for the chosen answer. "Just guessing" means chance for
@@ -32,6 +33,8 @@ export interface AnswerRecord {
   optionCount: number;
   correct: boolean;
   confidence: ConfidenceLevel;
+  /** How far off the pick was (lib/miss.ts). Optional: older callers and tests leave it out. */
+  miss?: Miss;
 }
 
 export interface LevelStat {
@@ -54,6 +57,25 @@ export interface Summary {
   brier: number;
   domains: Record<DomainId, LevelStat>;
   levels: [LevelStat, LevelStat, LevelStat, LevelStat];
+  /** Miss size (issue #18). Absent in results decoded from v1 share links. */
+  miss?: MissSummary;
+}
+
+/**
+ * Miss size over the wrong answers that sit on a scale (see lib/miss.ts).
+ * Misses on unordered comparisons have no distance and are not counted here.
+ */
+export interface MissSummary {
+  /** Wrong answers with a measurable distance. */
+  scored: number;
+  close: number;
+  off: number;
+  far: number;
+  /** Sum of normalised distances (each 0–1); divide by `scored` for the mean. */
+  distance: number;
+  /** Misses that were above / below the answer, where the scale has numbers. */
+  high: number;
+  low: number;
 }
 
 export function summarize(answers: readonly AnswerRecord[]): Summary {
@@ -68,6 +90,7 @@ export function summarize(answers: readonly AnswerRecord[]): Summary {
   let chimp = 0;
   let stated = 0;
   let brier = 0;
+  const miss: MissSummary = { scored: 0, close: 0, off: 0, far: 0, distance: 0, high: 0, low: 0 };
   for (const a of answers) {
     const hit = a.correct ? 1 : 0;
     correct += hit;
@@ -79,6 +102,13 @@ export function summarize(answers: readonly AnswerRecord[]): Summary {
     d.hits += hit;
     levels[a.confidence].n++;
     levels[a.confidence].hits += hit;
+    const m = a.miss;
+    if (!a.correct && m && (m.label === "close" || m.label === "off" || m.label === "far")) {
+      miss.scored++;
+      miss[m.label]++;
+      miss.distance += m.distance ?? 0;
+      if (m.direction) miss[m.direction]++;
+    }
   }
   const total = answers.length;
   return {
@@ -89,6 +119,7 @@ export function summarize(answers: readonly AnswerRecord[]): Summary {
     brier: total ? brier / total : 0,
     domains,
     levels,
+    miss,
   };
 }
 
@@ -107,3 +138,24 @@ export function calibrationVerdict(points: number): string {
 }
 
 export const pct = (x: number) => `${Math.round(x * 100)}%`;
+
+/** Mean normalised miss distance (0–1), or null when no miss had a scale. */
+export const meanMissDistance = (m: MissSummary) => (m.scored ? m.distance / m.scored : null);
+
+/** A one-line verdict on miss size, or null when there is nothing to judge. */
+export function missVerdict(m: MissSummary): string | null {
+  if (!m.scored) return null;
+  const far = m.far / m.scored;
+  const mean = m.distance / m.scored;
+  if (far >= 0.5) return "Way off the mark";
+  if (far <= 0.2 && m.close / m.scored >= 0.5 && mean < 0.5) return "Near misses";
+  return "Some near, some far";
+}
+
+/** Which way the misses leaned, or null without enough directional misses. */
+export function missLean(m: Pick<MissSummary, "high" | "low">): "high" | "low" | "even" | null {
+  if (m.high + m.low < 2) return null;
+  if (m.high >= 2 * m.low && m.high - m.low >= 2) return "high";
+  if (m.low >= 2 * m.high && m.low - m.high >= 2) return "low";
+  return "even";
+}

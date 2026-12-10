@@ -87,14 +87,24 @@ between countries and cultures are a core part of the test (see
   report overconfidence (average stated confidence minus accuracy) and the
   Brier score (the mean squared gap between your confidence and the outcome;
   lower is better).
+- **How far off**: a wrong answer is not just wrong. When the options sit on
+  a scale (a share, a multiple, a change, a count), a miss is measured by how
+  many options lie between your pick and the answer, scaled so the far end of
+  the scale counts as 100%. One option away is *close*, three quarters of the
+  scale or more is *far off*, and anything 10 times too high or too low is
+  always far off. Where the options are numbers we also say which way you
+  missed and by how much ("about 5x too high", "about 20 points too low").
+  Either-or questions with no scale ("which is larger?") have no distance.
 - **Tests** of 20, 50 or 100 questions give each of the 11 domains an equal
   share. When the length doesn't divide evenly, the leftover places go first
   to the three sensitive pillar domains (men & women, populations & groups,
   countries & cultures), then to other domains at random. The questions are
   then shuffled.
 
-Nothing is stored. Scoring runs in your browser, and a shared result link
-contains only the summary numbers.
+Nothing is stored on a server. Scoring runs in your browser, and a shared
+result link contains only the summary numbers. Your past games are kept in
+your own browser's storage so you can look back at them; they never leave
+your device, and you can clear them at any time.
 
 ## Running a new batch
 
