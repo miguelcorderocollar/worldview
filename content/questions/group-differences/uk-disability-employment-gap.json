@@ -1,0 +1,55 @@
+{
+  "id": "uk-disability-employment-gap",
+  "domain": "group-differences",
+  "tags": [
+    "disability",
+    "employment",
+    "united-kingdom"
+  ],
+  "type": "comparison",
+  "prompt": "Among people aged 16 to 64 in the UK in April to June 2026, how far apart were the employment rates of people with and without a disability?",
+  "options": [
+    "About 10 percentage points",
+    "About 30 percentage points",
+    "About 55 percentage points"
+  ],
+  "answer": 1,
+  "figure": "29.4 percentage points in April to June 2026 (53% of disabled people and 82.4% of non-disabled people aged 16 to 64 were in employment).",
+  "figure_year": 2026,
+  "explanation": "The employment rate was 53% for disabled people and 82.4% for non-disabled people, a gap of 29.4 percentage points. Treating the rates as nearly equal understates the gap, while assuming very few disabled people were in work overlooks how many were employed. These rates describe the groups as a whole.",
+  "misconception": {
+    "belief": "The employment rates of working-age disabled and non-disabled people differ only slightly in the UK (an argued misconception).",
+    "direction": "underestimate",
+    "opposite": "Overstating the gap by assuming that very few working-age disabled people are employed."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "The employment of disabled people 2026",
+      "publisher": "UK Department for Work and Pensions",
+      "kind": "national-statistics",
+      "url": "https://www.gov.uk/government/statistics/the-employment-of-disabled-people-2026/the-employment-of-disabled-people-2026",
+      "excerpt": "the disability employment rate was 53%, compared to 82.4% for non-disabled people. […] The disability employment gap was 29.4 percentage points",
+      "locator": "Section 2, Main Points, and figures 2, 3 and 11. UK Labour Force Survey, ages 16 to 64, April to June 2026, conventional gap (difference in percentage points). Age-standardised gap: 29.2 points. Section 5 reports lower employment rates for disabled people across age groups and across both sexes. The Disability subsection under What you need to know gives the Government Statistical Service harmonised definition.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "The employment of disabled people: background information and methodology",
+      "publisher": "UK Department for Work and Pensions",
+      "kind": "national-statistics",
+      "url": "https://www.gov.uk/government/publications/the-employment-of-disabled-people-background-information-and-methodology/the-employment-of-disabled-people-background-information-and-methodology",
+      "excerpt": "In 2024 to 2025 the FRS was higher (27.5 percentage points) compared with the APS (26.8 percentage points).",
+      "locator": "Comparison of the Family Resources Survey (FRS) and Annual Population Survey (APS) disability employment gaps. Both alternative surveys give a gap near 30 percentage points.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "draft",
+  "pipeline": {
+    "batch": "2026-12-grow"
+  }
+}

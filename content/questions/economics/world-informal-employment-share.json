@@ -1,0 +1,63 @@
+{
+  "id": "world-informal-employment-share",
+  "domain": "economics",
+  "tags": [
+    "employment",
+    "informal-economy"
+  ],
+  "type": "level",
+  "prompt": "In 2025, about what share of employed people worldwide were in informal employment?",
+  "options": [
+    "About 20%",
+    "About 40%",
+    "About 60%",
+    "About 80%"
+  ],
+  "answer": 2,
+  "figure": "57.9% of employed people worldwide were in informal employment in 2025 (ILO estimate).",
+  "figure_year": 2025,
+  "explanation": "The ILO estimated that 57.9% of employed people worldwide worked informally in 2025. Informal employment can include workers in unregistered businesses as well as employees without standard job protections in formal businesses. The share varies widely across regions.",
+  "misconception": {
+    "belief": "Informal employment accounts for only a small minority of workers worldwide (an argued misconception).",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "The Sustainable Development Goals Extended Report 2026: Goal 8",
+      "publisher": "International Labour Organization, compiled by the UN Statistics Division",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/report/2026/extended-report/Extended-Report-2026_Goal-8.pdf#page=5",
+      "excerpt": "In 2025, 57.9 per cent of the global employed population was in informal employment,",
+      "locator": "PDF page 5, indicator 8.3.1, first paragraph. The report gives 57.4% for 2015 and describes the large regional differences on the same page.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Progress towards the Sustainable Development Goals: Statistical Annex, E/2026/73",
+      "publisher": "United Nations Statistics Division",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/files/report/2026/E_2026_73_Statistical_Annex_I_and_II.pdf#page=128",
+      "excerpt": "World 57.4 54.8 59.1 57.9 55.9 59.2",
+      "locator": "PDF page 128, indicator 8.3.1, World row. Columns are 2015 total, female, male, followed by 2025 total, female, male, as percentages. About 60% is closest for both sexes worldwide in both years. Some regions have much lower rates.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "SDG indicator metadata: Indicator 8.3.1",
+      "publisher": "International Labour Organization",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-08-03-01.pdf#page=2",
+      "excerpt": "Employees holding informal jobs, whether employed by formal sector enterprises, informal sector enterprises, or as paid domestic workers by households",
+      "locator": "PDF page 2, section 2.a, definitions. The same section describes enterprise registration and job protections.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "draft",
+  "pipeline": {
+    "batch": "2026-12-grow"
+  }
+}
