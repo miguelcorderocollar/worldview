@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { DOMAINS } from "@/lib/domains";
 import { accuracy, calibrationVerdict, overconfidence, pct } from "@/lib/scoring";
@@ -12,7 +14,19 @@ export function generateStaticParams() {
   return [{ code: SAMPLE_CODE }];
 }
 
-const C = { bg: "#faf9f6", ink: "#1a1c1e", muted: "#565c63", line: "#e2ded6", sunk: "#ece9e2", accent: "#1f4e79", chimp: "#8a5a12" };
+// Geist Regular + Bold (OFL, assets/fonts): the default OG font has no bold
+// weight, so fontWeight 700 would otherwise render regular.
+const fontDir = join(process.cwd(), "assets", "fonts");
+const [regular, bold] = await Promise.all([readFile(join(fontDir, "Geist-Regular.ttf")), readFile(join(fontDir, "Geist-Bold.ttf"))]);
+const options = {
+  ...size,
+  fonts: [
+    { name: "Geist", data: regular, weight: 400 as const, style: "normal" as const },
+    { name: "Geist", data: bold, weight: 700 as const, style: "normal" as const },
+  ],
+};
+
+const C = { bg: "#faf9f6", ink: "#1a1c1e", muted: "#565c63", line: "#e2ded6", sunk: "#d9d4ca", accent: "#1f4e79", chimp: "#8a5a12" };
 
 export default async function Image({ params }: { params: Promise<{ code: string }> }) {
   const { code } = await params;
@@ -21,12 +35,12 @@ export default async function Image({ params }: { params: Promise<{ code: string
   if (!s) {
     return new ImageResponse(
       (
-        <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 80, background: C.bg, color: C.ink }}>
+        <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center", padding: 80, background: C.bg, color: C.ink, fontFamily: "Geist" }}>
           <div style={{ fontSize: 40, color: C.muted }}>Worldview</div>
           <div style={{ fontSize: 76, fontWeight: 700, marginTop: 16 }}>How accurate is your mental model of the world?</div>
         </div>
       ),
-      size,
+      options,
     );
   }
 
@@ -37,7 +51,7 @@ export default async function Image({ params }: { params: Promise<{ code: string
 
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", padding: "64px 80px", background: C.bg, color: C.ink }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", padding: "64px 80px", background: C.bg, color: C.ink, fontFamily: "Geist" }}>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 30, color: C.muted }}>
           <span style={{ color: C.ink, fontWeight: 700 }}>Worldview</span>
           <span>How accurate is your picture of the world?</span>
@@ -77,6 +91,6 @@ export default async function Image({ params }: { params: Promise<{ code: string
         <div style={{ display: "flex", marginTop: 8, fontSize: 20, color: C.muted }}>{`Share right in each of the ${domains.length} domains`}</div>
       </div>
     ),
-    size,
+    options,
   );
 }

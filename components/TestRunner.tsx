@@ -40,6 +40,9 @@ function load(slug: string, bankStamp: string, byId: Map<string, ClientQuestion>
     if (!raw) return null;
     const r = JSON.parse(raw) as Run;
     if (r.v !== 1 || r.bank !== bankStamp || !r.ids.every((id) => byId.has(id))) return null;
+    // Only an unfinished test survives a reload; opening a length again after
+    // finishing it draws a fresh test.
+    if (r.done) return null;
     if (r.answers.length > r.ids.length || r.index >= r.ids.length) return null;
     return r;
   } catch {
@@ -103,6 +106,7 @@ function QuestionStep({ run, setRun, q }: { run: Run; setRun: (r: Run) => void; 
   const revealRef = useRef<HTMLDivElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const confRef = useRef<HTMLDivElement>(null);
+  const confHeadingRef = useRef<HTMLHeadingElement>(null);
   const total = run.ids.length;
   const answered = run.answers[run.index];
   const isLast = run.index === total - 1;
@@ -146,7 +150,12 @@ function QuestionStep({ run, setRun, q }: { run: Run; setRun: (r: Run) => void; 
       const r = el.getBoundingClientRect();
       if (r.bottom > window.innerHeight) el.scrollIntoView({ block: r.height > window.innerHeight * 0.8 ? "start" : "end", behavior: smooth ? "smooth" : "auto" });
     };
-    if (run.phase === "confidence") into(confRef.current);
+    if (run.phase === "confidence") {
+      // Tell keyboard and screen reader users the next step: focus the
+      // "How sure are you?" heading; Tab then reaches the four levels.
+      confHeadingRef.current?.focus({ preventScroll: true });
+      into(confRef.current);
+    }
     if (run.phase === "reveal") {
       nextRef.current?.focus({ preventScroll: true });
       into(revealRef.current);
@@ -229,7 +238,7 @@ function QuestionStep({ run, setRun, q }: { run: Run; setRun: (r: Run) => void; 
 
       {run.phase === "confidence" && (
         <div ref={confRef} className="animate-rise flex flex-col gap-3" role="group" aria-labelledby="conf-h">
-          <h2 id="conf-h" className="font-medium">
+          <h2 id="conf-h" ref={confHeadingRef} tabIndex={-1} className="font-medium outline-none">
             How sure are you?
             <span className="kbd-hint ml-2 text-sm font-normal text-muted">keys 1–4 · Esc to change answer</span>
           </h2>

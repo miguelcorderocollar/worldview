@@ -9,6 +9,7 @@
   --bg: #faf9f6;
   --surface: #ffffff;
   --sunk: #f1efea;
+  --track: #d9d4ca;
   --ink: #1a1c1e;
   --muted: #565c63;
   --line: #e2ded6;
@@ -28,6 +29,7 @@
     --bg: #121416;
     --surface: #1a1d20;
     --sunk: #22262a;
+    --track: #363b41;
     --ink: #ecebe7;
     --muted: #a3a9b0;
     --line: #30353a;
@@ -47,6 +49,7 @@
   --color-bg: var(--bg);
   --color-surface: var(--surface);
   --color-sunk: var(--sunk);
+  --color-track: var(--track);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-line: var(--line);

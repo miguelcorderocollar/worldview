@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { SummaryView } from "@/components/SummaryView";
 import { accuracy, pct } from "@/lib/scoring";
-import { decodeSummary, shareText } from "@/lib/share-code";
+import { decodeSummary } from "@/lib/share-code";
 import { SAMPLE_CODE } from "./sample";
 
 // Result links are decoded from the URL; one sample is prerendered at build
@@ -59,7 +59,9 @@ async function Result({ params }: { params: PageProps<"/r/[code]">["params"] }) 
       <header className="flex flex-col gap-2">
         <p className="text-sm text-muted">A shared Worldview result · {s.total} questions</p>
         <h1 className="font-serif text-3xl font-semibold sm:text-4xl">How accurate is their picture of the world?</h1>
-        <p className="sr-only">{shareText(s)}</p>
+        <p className="sr-only">
+          Score: {s.correct} of {s.total}. Random guessing would expect {s.chimp.toFixed(1)}.
+        </p>
       </header>
       <SummaryView summary={s} you={false} />
       <aside className="flex flex-col items-start gap-4 rounded-xl border border-line bg-surface p-6">

@@ -74,7 +74,7 @@ export function SummaryView({ summary, you = true, guessStated }: { summary: Sum
 function ScoreBar({ acc, chimp }: { acc: number; chimp: number }) {
   return (
     <div className="flex flex-col gap-1.5" aria-hidden="true">
-      <div className="relative h-3 rounded-full bg-sunk">
+      <div className="relative h-3 rounded-full bg-track">
         <div className="h-3 rounded-full bg-accent" style={{ width: `${acc * 100}%` }} />
         <div className="absolute -top-1 h-5 w-0.5 bg-chimp" style={{ left: `calc(${chimp * 100}% - 1px)` }} />
       </div>
@@ -120,7 +120,7 @@ function CalibrationChart({ summary, guessStated }: { summary: Summary; guessSta
                   </span>
                 </th>
                 <td className="w-full py-2.5 align-middle">
-                  <div className="relative h-2.5 rounded-full bg-sunk" aria-hidden="true">
+                  <div className="relative h-2.5 rounded-full bg-track" aria-hidden="true">
                     <div className="h-2.5 rounded-full bg-accent" style={{ width: `${rate * 100}%` }} />
                     {stated !== undefined && (
                       <div className="absolute -top-1 h-[18px] w-0.5 bg-ink" style={{ left: `calc(${Math.min(stated, 1) * 100}% - 1px)` }} />
@@ -162,7 +162,7 @@ function DomainBreakdown({ summary }: { summary: Summary }) {
               {r.name}
             </th>
             <td className="w-2/5 py-2 align-middle sm:w-1/2">
-              <div className="h-2.5 rounded-full bg-sunk" aria-hidden="true">
+              <div className="h-2.5 rounded-full bg-track" aria-hidden="true">
                 <div className="h-2.5 rounded-full bg-accent" style={{ width: `${(r.hits / r.n) * 100}%` }} />
               </div>
             </td>
