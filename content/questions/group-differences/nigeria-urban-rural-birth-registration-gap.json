@@ -7,7 +7,7 @@
     "urban-rural"
   ],
   "type": "comparison",
-  "prompt": "In Nigeria’s 2024 health survey, how did birth registration rates for children under 5 living in towns and cities compare with those for children living in rural areas?",
+  "prompt": "In Nigeria’s 2024 health survey, how did the share of children under 5 with registered births in towns and cities compare with the share in rural areas? Include registrations with or without a birth certificate.",
   "options": [
     "About 30 percentage points lower",
     "About the same",
@@ -17,9 +17,9 @@
   "answer": 2,
   "figure": "59.1% urban and 27.3% rural, a 31.8-percentage-point gap (Nigeria DHS 2024)",
   "figure_year": 2024,
-  "explanation": "The survey found a substantial gap, with births registered for 59.1% of children in towns and cities and 27.3% in rural areas. Registration still reached many rural children, and the survey counts reported registrations even when a child has no birth certificate.",
+  "explanation": "The survey counted reported registrations with or without a birth certificate. It found that 59.1% of children under 5 in towns and cities had registered births, compared with 27.3% in rural areas. Treating the rates as equal misses a substantial gap, and assuming almost no rural children had registered births overlooks the many who did.",
   "misconception": {
-    "belief": "That birth registration rates for young children in Nigeria are about the same in urban and rural areas. The direction is argued and no direct perception survey was found.",
+    "belief": "Birth registration rates for young children in Nigeria are about the same in towns and cities as in rural areas (an argued misconception).",
     "direction": "underestimate",
     "opposite": "Assuming that almost no rural children have their births registered, even though 27.3% did in the survey."
   },
@@ -41,7 +41,7 @@
       "kind": "national-statistics",
       "url": "https://www.dhsprogram.com/pubs/pdf/fr359/fr359.pdf#page=75",
       "excerpt": "Residence\nUrban 30.6 29.0 59.6 12,482\nRural 16.3 15.2 31.5 19,304",
-      "locator": "Table 2.11, printed p. 35, Residence rows, with table spacing collapsed. Same columns as the 2024 survey. Total registration gap: 59.6 − 31.5 = 28.1 percentage points.",
+      "locator": "Table 2.11, printed p. 35, Residence rows, with table spacing collapsed. Same columns as the 2024 survey. Total registration gap: 59.6 − 31.5 = 28.1 percentage points. With a certificate: 30.6 − 16.3 = 14.3 points.",
       "year": 2019,
       "accessed": "2026-12-10"
     },
@@ -59,8 +59,10 @@
   "sensitive": true,
   "last_verified": "2026-12-10",
   "review_after": "2027-12-10",
-  "status": "draft",
+  "status": "checked",
   "pipeline": {
-    "batch": "2026-12-grow"
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified all three excerpts against the cited PDF pages with pdftotext and collapsed table spacing. About 30 points higher is closest for total registration in DHS 2024 (31.8 points), DHS 2018 (28.1), and MICS 2021 under age 5 (34.1) and ages 5–17 (35.3). The 2024 certificate-only gap of 24.1 also lands closest to 30. Applying the certificate-only definition to DHS 2018 gives 14.3 points, closest to about the same, so the prompt now states the survey year, age group and inclusion of registrations with or without certificates. The tables report age and sex separately from residence. UNICEF's 2026 profile confirms the national direction across DHS waves. The MICS Plus phone survey also shows lower rural registration, using a different age range, residence classification and interview method. The national residence gap fits Populations & groups and matters for decisions about where to expand registration services. The explanation names both errors and remains descriptive. Equal rates are contradicted by the data, and underestimation is plausible because a national average hides the gap. No direct perception survey or bank duplicate was found."
   }
 }
