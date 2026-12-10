@@ -17,7 +17,7 @@ checking every number yourself.
 ## For each question
 1. Open every source URL. Confirm excerpts against raw text (HTML source,
    PDF text, PubMed/Europe PMC abstracts), not a summarising fetch tool, which
-   can paraphrase. Check that every number in `figure` and `explanation`
+   can paraphrase. Check that every number in `prompt`, `figure` and `explanation`
    appears in a cited source. Is the `excerpt` really on that page (verbatim, or
    in the named table/section)? Does it support the `figure` and the answer?
    Is it the latest edition, and is the source an accepted kind?

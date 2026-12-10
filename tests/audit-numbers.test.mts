@@ -13,6 +13,7 @@ test("tokenizer keeps grouped numbers and decimals whole", () => {
 
 test("signs stay distinct", () => {
   assert.notEqual(ns("−12%")[0], ns("12%")[0]);
+  assert.deepEqual(ns("−$12 and fell by−12% and $  4"), ["-12", "-12", "4"]);
 });
 
 test("filter skips bare years and small counts, keeps units", () => {
@@ -20,4 +21,5 @@ test("filter skips bare years and small counts, keeps units", () => {
   assert.deepEqual(auditNumbers("rated 5.0 out of 10"), ["5"]);
   assert.deepEqual(auditNumbers("between 1990 and 2024"), []);
   assert.deepEqual(auditNumbers("about 4  percent"), ["4"]);
+  assert.deepEqual(auditNumbers("$  4 and 10–20% and 3:1"), ["4", "10", "20", "3"]);
 });
