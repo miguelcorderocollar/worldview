@@ -7,13 +7,17 @@ job is to break them. You have web access.
 - Question files: {{FILES}}
 
 ## Read first
-`docs/manifesto.md` (filters, sourcing standard, sensitive-topic rules) and
-`docs/question-format.md`.
+`docs/manifesto.md` (filters, sourcing standard, sensitive-topic rules),
+`docs/question-format.md` and `docs/question-guide.md` (its section 8 is
+your checklist; section 9 lists the failures past checkers found). `pnpm audit:numbers`
+lists leads (numbers in the prompt, figure or explanation that no excerpt or
+locator quotes literally); it does not replace
+checking every number yourself.
 
 ## For each question
 1. Open every source URL. Confirm excerpts against raw text (HTML source,
    PDF text, PubMed/Europe PMC abstracts), not a summarising fetch tool, which
-   can paraphrase. Check that every number in `figure` and `explanation`
+   can paraphrase. Check that every number in `prompt`, `figure` and `explanation`
    appears in a cited source. Is the `excerpt` really on that page (verbatim, or
    in the named table/section)? Does it support the `figure` and the answer?
    Is it the latest edition, and is the source an accepted kind?

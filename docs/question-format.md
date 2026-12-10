@@ -1,5 +1,8 @@
 # Question format
 
+For how to write a good question (research, wording, options, common
+failures), see [question-guide.md](question-guide.md).
+
 Each question is one JSON file at `content/questions/<domain>/<id>.json`.
 The file name must equal the `id`, and the folder must equal the `domain`.
 The schema lives in [`lib/schema.ts`](../lib/schema.ts); `pnpm validate`

@@ -12,6 +12,8 @@ people's intuitions about the world match the data. You do not write files.
 - `docs/manifesto.md` (what we test and why; the five filters; the section on
   sensitive topics)
 - `docs/question-format.md` (fields, types, rules)
+- `docs/question-guide.md` (what makes a good question; lessons from past
+  reviews; sections 1, 3, 4 and 7 matter most at this stage)
 
 ## Every candidate must pass all five filters
 1. Decision-relevant: being wrong would change how someone argues, votes or acts.

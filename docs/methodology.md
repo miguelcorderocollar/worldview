@@ -98,6 +98,10 @@ contains only the summary numbers.
 
 ## Running a new batch
 
+The craft of writing a question (what to ask, how to research it, how to
+word it, and the failures past checkers caught) is in the
+[question guide](https://github.com/miguelcorderocollar/worldview/blob/main/docs/question-guide.md).
+
 The prompts for each stage live in
 [`pipeline/prompts/`](https://github.com/miguelcorderocollar/worldview/tree/main/pipeline/prompts)
 and each batch's log (candidates, drops and verdicts) in

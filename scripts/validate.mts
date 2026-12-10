@@ -70,6 +70,8 @@ for (const file of files) {
   if (ids.has(q.id)) errors.push(`${rel}: duplicate id (also in ${ids.get(q.id)})`);
   ids.set(q.id, rel);
   if (q.review_after <= today) warnings.push(`${rel}: stale, review_after ${q.review_after} has passed`);
+  const words = q.prompt.trim().split(/\s+/).length;
+  if (words > 45) warnings.push(`${rel}: prompt is ${words} words; aim for under 35 (docs/question-guide.md §3)`);
   if (q.last_verified > today) errors.push(`${rel}: last_verified ${q.last_verified} is in the future`);
   questions.push(q);
 }

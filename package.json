@@ -12,6 +12,7 @@
     "bank": "tsx scripts/validate.mts --write",
     "validate": "tsx scripts/validate.mts",
     "validate:links": "tsx scripts/validate.mts --links",
+    "audit:numbers": "tsx scripts/audit-numbers.mts",
     "check": "pnpm validate && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
   },
   "dependencies": {
