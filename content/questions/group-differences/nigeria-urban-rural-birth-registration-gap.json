@@ -1,0 +1,66 @@
+{
+  "id": "nigeria-urban-rural-birth-registration-gap",
+  "domain": "group-differences",
+  "tags": [
+    "nigeria",
+    "birth-registration",
+    "urban-rural"
+  ],
+  "type": "comparison",
+  "prompt": "In Nigeria’s 2024 health survey, how did birth registration rates for children under 5 living in towns and cities compare with those for children living in rural areas?",
+  "options": [
+    "About 30 percentage points lower",
+    "About the same",
+    "About 30 percentage points higher",
+    "About 65 percentage points higher"
+  ],
+  "answer": 2,
+  "figure": "59.1% urban and 27.3% rural, a 31.8-percentage-point gap (Nigeria DHS 2024)",
+  "figure_year": 2024,
+  "explanation": "The survey found a substantial gap, with births registered for 59.1% of children in towns and cities and 27.3% in rural areas. Registration still reached many rural children, and the survey counts reported registrations even when a child has no birth certificate.",
+  "misconception": {
+    "belief": "That birth registration rates for young children in Nigeria are about the same in urban and rural areas. The direction is argued and no direct perception survey was found.",
+    "direction": "underestimate",
+    "opposite": "Assuming that almost no rural children have their births registered, even though 27.3% did in the survey."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Nigeria Demographic and Health Survey 2024",
+      "publisher": "Nigeria Federal Ministry of Health and Social Welfare, National Population Commission, and ICF",
+      "kind": "national-statistics",
+      "url": "https://www.health.gov.ng/wp-content/uploads/2025/10/NDHS-2024-Final-Report_Disseminated17102025.pdf#page=73",
+      "excerpt": "Residence\nUrban 42.2 16.9 59.1 10,919\nRural 18.1 9.2 27.3 17,096",
+      "locator": "Table 2.10, printed p. 29, Residence rows, with table spacing collapsed. Columns are registered with a birth certificate, registered without a certificate, total registered, and weighted number of children. The denominator is usual household residents under age 5. The national gap is 59.1 − 27.3 = 31.8 percentage points. For registration with a certificate only, 42.2 − 18.1 = 24.1 points. The report publishes separate breakdowns by sex, age and zone, and does not cross-tabulate them by residence in this table.",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Nigeria Demographic and Health Survey 2018",
+      "publisher": "Nigeria National Population Commission and ICF",
+      "kind": "national-statistics",
+      "url": "https://www.dhsprogram.com/pubs/pdf/fr359/fr359.pdf#page=75",
+      "excerpt": "Residence\nUrban 30.6 29.0 59.6 12,482\nRural 16.3 15.2 31.5 19,304",
+      "locator": "Table 2.11, printed p. 35, Residence rows, with table spacing collapsed. Same columns as the 2024 survey. Total registration gap: 59.6 − 31.5 = 28.1 percentage points.",
+      "year": 2019,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Nigeria Multiple Indicator Cluster Survey 2021: Survey Findings Report",
+      "publisher": "Nigeria National Bureau of Statistics and UNICEF",
+      "kind": "un-agency",
+      "url": "https://www.unicef.org/nigeria/media/6316/file/2021%20MICS%20full%20report%20.pdf#page=336",
+      "excerpt": "Area\nUrban 51.8 23.9 3.2 78.9 11,278 55.2 2,380\nRural 26.9 14.7 3.1 44.8 19,526 28.0 10,782",
+      "locator": "Table PR.1.1, printed p. 321, Area rows, with table spacing collapsed. The fourth numeric column is total registered with civil authorities. Under-5 gap: 78.9 − 44.8 = 34.1 percentage points. Table PR.1.2, printed p. 323, also finds a gap in the same direction for ages 5–17: 81.2 − 45.9 = 35.3 points.",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "draft",
+  "pipeline": {
+    "batch": "2026-12-grow"
+  }
+}
