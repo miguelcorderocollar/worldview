@@ -33,6 +33,11 @@ people's intuitions about the world match the data. You do not write files.
   "doubled / about the same / halved" for trends. Options in ascending order.
 - Neutral wording. No trick questions, no double negatives, no "which of
   these is NOT".
+- Plain language: a curious teenager should understand the question on one
+  read. Aim for under 35 words and one idea. Say technical terms
+  (heritability, PPP, Cohen's d, tertiary) in everyday words, or move the
+  precise definition to the explanation. Lead with what is measured, then
+  the qualifiers.
 - Sensitive domains (`sex-differences`, `group-differences`, `cultures`):
   test measured facts only (effect size, overlap of distributions, trend
   direction, variation across countries). Never ask why a difference exists;

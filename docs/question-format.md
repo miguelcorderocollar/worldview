@@ -14,7 +14,7 @@ enforces it.
 | `domain` | yes | one of `demography`, `health`, `economics`, `psychology`, `sex-differences`, `group-differences`, `cultures`, `energy`, `violence`, `education`, `government` |
 | `tags` | no | free kebab-case tags |
 | `type` | yes | `level` (what share / how many), `trend` (rising / same / falling), `comparison` (which is larger) |
-| `prompt` | yes | the question, 15–320 characters, neutral wording |
+| `prompt` | yes | the question, 15–320 characters, neutral and plain: understandable on one read without background, jargon in everyday words |
 | `options` | yes | 2–5 options, ordered (ascending magnitude where it applies) |
 | `answer` | yes | index of the correct option |
 | `figure`, `figure_year` | yes | the exact figure behind the answer and its reference year |
