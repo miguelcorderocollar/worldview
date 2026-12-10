@@ -17,7 +17,7 @@
   "answer": 2,
   "figure": "90% of homicide suspects brought into formal contact with police were male (UNODC, 2021 data; 91% in a 50-country time series)",
   "figure_year": 2021,
-  "explanation": "UNODC finds about 9 in 10 homicide suspects are male, a stable share over 2018–2021, and men are also 81% of victims. Homicide is rare, so the vast majority of men never commit one: the share describes offenders, not men in general. The data cover countries that report suspects by sex, not the whole world.",
+  "explanation": "About 9 in 10 homicide suspects brought into formal contact with police were male, a similar share to the 2018–2021 series, and 81% of victims were male. These figures describe suspects and victims in the reporting countries. The high male share among suspects can coexist with a very low chance of any individual being suspected.",
   "misconception": {
     "belief": "Women commit a substantial minority of homicides, so the male share of suspects is well below 90% (for example, around two-thirds).",
     "direction": "underestimate",
@@ -53,6 +53,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Verified the press-release excerpt verbatim (raw HTML) and the GSH 2023 Fig. 3 title and values (91/90/90/91%, 50-country series) on PDF p. 151. GSH 2023 is still the latest (4th) edition per the UNODC study page. Options are well separated; both errors named fairly; causal_claim none is honest. Edits: made the misconception belief a more plausible error (male share well below 90%) and corrected the locator to the PDF page. Caveat for Miguel: no survey backs the misconception and many people may already guess ~90%, so filter 3 (prone to systematic error) is the weakest point; consider replacing if pilot data show high accuracy. Fix round (coordinator): plain-language pass: prompt simplified, keeping suspects, formal police contact, coverage and year."
+    "checker_notes": "Verified the press-release excerpt verbatim (raw HTML) and the GSH 2023 Fig. 3 title and values (91/90/90/91%, 50-country series) on PDF p. 151. GSH 2023 is still the latest (4th) edition per the UNODC study page. Options are well separated; both errors named fairly; causal_claim none is honest. Edits: made the misconception belief a more plausible error (male share well below 90%) and corrected the locator to the PDF page. Caveat for Miguel: no survey backs the misconception and many people may already guess ~90%, so filter 3 (prone to systematic error) is the weakest point; consider replacing if pilot data show high accuracy. Fix round (coordinator): plain-language pass: prompt simplified, keeping suspects, formal police contact, coverage and year. Re-check (Codex): UNODC’s 90% is a statistic about suspects in formal police contact. Corrected the explanation’s reference to offenders and distinguished a share of suspects from an individual’s risk."
   }
 }

@@ -6,7 +6,7 @@
     "meta-analysis"
   ],
   "type": "trend",
-  "prompt": "In randomised trials in low- and middle-income countries, poor households were given cash with no strings attached. On average, how did this change how much they worked?",
+  "prompt": "Across randomised trials of cash with no strings attached for poor households in low- and middle-income countries, how did labour force participation and hours worked change on average?",
   "options": [
     "Recipients work noticeably less",
     "No reduction on average; if anything, slightly more work",
@@ -50,6 +50,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "WBRO abstract sentence verbatim in OpenAlex (OUP page is Cloudflare-blocked). Crosta et al. excerpt verbatim in both the Sept 2024 IPR PDF and the latest NBER revision (August 2026, archived copy; nber.org down). The draft's numbers (+4.4 pp, +0.4 h, 114 studies) were from the superseded 2024 version; updated figure, year, locator and title to the August 2026 revision (+3.0 pp, CI 1.5-4.5; +0.3 h, CI -0.2-0.8; 115 studies, 72 programmes). Answer unchanged and robust: positive LFP, hours CI spans zero, Banerjee et al. (peer-reviewed, 7 RCTs) finds no systematic work disincentive, so the answer does not rest on the unpublished paper alone. Explanation now says the meta-analysis is a working paper and names the peer-reviewed re-analysis. 'Work far more' and 'work noticeably less' both clearly excluded. Misconception documented as a common concern in the Banerjee abstract; no survey. Fix round (coordinator): plain-language pass: prompt simplified and limited to unconditional transfers (the figure's population); the proposed two-part options were not adopted."
+    "checker_notes": "WBRO abstract sentence verbatim in OpenAlex (OUP page is Cloudflare-blocked). Crosta et al. excerpt verbatim in both the Sept 2024 IPR PDF and the latest NBER revision (August 2026, archived copy; nber.org down). The draft's numbers (+4.4 pp, +0.4 h, 114 studies) were from the superseded 2024 version; updated figure, year, locator and title to the August 2026 revision (+3.0 pp, CI 1.5-4.5; +0.3 h, CI -0.2-0.8; 115 studies, 72 programmes). Answer unchanged and robust: positive LFP, hours CI spans zero, Banerjee et al. (peer-reviewed, 7 RCTs) finds no systematic work disincentive, so the answer does not rest on the unpublished paper alone. Explanation now says the meta-analysis is a working paper and names the peer-reviewed re-analysis. 'Work far more' and 'work noticeably less' both clearly excluded. Misconception documented as a common concern in the Banerjee abstract; no survey. Fix round (coordinator): plain-language pass: prompt simplified and limited to unconditional transfers (the figure's population); the proposed two-part options were not adopted. Re-check (Codex): The NBER review measured both labour force participation and hours worked. The prompt again covers both outcomes."
   }
 }

@@ -7,7 +7,7 @@
     "ncvs"
   ],
   "type": "trend",
-  "prompt": "In the US National Crime Victimization Survey, which includes crimes never reported to police, how did the violent crime rate change from 1993 to 2024?",
+  "prompt": "In the US National Crime Victimization Survey, how did the rate of nonfatal violent crimes experienced by people aged 12 and older change from 1993 to 2024?",
   "options": [
     "It is higher",
     "It is about the same",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Original excerpt was only in the PDF, not the cited HTML page; replaced with the page's verbatim sentence (23.3 per 1,000) and confirmed the original sentence plus 1993 value 79.8 in the PDF appendix table 1. Dropped unsupported explanation claims (police-recorded crime halved; '2025 preliminary figures') and replaced with PDF-verified note on the split-sample redesign (redesigned 2024 rate 28.7 is still far below 79.8, answer unaffected). Neutral wording; correct option clearly separated. Fix round (coordinator): plain-language pass: prompt simplified; the age-12+ base stays in the figure."
+    "checker_notes": "Original excerpt was only in the PDF, not the cited HTML page; replaced with the page's verbatim sentence (23.3 per 1,000) and confirmed the original sentence plus 1993 value 79.8 in the PDF appendix table 1. Dropped unsupported explanation claims (police-recorded crime halved; '2025 preliminary figures') and replaced with PDF-verified note on the split-sample redesign (redesigned 2024 rate 28.7 is still far below 79.8, answer unaffected). Neutral wording; correct option clearly separated. Fix round (coordinator): plain-language pass: prompt simplified; the age-12+ base stays in the figure. Re-check (Codex): BJS appendix Table 1 covers nonfatal violent victimizations among people aged 12 and over on the legacy survey instrument (79.8 to 23.3 per 1,000). Restored the measured population and clarified the eligible incidents."
   }
 }

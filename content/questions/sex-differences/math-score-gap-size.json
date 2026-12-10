@@ -8,12 +8,12 @@
     "education"
   ],
   "type": "level",
-  "prompt": "In PISA 2025, which tests 15-year-olds, how large was the average gap in mathematics scores between boys and girls across OECD countries?",
+  "prompt": "In PISA 2025, how far apart were boys’ and girls’ average maths scores across OECD countries? On the PISA scale, 100 points is about one standard deviation.",
   "options": [
     "No gap: boys and girls average the same",
-    "Small: boys ahead by about a tenth of the usual spread in scores",
-    "Moderate: boys ahead by about half the usual spread in scores",
-    "Large: boys ahead by the full usual spread in scores or more"
+    "Small: boys ahead by about 10 points",
+    "Moderate: boys ahead by about 50 points",
+    "Large: boys ahead by 100 points or more"
   ],
   "answer": 1,
   "figure": "Boys ahead by 13 PISA score points on average across OECD countries (PISA 2025); with a scale SD of about 100, d ≈ 0.13",
@@ -64,6 +64,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Verified all three excerpts verbatim in the PDFs/PMC text (PISA 2025 key findings PDF p. 71, Chapter 2 PDF p. 133, Box 1 PDF p. 25; PISA 2022 PDF p. 125; Lindberg 2010 abstract). Recomputed overlap for d = 0.13: 2Φ(−0.065) ≈ 94.8%, correct. PISA 2025 is the latest cycle; the gap widened from 2022 (by 4 points on 35 OECD countries) but remains about a tenth of an SD, and the cross-national meta-analytic literature (Lindberg 2010; Else-Quest et al. 2010) agrees it is near zero to small, so only option 1 is defensible. Edits: Lindberg excerpt corrected to the verbatim 'd = .05'; explanation now names the larger top-tail gap (24 points) so the 'denying differences' side is fair; locators corrected to PDF pages. causal_claim none is honest. Fix round (coordinator): plain-language pass: options say 'the usual spread in scores' instead of 'standard deviation' (same values: 0.1, 0.5, 1 SD); the explanation already gives the standard deviation of about 100."
+    "checker_notes": "Verified all three excerpts verbatim in the PDFs/PMC text (PISA 2025 key findings PDF p. 71, Chapter 2 PDF p. 133, Box 1 PDF p. 25; PISA 2022 PDF p. 125; Lindberg 2010 abstract). Recomputed overlap for d = 0.13: 2Φ(−0.065) ≈ 94.8%, correct. PISA 2025 is the latest cycle; the gap widened from 2022 (by 4 points on 35 OECD countries) but remains about a tenth of an SD, and the cross-national meta-analytic literature (Lindberg 2010; Else-Quest et al. 2010) agrees it is near zero to small, so only option 1 is defensible. Edits: Lindberg excerpt corrected to the verbatim 'd = .05'; explanation now names the larger top-tail gap (24 points) so the 'denying differences' side is fair; locators corrected to PDF pages. causal_claim none is honest. Fix round (coordinator): plain-language pass: options say 'the usual spread in scores' instead of 'standard deviation' (same values: 0.1, 0.5, 1 SD); the explanation already gives the standard deviation of about 100. Re-check (Codex): OECD reports 13 points and uses 100 points as the standard-deviation reference scale. Replaced the ambiguous usual-spread wording with approximate point equivalents and gave the reference scale in the prompt."
   }
 }

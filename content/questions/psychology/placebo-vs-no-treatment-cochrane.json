@@ -6,7 +6,7 @@
     "meta-analysis"
   ],
   "type": "level",
-  "prompt": "A Cochrane review pooled 234 randomised trials that compared a placebo group with a no-treatment group, across many conditions. What did the authors conclude about placebo effects in general?",
+  "prompt": "A Cochrane review included 234 trials comparing placebo with no treatment. What did the authors conclude about the effects of placebo in general?",
   "options": [
     "Large, clinically important effects across most conditions",
     "No important effects in general; in some settings, patient-reported outcomes such as pain and nausea were affected",
@@ -14,7 +14,7 @@
     "Bigger effects on objectively measured outcomes than on self-reported ones"
   ],
   "answer": 1,
-  "figure": "No important clinical effects in general (234 trials); pooled standardised mean difference -0.23 (95% CI -0.28 to -0.17) for continuous outcomes, with caveats about bias",
+  "figure": "No important clinical effects in general (202 of 234 trials had results); pooled standardised mean difference −0.23 (95% CI −0.28 to −0.17) across 158 continuous-outcome trials",
   "figure_year": 2010,
   "explanation": "The review found no important clinical effect of placebo in general. In some settings, patient-reported outcomes such as pain and nausea were influenced, though this is hard to tell apart from biased reporting, and the effect on pain varied from negligible to clinically important, even in trials with low risk of bias.",
   "misconception": {
@@ -26,10 +26,10 @@
       "title": "Placebo interventions for all clinical conditions",
       "publisher": "Hróbjartsson & Gøtzsche, Cochrane Database of Systematic Reviews",
       "kind": "meta-analysis",
-      "url": "https://doi.org/10.1002/14651858.CD003974.pub3",
+      "url": "https://www.cochrane.org/evidence/CD003974_placebo-interventions-all-clinical-conditions",
       "excerpt": "We did not find that placebo interventions have important clinical effects in general. However, in certain settings placebo interventions can influence patient-reported outcomes, especially pain and nausea, though it is difficult to distinguish patient-reported effects of placebo from biased reporting. The effect on pain varied, even among trials with low risk of bias, from negligible to clinically important.",
-      "locator": "Authors' conclusions (CD003974.pub3, 2010; PMID 20091554). '234 included trials' is from Main results: 'Outcome data were available in 202 out of 234 included trials, investigating 60 clinical conditions.' SMD -0.23 (95% CI -0.28 to -0.17) is the pooled result for 158 trials with continuous outcomes, which the authors call questionable to pool. Text from Europe PMC. This is the latest edition found.",
-      "year": 2010,
+      "locator": "Authors' conclusions and Main results (CD003974.pub3, hosted citation 2022 Issue 4, originally published in 2010 as PMID 20091554). Results were available for 202 of 234 included trials across 60 conditions. The pooled SMD −0.23 (95% CI −0.28 to −0.17) is from the 158 continuous-outcome trials.",
+      "year": 2022,
       "accessed": "2026-12-10"
     }
   ],
@@ -40,7 +40,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_verdict": "pass",
-    "checker_notes": "Europe PMC abstract of CD003974.pub3 (PMID 20091554, PMC7156905) re-read: excerpt verbatim from Authors' conclusions; 234 included trials, 202 with data, SMD -0.23 (-0.28 to -0.17) for 158 continuous-outcome trials, 'questionable procedure to pool' all present. Latest Cochrane edition (2010) as far as found. Option 1 is clearly the review's conclusion; distractors clearly wrong. Caveat: review is 16 years old; later meta-analyses of placebo-vs-no-treatment trials exist but the review remains the standard citation. 'Trials compared placebo with no-treatment' wording matches selection criteria. Fix round (coordinator): the keyed option said effects on patient-reported outcomes were 'at most small', but the authors' conclusions say the effect on pain varied 'from negligible to clinically important'; the option now follows the conclusions (no important effects in general, some settings affect patient-reported outcomes such as pain and nausea), the excerpt includes that sentence, and the answer is unchanged."
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Europe PMC abstract of CD003974.pub3 (PMID 20091554, PMC7156905) re-read: excerpt verbatim from Authors' conclusions; 234 included trials, 202 with data, SMD -0.23 (-0.28 to -0.17) for 158 continuous-outcome trials, 'questionable procedure to pool' all present. Latest Cochrane edition (2010) as far as found. Option 1 is clearly the review's conclusion; distractors clearly wrong. Caveat: review is 16 years old; later meta-analyses of placebo-vs-no-treatment trials exist but the review remains the standard citation. 'Trials compared placebo with no-treatment' wording matches selection criteria. Fix round (coordinator): the keyed option said effects on patient-reported outcomes were 'at most small', but the authors' conclusions say the effect on pain varied 'from negligible to clinically important'; the option now follows the conclusions (no important effects in general, some settings affect patient-reported outcomes such as pain and nausea), the excerpt includes that sentence, and the answer is unchanged. Re-check (Codex): Cochrane's public abstract and PMID 20091554 confirm the conclusions excerpt and distinguish 234 included, 202 with results and 158 with continuous outcomes. The hosted citation dates the same DOI to 2022; figure_year retains the original analysis year."
   }
 }

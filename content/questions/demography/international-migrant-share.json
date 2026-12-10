@@ -5,7 +5,7 @@
     "migration"
   ],
   "type": "level",
-  "prompt": "What share of the world's people were international migrants in 2024, living outside the country where they were born?",
+  "prompt": "What share of the world’s people did the UN count as international migrants in 2024?",
   "options": [
     "About 1%",
     "About 4%",
@@ -39,6 +39,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Excerpt confirmed verbatim in the Key facts and figures PDF (304 million, nearly doubled since 1990, 154 million, 3.7 per cent, 2.9 per cent in 1990). The cited landing page only links to that PDF and does not contain the text, so source url changed to the PDF. Country of birth else citizenship confirmed in the PDF. 3.7% clearly separates 'About 4%' from 1% and 10%. Latest edition (2024). Wording ok; prompt gloss 'born in or hold citizenship of' matches the definition. Fix round (coordinator): plain-language pass: prompt simplified and dated 2024; the citizenship fallback moved to the explanation."
+    "checker_notes": "Excerpt confirmed verbatim in the Key facts and figures PDF (304 million, nearly doubled since 1990, 154 million, 3.7 per cent, 2.9 per cent in 1990). The cited landing page only links to that PDF and does not contain the text, so source url changed to the PDF. Country of birth else citizenship confirmed in the PDF. 3.7% clearly separates 'About 4%' from 1% and 10%. Latest edition (2024). Wording ok; prompt gloss 'born in or hold citizenship of' matches the definition. Fix round (coordinator): plain-language pass: prompt simplified and dated 2024; the citizenship fallback moved to the explanation. Re-check (Codex): UN DESA’s International Migrant Stock 2024 uses country or area of birth where available and citizenship otherwise. Removed the birthplace-only definition from the prompt."
   }
 }

@@ -9,7 +9,7 @@
     "cross-country"
   ],
   "type": "comparison",
-  "prompt": "Worldwide in 2024, how did women's enrolment rate in higher education (universities and colleges) compare with men's?",
+  "prompt": "Worldwide in 2024, how did women’s higher-education enrolment rate compare with men’s? Count students of any age relative to each group’s university-age population.",
   "options": [
     "Women's rate about 80% of men's (men well ahead)",
     "Women's rate about 95% of men's (men slightly ahead)",
@@ -54,7 +54,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_verdict": "pass",
-    "checker_notes": "World Bank API (lastupdated 2026-11-11): WLD 2024 = 1.12215, 2000 = 0.99458, 1995 = 0.96425; SSF 2021 = 0.79417, 2022-2024 null; excerpt string matches the raw JSON. Metadata sourceNote verbatim. 1.12 well separated from 1.0; stable 1.12-1.13 since 2021. Opposite error (assuming women ahead everywhere, Sub-Saharan Africa 0.79) named. Descriptive, no causal claim, nothing about individuals. Fix round (coordinator): misconception now about enrolment rates (the measured ratio of gross enrolment ratios), not headcounts, as the Codex review asked; Sub-Saharan Africa 0.794 dated as 2021, the latest year with data (2022–2024 null, re-checked in the API); prompt simplified with the definition moved to the explanation, and options restated as percentages of men's rate (0.8/0.95/1.0/1.12 unchanged)."
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "World Bank API (lastupdated 2026-11-11): WLD 2024 = 1.12215, 2000 = 0.99458, 1995 = 0.96425; SSF 2021 = 0.79417, 2022-2024 null; excerpt string matches the raw JSON. Metadata sourceNote verbatim. 1.12 well separated from 1.0; stable 1.12-1.13 since 2021. Opposite error (assuming women ahead everywhere, Sub-Saharan Africa 0.79) named. Descriptive, no causal claim, nothing about individuals. Fix round (coordinator): misconception now about enrolment rates (the measured ratio of gross enrolment ratios), not headcounts, as the Codex review asked; Sub-Saharan Africa 0.794 dated as 2021, the latest year with data (2022–2024 null, re-checked in the API); prompt simplified with the definition moved to the explanation, and options restated as percentages of men's rate (0.8/0.95/1.0/1.12 unchanged). Re-check (Codex): The World Bank series compares gross enrolment rates. Added the all-ages numerator and official-age denominator to the question because enrolment among people of university age is a different measure."
   }
 }

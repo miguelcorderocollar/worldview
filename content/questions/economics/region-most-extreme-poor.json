@@ -6,7 +6,7 @@
     "global-trends"
   ],
   "type": "comparison",
-  "prompt": "Which region had the most people living on less than $3 a day (the World Bank's extreme poverty line) in 2026?",
+  "prompt": "Which region did the World Bank estimate had the most people living below its $3-a-day extreme poverty line in 2026, after adjusting for local prices?",
   "options": [
     "South Asia",
     "Sub-Saharan Africa",
@@ -61,6 +61,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "PIP API re-queried: 2026 nowcast at $3.00, SSF pop_in_poverty 586,221,869 of WLD 810,946,777 = 72.3%; SAS 28,811,938; EAS 38,902,093; LCN 27,163,924. The JSON excerpt is verbatim in the raw API response. 2022 survey-based: SSF 560.7m of 868.8m, SAS 101.0m, so the ranking does not rest on the nowcast. World Bank overview and PPP-report sentences verbatim in raw HTML. Edit: explanation claimed South Asia 'had the most extreme poor not long ago', which no source states; replaced with the sourced 2022 comparison. Note: PIP's 'South Asia' excludes Afghanistan and Pakistan (grouped in MENA-AP, 122m in 2026), which does not change the answer. Fix round (coordinator): plain-language pass: prompt states the poverty line and year."
+    "checker_notes": "PIP API re-queried: 2026 nowcast at $3.00, SSF pop_in_poverty 586,221,869 of WLD 810,946,777 = 72.3%; SAS 28,811,938; EAS 38,902,093; LCN 27,163,924. The JSON excerpt is verbatim in the raw API response. 2022 survey-based: SSF 560.7m of 868.8m, SAS 101.0m, so the ranking does not rest on the nowcast. World Bank overview and PPP-report sentences verbatim in raw HTML. Edit: explanation claimed South Asia 'had the most extreme poor not long ago', which no source states; replaced with the sourced 2022 comparison. Note: PIP's 'South Asia' excludes Afghanistan and Pakistan (grouped in MENA-AP, 122m in 2026), which does not change the answer. Fix round (coordinator): plain-language pass: prompt states the poverty line and year. Re-check (Codex): PIP API confirms a 2026 nowcast of 586,221,869 in Sub-Saharan Africa versus 810,946,777 worldwide and 28,811,938 in South Asia. Restored purchasing-power context and identified the figures as estimates."
   }
 }

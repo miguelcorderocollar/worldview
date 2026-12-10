@@ -7,7 +7,7 @@
     "renewables"
   ],
   "type": "trend",
-  "prompt": "From 2010 to 2025, by roughly how much did the average cost of electricity from new large solar farms fall worldwide?",
+  "prompt": "From 2010 to 2025, by about how much did the worldwide average cost of generating electricity over the lifetime of new large solar-panel farms fall?",
   "options": [
     "About 20% cheaper",
     "About 50% cheaper",
@@ -40,7 +40,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_notes": "IRENA report text confirms 'This value was 1% higher than in 2024 and 89% lower than in 2010', USD 44/MWh, onshore wind 71%, offshore 63%. Prompt says new utility-scale solar LCOE, matching the series. Only 'about 90%' fits. IRENA is an intergovernmental agency, single source; a second (e.g. BNEF/Lazard) would add robustness. Fix round (coordinator): plain-language pass: prompt simplified; levelised cost and capacity weighting moved to the explanation.",
-    "checker_verdict": "pass"
+    "checker_notes": "IRENA report text confirms 'This value was 1% higher than in 2024 and 89% lower than in 2010', USD 44/MWh, onshore wind 71%, offshore 63%. Prompt says new utility-scale solar LCOE, matching the series. Only 'about 90%' fits. IRENA is an intergovernmental agency, single source; a second (e.g. BNEF/Lazard) would add robustness. Fix round (coordinator): plain-language pass: prompt simplified; levelised cost and capacity weighting moved to the explanation. Re-check (Codex): IRENA Figure 3.6 and its executive summary measure lifetime generation costs for newly commissioned utility-scale solar PV, down 89% to USD 44/MWh. Restored the lifetime basis and identified the technology.",
+    "checker_verdict": "pass-with-edits"
   }
 }

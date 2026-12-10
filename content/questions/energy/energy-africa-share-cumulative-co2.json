@@ -8,7 +8,7 @@
     "inequality"
   ],
   "type": "level",
-  "prompt": "Africa is home to nearly one-fifth of the world's people. Roughly what share of all the CO2 ever emitted worldwide from energy use has come from Africa?",
+  "prompt": "In the IEA’s 2022 Africa Energy Outlook, about what share of historical energy-related CO₂ emissions worldwide had come from Africa?",
   "options": [
     "Under 3%",
     "About 8%",
@@ -41,7 +41,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_notes": "Excerpt confirmed in the Internet Archive raw copy of the IEA Africa Energy Outlook 2022 key findings (iea.org blocks bots). Prompt states 'cumulative' and 'energy-related' so no annual-share confusion. 'Under 3%' vs 'about 8%' is well separated, though other datasets put Africa near 3% so the threshold is tight; single IEA source (accepted kind); the 2022 outlook should be rechecked for a newer edition at review. Fix round (coordinator): plain-language pass: prompt says 'cumulative' in plain words.",
-    "checker_verdict": "pass"
+    "checker_notes": "Excerpt confirmed in the Internet Archive raw copy of the IEA Africa Energy Outlook 2022 key findings (iea.org blocks bots). Prompt states 'cumulative' and 'energy-related' so no annual-share confusion. 'Under 3%' vs 'about 8%' is well separated, though other datasets put Africa near 3% so the threshold is tight; single IEA source (accepted kind); the 2022 outlook should be rechecked for a newer edition at review. Fix round (coordinator): plain-language pass: prompt says 'cumulative' in plain words. Re-check (Codex): The IEA’s 2022 outlook reports a cumulative share through its reporting period. Named the report year so the question does not suggest an estimate through the present.",
+    "checker_verdict": "pass-with-edits"
   }
 }

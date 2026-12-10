@@ -8,10 +8,10 @@
   "type": "level",
   "prompt": "How much did short lessons teaching students that abilities can grow affect their school performance on average, in a 2023 review of 63 studies?",
   "options": [
-    "Large, about 80% of the usual spread in scores",
-    "Medium, about 50% of the usual spread",
-    "Small, about 20% of the usual spread",
-    "Nearly zero, under 10% of the usual spread"
+    "Large, about 80% of a standard deviation in scores",
+    "Medium, about 50% of a standard deviation",
+    "Small, about 20% of a standard deviation",
+    "Nearly zero, under 10% of a standard deviation"
   ],
   "answer": 3,
   "figure": "Average d = 0.05 (95% CI 0.02 to 0.09; 63 studies, N = 97,672); d = 0.02 in the 6 highest-quality studies",
@@ -40,7 +40,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_verdict": "pass",
-    "checker_notes": "Europe PMC abstract (PMID 36326645) re-read: excerpt verbatim; 63 studies, N=97,672, d=0.05 [0.02,0.09], 13 studies N=18,355, 6 studies N=13,571 d=0.02 all match. The 'nonsignificant after publication-bias correction' wording is in the abstract. Contested: From memory and a search snippet (not opened): Burnette et al. (2023) argues heterogeneity/subgroup effects and an exploratory reanalysis disputes the conclusions; locator and explanation flag that it does not rule out larger effects for subgroups. Option boundary 'below 0.1' vs 0.05 is clear. Acceptable but one-sided critical meta-analysis; consider also citing Sisk 2018 as corroboration. Fix round (coordinator): plain-language pass: prompt simplified and Cohen's d options restated as shares of the usual spread (0.8/0.5/0.2/<0.1 unchanged), with d explained in the explanation."
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Europe PMC abstract (PMID 36326645) re-read: excerpt verbatim; 63 studies, N=97,672, d=0.05 [0.02,0.09], 13 studies N=18,355, 6 studies N=13,571 d=0.02 all match. The 'nonsignificant after publication-bias correction' wording is in the abstract. Contested: From memory and a search snippet (not opened): Burnette et al. (2023) argues heterogeneity/subgroup effects and an exploratory reanalysis disputes the conclusions; locator and explanation flag that it does not rule out larger effects for subgroups. Option boundary 'below 0.1' vs 0.05 is clear. Acceptable but one-sided critical meta-analysis; consider also citing Sisk 2018 as corroboration. Fix round (coordinator): plain-language pass: prompt simplified and Cohen's d options restated as shares of the usual spread (0.8/0.5/0.2/<0.1 unchanged), with d explained in the explanation. Re-check (Codex): The 63-study review reports Cohen’s d of 0.05, or 0.02 in its six highest-quality studies. The options now identify the standard deviation as the unit so “spread” cannot be read as the full score range."
   }
 }
