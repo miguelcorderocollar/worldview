@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PastGames } from "@/components/PastGames";
 import { SampleBanner } from "@/components/SampleBanner";
 import { isSampleBank, questions } from "@/lib/bank";
 import { DOMAINS } from "@/lib/schema";
@@ -69,6 +70,8 @@ export default function Home() {
           {count > 0 && <>{count} sourced questions so far. </>}Each test draws evenly from all {DOMAINS.length} domains.
         </p>
       </section>
+
+      <PastGames hideWhenEmpty />
 
       <section aria-labelledby="domains" className="flex flex-col gap-4">
         <h2 id="domains" className="text-sm font-semibold tracking-wide text-muted uppercase">

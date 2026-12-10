@@ -4,9 +4,13 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { DOMAINS } from "@/lib/domains";
 import type { ClientQuestion } from "@/lib/schema";
-import { CONFIDENCE_LEVELS, statedProbability, summarize, type ConfidenceLevel } from "@/lib/scoring";
+import { recordGame } from "@/lib/history";
+import { describeMiss, missFor, scaleOf, type Scale } from "@/lib/miss";
+import { CONFIDENCE_LEVELS, meanMissDistance, overconfidence, statedProbability, summarize, type ConfidenceLevel } from "@/lib/scoring";
 import { selectQuestions } from "@/lib/select";
 import { encodeSummary, shareText } from "@/lib/share-code";
+import { MissMarker, MISS_TONE } from "./MissMarker";
+import { PastGames } from "./PastGames";
 import { ShareButtons } from "./ShareButtons";
 import { SummaryView } from "./SummaryView";
 
@@ -17,6 +21,8 @@ interface Answer {
 }
 interface Run {
   v: 1;
+  /** Identifies this run in the local history (absent in runs saved before #19). */
+  id?: string;
   bank: string;
   ids: string[];
   index: number;
@@ -29,6 +35,14 @@ interface Run {
 const noopSubscribe = () => () => {};
 const domainName = (id: string) => DOMAINS.find((d) => d.id === id)?.name ?? id;
 const storageKey = (slug: string) => `worldview:run:${slug}`;
+const newRunId = () => `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+const scaleCache = new WeakMap<ClientQuestion, Scale>();
+/** The question's answer scale for miss size (lib/miss.ts), computed once per question. */
+function scaleFor(q: ClientQuestion): Scale {
+  let s = scaleCache.get(q);
+  if (!s) scaleCache.set(q, (s = scaleOf(q)));
+  return s;
+}
 
 /**
  * Survives an accidental reload of the tab (sessionStorage is per-tab and
@@ -65,6 +79,7 @@ export function TestRunner({ slug, name, length, questions, bankStamp }: { slug:
   const fresh = useCallback(
     (): Run => ({
       v: 1,
+      id: newRunId(),
       bank: bankStamp,
       ids: selectQuestions(questions, length).map((q) => q.id),
       index: 0,
@@ -96,7 +111,7 @@ export function TestRunner({ slug, name, length, questions, bankStamp }: { slug:
   };
 
   if (run.done) {
-    return <Results run={run} byId={byId} name={name} onRestart={restart} />;
+    return <Results run={run} byId={byId} slug={slug} name={name} onRestart={restart} />;
   }
   return <QuestionStep key={run.index} run={run} setRun={setRun} q={byId.get(run.ids[run.index])!} />;
 }
@@ -270,6 +285,7 @@ function QuestionStep({ run, setRun, q }: { run: Run; setRun: (r: Run) => void; 
               {right ? "Right." : "Not quite."}
             </p>
             {!right && <p className="-mt-2">The answer is “{q.options[q.answer]}”.</p>}
+            {!right && answered && <RevealMiss q={q} choice={answered.choice} />}
             <p className="font-serif text-xl leading-snug">
               {q.figure} <span className="text-base text-muted">({q.figure_year})</span>
             </p>
@@ -344,13 +360,24 @@ function Progress({ index, total, done }: { index: number; total: number; done: 
   );
 }
 
-function Results({ run, byId, name, onRestart }: { run: Run; byId: Map<string, ClientQuestion>; name: string; onRestart: () => void }) {
+function RevealMiss({ q, choice }: { q: ClientQuestion; choice: number }) {
+  const miss = missFor(scaleFor(q), q.answer, choice);
+  if (miss.label === "missed") return null;
+  return <p className={`-mt-2 text-sm font-medium ${MISS_TONE[miss.label]}`}>{describeMiss(miss)}</p>;
+}
+
+function Results({ run, byId, slug, name, onRestart }: { run: Run; byId: Map<string, ClientQuestion>; slug: string; name: string; onRestart: () => void }) {
   const qs = run.ids.map((id) => byId.get(id)!);
+  const misses = qs.map((q, i) => {
+    const a = run.answers[i];
+    return a ? missFor(scaleFor(q), q.answer, a.choice) : undefined;
+  });
   const records = qs.map((q, i) => ({
     domain: q.domain,
     optionCount: q.options.length,
     correct: run.answers[i]?.choice === q.answer,
     confidence: run.answers[i]?.confidence ?? 0,
+    miss: misses[i],
   }));
   const summary = summarize(records);
   const guesses = records.filter((r) => r.confidence === 0);
@@ -363,6 +390,27 @@ function Results({ run, byId, name, onRestart }: { run: Run; byId: Map<string, C
     headingRef.current?.focus({ preventScroll: true });
     window.scrollTo({ top: 0 });
   }, []);
+
+  // Keep a compact summary on this device only (issue #19). The id makes it
+  // idempotent across re-renders; older runs without one use the code.
+  const runId = run.id ?? `${code}-${run.ids[0]}`;
+  useEffect(() => {
+    const m = summary.miss;
+    const mean = m ? meanMissDistance(m) : null;
+    recordGame({
+      id: runId,
+      at: new Date().toISOString(),
+      test: slug,
+      total: summary.total,
+      correct: summary.correct,
+      chimp: Math.round(summary.chimp * 100) / 100,
+      over: overconfidence(summary),
+      brier: Math.round(summary.brier * 10000) / 10000,
+      miss: m && mean !== null ? { scored: m.scored, far: m.far, mean: Math.round(mean * 1000) / 1000 } : undefined,
+      code,
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- once per finished run
+  }, [runId]);
 
   return (
     <div className="flex flex-col gap-12">
@@ -391,6 +439,7 @@ function Results({ run, byId, name, onRestart }: { run: Run; byId: Map<string, C
           {qs.map((q, i) => {
             const a = run.answers[i];
             const ok = a?.choice === q.answer;
+            const miss = misses[i];
             return (
               <li key={q.id}>
                 <details className="group rounded-xl border border-line bg-surface">
@@ -400,6 +449,7 @@ function Results({ run, byId, name, onRestart }: { run: Run; byId: Map<string, C
                       <span className="sr-only">{ok ? "Right" : "Wrong"}</span>
                     </span>
                     <span className="flex-1 leading-snug">{q.prompt}</span>
+                    {a && miss && !ok && <MissMarker miss={miss} ranks={scaleFor(q).ranks} answer={q.answer} choice={a.choice} />}
                     <span aria-hidden="true" className="text-muted transition group-open:rotate-90">
                       ›
                     </span>
@@ -416,6 +466,7 @@ function Results({ run, byId, name, onRestart }: { run: Run; byId: Map<string, C
                         {q.options[q.answer]}
                       </p>
                     )}
+                    {!ok && miss && <p className={`font-medium ${MISS_TONE[miss.label]}`}>{describeMiss(miss)}</p>}
                     <p>
                       {q.figure} ({q.figure_year}). {q.explanation}
                     </p>
@@ -432,6 +483,8 @@ function Results({ run, byId, name, onRestart }: { run: Run; byId: Map<string, C
           })}
         </ol>
       </section>
+
+      <PastGames currentId={runId} />
 
       <div className="flex flex-wrap gap-3">
         <button type="button" onClick={onRestart} className="min-h-12 rounded-xl bg-accent px-6 font-semibold text-on-accent">

@@ -68,7 +68,7 @@ export default async function Image({ params }: { params: Promise<{ code: string
           <div style={{ display: "flex", position: "absolute", left: `${chimpShare * 100}%`, top: -8, width: 5, height: 38, background: C.chimp }} />
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", marginTop: 28, fontSize: 34, gap: 10 }}>
+        <div style={{ display: "flex", flexDirection: "column", marginTop: 24, fontSize: s.miss && s.miss.scored > 0 ? 30 : 34, gap: 8 }}>
           <span style={{ display: "flex" }}>
             <span style={{ color: C.chimp, marginRight: 12 }}>▲</span>
             {`A chimp picking at random gets ${s.chimp.toFixed(1)}`}
@@ -76,6 +76,9 @@ export default async function Image({ params }: { params: Promise<{ code: string
           <span style={{ display: "flex" }}>
             {`Calibration: ${calibrationVerdict(over).toLowerCase()} (${over > 0 ? `+${over}` : over} pts) · Brier ${s.brier.toFixed(2)}`}
           </span>
+          {s.miss && s.miss.scored > 0 && (
+            <span style={{ display: "flex" }}>{`How far off: ${s.miss.close} close · ${s.miss.off} off · ${s.miss.far} far off`}</span>
+          )}
         </div>
 
         <div style={{ display: "flex", marginTop: "auto", gap: 8, alignItems: "flex-end", height: 44 }}>

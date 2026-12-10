@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { accuracy, calibrationVerdict, overconfidence, summarize, type AnswerRecord } from "../lib/scoring";
+import { accuracy, calibrationVerdict, meanMissDistance, missLean, missVerdict, overconfidence, summarize, type AnswerRecord } from "../lib/scoring";
 
 const close = (a: number, b: number, eps = 1e-9) => assert.ok(Math.abs(a - b) < eps, `${a} ≈ ${b}`);
 
@@ -52,4 +52,25 @@ test("empty input does not divide by zero", () => {
   const s = summarize([]);
   assert.equal(s.brier, 0);
   assert.equal(accuracy(s), 0);
+});
+
+test("miss summary counts only misses on a scale", () => {
+  const s = summarize([
+    { domain: "health", optionCount: 4, correct: true, confidence: 1, miss: { label: "right", steps: 0, distance: 0 } },
+    { domain: "health", optionCount: 4, correct: false, confidence: 1, miss: { label: "close", steps: 1, distance: 1 / 3, direction: "high" } },
+    { domain: "health", optionCount: 4, correct: false, confidence: 1, miss: { label: "far", steps: 3, distance: 1, direction: "high" } },
+    { domain: "health", optionCount: 5, correct: false, confidence: 1, miss: { label: "off", steps: 2, distance: 0.5 } },
+    { domain: "health", optionCount: 2, correct: false, confidence: 1, miss: { label: "missed" } },
+    { domain: "health", optionCount: 2, correct: false, confidence: 1 },
+  ]);
+  assert.deepEqual({ ...s.miss, distance: 0 }, { scored: 3, close: 1, off: 1, far: 1, distance: 0, high: 2, low: 0 });
+  close(s.miss!.distance, 1 / 3 + 1 + 0.5);
+  close(meanMissDistance(s.miss!)!, (1 / 3 + 1.5) / 3);
+  assert.equal(missVerdict(s.miss!), "Some near, some far");
+  assert.equal(missLean(s.miss!), "high");
+  assert.equal(missLean({ high: 1, low: 0 }), null, "too few to call");
+  assert.equal(missLean({ high: 3, low: 2 }), "even");
+  assert.equal(missVerdict({ scored: 4, close: 0, off: 1, far: 3, distance: 3.5, high: 0, low: 0 }), "Way off the mark");
+  assert.equal(missVerdict({ scored: 4, close: 3, off: 1, far: 0, distance: 1.5, high: 0, low: 0 }), "Near misses");
+  assert.equal(missVerdict({ scored: 0, close: 0, off: 0, far: 0, distance: 0, high: 0, low: 0 }), null);
 });
