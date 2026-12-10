@@ -1,0 +1,37 @@
+{
+  "id": "extreme-poverty-trend",
+  "domain": "economics",
+  "tags": [
+    "poverty",
+    "rosling"
+  ],
+  "type": "trend",
+  "prompt": "In the last 20 years, the share of the world population living in extreme poverty has\u2026",
+  "options": [
+    "Almost doubled",
+    "Stayed about the same",
+    "Fallen by more than half"
+  ],
+  "answer": 2,
+  "figure": "placeholder fixture, replaced by the pilot batch",
+  "figure_year": 2022,
+  "explanation": "Placeholder fixture used to test the validator before the pilot batch lands.",
+  "misconception": {
+    "belief": "Most people think extreme poverty has risen or stayed flat.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Placeholder",
+      "publisher": "World Bank",
+      "kind": "world-bank",
+      "url": "https://pip.worldbank.org/",
+      "excerpt": "Placeholder excerpt for the validator fixture.",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "draft"
+}
