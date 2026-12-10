@@ -1,133 +1,136 @@
 import type { Metadata } from "next";
-import { DomainFilter } from "@/components/DomainFilter";
-import { SampleBanner } from "@/components/SampleBanner";
-import { isSampleBank } from "@/lib/bank";
-import { readDoc } from "@/lib/docs";
-import { DOMAINS } from "@/lib/domains";
+import Link from "next/link";
+import { readDocSections } from "@/lib/docs";
 import { fullQuestions } from "@/lib/questions-full";
-import type { Question } from "@/lib/schema";
 import { REPO_URL } from "@/lib/site";
 
-const doc = readDoc("methodology.md");
+const doc = readDocSections("methodology.md");
 
 export const metadata: Metadata = {
   title: doc?.title ?? "Methodology and sources",
-  description: doc?.description ?? "How every Worldview question is chosen, sourced and checked, with the full source list.",
+  description: doc?.description ?? "How every Worldview question is chosen, sourced and checked.",
 };
 
+const STEP = /^(\d+)\.\s+(.+)$/;
+
 export default function MethodologyPage() {
-  const groups = DOMAINS.map((d) => ({ ...d, questions: fullQuestions.filter((q) => q.domain === d.id) })).filter((g) => g.questions.length > 0);
+  if (!doc) {
+    return (
+      <article className="flex flex-col gap-10">
+        <h1 className="font-serif text-4xl font-semibold">Methodology and sources</h1>
+        <p className="max-w-prose leading-relaxed text-muted">
+          The full methodology is being written. The question format is documented in the{" "}
+          <a href={`${REPO_URL}/blob/main/docs/question-format.md`} className="text-ink underline">
+            repository
+          </a>
+          .
+        </p>
+        <BankCard />
+      </article>
+    );
+  }
+
+  const steps = doc.sections.filter((s) => STEP.test(s.title));
+  const others = doc.sections.filter((s) => !STEP.test(s.title));
+  const toc = [
+    ...(steps.length ? [{ id: "pipeline", title: "The pipeline" }] : []),
+    ...others.map((s) => ({ id: s.id, title: s.title })),
+  ];
 
   return (
-    <div className="flex flex-col gap-14">
-      {doc ? (
-        <div className="prose" dangerouslySetInnerHTML={{ __html: doc.html }} />
-      ) : (
-        <section className="flex flex-col gap-4">
-          <h1 className="font-serif text-4xl font-semibold">Methodology and sources</h1>
-          <p className="max-w-prose leading-relaxed text-muted">
-            The full methodology is being written. In short: every question passes five filters, is backed by an official source or a
-            peer-reviewed meta-analysis quoted word for word, and is checked by an adversarial reviewer before it ships. The question format is
-            documented in the{" "}
-            <a href={`${REPO_URL}/blob/main/docs/question-format.md`} className="text-ink underline">
-              repository
-            </a>
-            .
-          </p>
-        </section>
-      )}
+    <div className="relative">
+      <aside aria-label="On this page" className="absolute top-0 left-full ml-12 hidden h-full w-44 xl:block">
+        <nav className="sticky top-8 flex flex-col gap-3 text-sm">
+          <p className="text-xs font-semibold tracking-wide text-muted uppercase">On this page</p>
+          <ul className="flex flex-col gap-2 border-l border-line">
+            {toc.map((t) => (
+              <li key={t.id}>
+                <a href={`#${t.id}`} className="-ml-px block border-l border-transparent pl-3 text-muted no-underline hover:border-accent hover:text-ink" dangerouslySetInnerHTML={{ __html: t.title }} />
+              </li>
+            ))}
+            <li>
+              <Link href="/questions" className="-ml-px block border-l border-transparent pl-3 text-accent no-underline hover:border-accent">
+                Question bank →
+              </Link>
+            </li>
+          </ul>
+        </nav>
+      </aside>
 
-      <section aria-labelledby="sources-h" className="flex flex-col gap-6">
-        <div className="flex flex-col gap-2">
-          <h2 id="sources-h" className="font-serif text-3xl font-semibold">
-            Every question and its sources
-          </h2>
-          <p className="max-w-prose leading-relaxed text-muted">
-            Every question in the bank with its sources. Open a question to see its answer, the exact figure and the quoted evidence. Found an error or a better source?{" "}
-            <a href={`${REPO_URL}/issues/new`} className="text-ink underline">
-              Open an issue
-            </a>
-            .
-          </p>
-        </div>
-        {isSampleBank && <SampleBanner />}
+      <article className="flex flex-col gap-14">
+        <header className="prose flex flex-col">
+          <h1>Methodology</h1>
+          <div dangerouslySetInnerHTML={{ __html: doc.intro }} />
+        </header>
 
-        {groups.length === 0 ? (
-          <p className="rounded-xl border border-line bg-surface p-6 leading-relaxed">
-            No questions have shipped yet. The bank is being built; each question will appear here with its sources as soon as it passes review.
-          </p>
-        ) : (
-          <>
-            <DomainFilter domains={groups.map((g) => ({ id: g.id, name: g.name, count: g.questions.length }))}>
-              {groups.map((g) => (
-                <section key={g.id} id={`d-${g.id}`} data-domain={g.id} aria-labelledby={`d-${g.id}-h`} className="flex scroll-mt-6 flex-col gap-3">
-                  <h3 id={`d-${g.id}-h`} className="font-serif text-2xl font-semibold">
-                    {g.name}
-                  </h3>
-                  <ol className="flex flex-col gap-2">
-                    {g.questions.map((q) => (
-                      <QuestionSources key={q.id} q={q} />
-                    ))}
-                  </ol>
-                </section>
-              ))}
-            </DomainFilter>
-          </>
+        <BankCard />
+
+        {steps.length > 0 && (
+          <section aria-labelledby="pipeline" className="flex flex-col gap-6">
+            <h2 id="pipeline" className="scroll-mt-6 font-serif text-[1.75rem] leading-tight font-semibold">
+              The pipeline
+            </h2>
+            <ol className="flex flex-col">
+              {steps.map((s, i) => {
+                const [, n, title] = STEP.exec(s.title)!;
+                const last = i === steps.length - 1;
+                return (
+                  <li key={s.id} id={s.id} className="relative flex scroll-mt-6 gap-4 sm:gap-5">
+                    {!last && <span aria-hidden="true" className="absolute top-10 bottom-0 left-[1.1875rem] w-px bg-line" />}
+                    <span
+                      aria-hidden="true"
+                      className="relative flex size-10 shrink-0 items-center justify-center rounded-full border border-accent bg-accent-soft font-serif text-lg font-semibold text-accent tabular-nums"
+                    >
+                      {n}
+                    </span>
+                    <div className={`flex min-w-0 flex-col gap-2 pt-1.5 ${last ? "" : "pb-8"}`}>
+                      <h3 className="text-lg font-semibold">
+                        <span className="sr-only">Step {n}: </span>
+                        <span dangerouslySetInnerHTML={{ __html: title }} />
+                      </h3>
+                      <div className="prose text-base!" dangerouslySetInnerHTML={{ __html: s.html }} />
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
         )}
-      </section>
+
+        {others.map((s) => (
+          <section key={s.id} aria-labelledby={s.id} className="flex flex-col gap-4">
+            <h2 id={s.id} className="scroll-mt-6 font-serif text-[1.75rem] leading-tight font-semibold" dangerouslySetInnerHTML={{ __html: s.title }} />
+            {s.id === "scoring" ? (
+              // "**Term**: definition" items as cards: the term becomes the card's title, so drop its colon.
+              <div className="prose prose-defs" dangerouslySetInnerHTML={{ __html: s.html.replace(/(<li><strong>[^<]+<\/strong>):\s*(\w?)/g, (_, term: string, c: string) => `${term} ${c.toUpperCase()}`) }} />
+            ) : (
+              <div className="prose" dangerouslySetInnerHTML={{ __html: s.html }} />
+            )}
+          </section>
+        ))}
+
+        <BankCard />
+      </article>
     </div>
   );
 }
 
-function QuestionSources({ q }: { q: Question }) {
-  // The answer, figure and quoted excerpts sit behind the expander so browsing
-  // the list doesn't give the bank away; the sources themselves stay visible.
+function BankCard() {
+  const n = fullQuestions.length;
   return (
-    <li id={q.id} className="flex scroll-mt-6 flex-col gap-3 rounded-xl border border-line bg-surface p-4">
-      <p className="leading-snug">{q.prompt}</p>
-      <p className="text-sm text-muted">
-        {q.sources.length === 1 ? "Source: " : "Sources: "}
-        {q.sources.map((s, i) => (
-          <span key={i}>
-            {i > 0 && "; "}
-            <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-ink underline">
-              {s.publisher}, {s.title} ({s.year})
-            </a>
-          </span>
-        ))}
-      </p>
-      <details className="group">
-        <summary className="flex min-h-10 cursor-pointer list-none items-center gap-2 text-sm font-medium text-accent">
-          <span aria-hidden="true" className="transition group-open:rotate-90">
-            ›
-          </span>
-          Answer, figure and quoted evidence
-        </summary>
-        <div className="mt-2 flex flex-col gap-4 border-t border-line pt-4 text-sm leading-relaxed">
-          <p>
-            <span className="font-medium">Answer: </span>
-            {q.options[q.answer]}
-          </p>
-          <p>
-            <span className="font-medium">Figure: </span>
-            {q.figure} ({q.figure_year})
-          </p>
-          <ul className="flex flex-col gap-4">
-            {q.sources.map((s, i) => (
-              <li key={i} className="flex flex-col gap-1.5">
-                <span className="font-medium">
-                  {s.publisher} ({s.year})
-                </span>
-                <blockquote className="border-l-2 border-line pl-3 text-muted italic">“{s.excerpt}”</blockquote>
-                {s.locator && <p className="text-xs text-muted">Location: {s.locator}</p>}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </details>
-      <p className="text-xs text-muted">
-        Last verified {q.last_verified} · review after {q.review_after} · id <code className="font-mono">{q.id}</code>
-      </p>
-    </li>
+    <Link
+      href="/questions"
+      className="group flex items-center justify-between gap-4 rounded-xl border border-line bg-surface p-5 no-underline shadow-sm transition hover:border-accent hover:shadow-md"
+    >
+      <span className="flex flex-col gap-1">
+        <span className="font-serif text-xl font-semibold">Browse the question bank</span>
+        <span className="text-sm leading-relaxed text-muted">
+          {n > 0 ? `All ${n} questions` : "Every question"} with the answer, the exact figure and the quoted evidence. Search, filter by domain, report a problem.
+        </span>
+      </span>
+      <span aria-hidden="true" className="text-2xl text-accent transition group-hover:translate-x-0.5">
+        →
+      </span>
+    </Link>
   );
 }

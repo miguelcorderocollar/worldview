@@ -475,6 +475,10 @@ function Results({ run, byId, slug, name, onRestart }: { run: Run; byId: Map<str
                       <a href={q.source.url} target="_blank" rel="noopener noreferrer" className="text-ink underline">
                         {q.source.publisher}, {q.source.title} ({q.source.year})
                       </a>
+                      {" · "}
+                      <Link href={`/questions#${q.id}`} className="text-ink underline">
+                        All sources and evidence
+                      </Link>
                     </p>
                   </div>
                 </details>

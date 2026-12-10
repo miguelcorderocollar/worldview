@@ -52,3 +52,34 @@ export function readDoc(name: string): Doc | null {
     html: marked.parse(body, { async: false }),
   };
 }
+
+export interface DocSection {
+  id: string;
+  title: string;
+  html: string;
+}
+
+const slug = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/<[^>]+>/g, "")
+    .replace(/&[a-z#0-9]+;/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+/**
+ * The same doc split at its level-2 headings, so a page can lay sections out
+ * on its own (a step list, a table of contents). `intro` is everything before
+ * the first `##`, without the `#` title.
+ */
+export function readDocSections(name: string): (Doc & { intro: string; sections: DocSection[] }) | null {
+  const doc = readDoc(name);
+  if (!doc) return null;
+  const [head, ...rest] = doc.html.split(/(?=<h2[^>]*>)/);
+  const sections = rest.map((chunk) => {
+    const m = /^<h2[^>]*>([\s\S]*?)<\/h2>\s*/.exec(chunk);
+    const title = m?.[1] ?? "";
+    return { id: slug(title), title, html: chunk.slice(m?.[0].length ?? 0) };
+  });
+  return { ...doc, intro: head.replace(/<h1[^>]*>[\s\S]*?<\/h1>\s*/, ""), sections };
+}

@@ -217,3 +217,27 @@ a {
   border: 0;
   border-top: 1px solid var(--line);
 }
+
+/* A Markdown list of "**Term**: definition" items laid out as compact cards (methodology scoring). */
+.prose-defs ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+.prose-defs li + li {
+  margin-top: 0;
+}
+.prose-defs li {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  font-size: 0.975rem;
+  line-height: 1.6;
+}
+.prose-defs li > strong:first-child {
+  display: block;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 1.1rem;
+}

@@ -87,7 +87,8 @@ export default function Home() {
         <p className="max-w-prose leading-relaxed text-muted">
           Including the topics people avoid: differences between men and women, between populations, and between countries and cultures.
           Measured facts only, from the strictest sources. <Link href="/why" className="text-ink underline">Why this matters</Link> ·{" "}
-          <Link href="/methodology" className="text-ink underline">How questions are sourced</Link>
+          <Link href="/methodology" className="text-ink underline">How questions are sourced</Link> ·{" "}
+          <Link href="/questions" className="text-ink underline">Browse every question</Link>
         </p>
       </section>
     </div>
