@@ -7,7 +7,7 @@
     "health"
   ],
   "type": "level",
-  "prompt": "In 2024, about how many people worldwide lacked access to clean fuels and technologies for cooking?",
+  "prompt": "In 2024, about how many people worldwide lacked clean cooking: fuels and stoves that keep harmful smoke low, such as gas or electric stoves?",
   "options": [
     "About 0.2 billion",
     "About 0.5 billion",
@@ -50,7 +50,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_notes": "Checked against the SEforALL PDF raw text and WHO fact sheet HTML. Edits: the quoted excerpt 'There are ~2 billion people in the world without access...' and the '1,990.9 million' figure were not in the PDF text (chart text is not extractable; table gives 1,991 and 3,014 million); replaced the excerpt with the verbatim sentence on the PDF ('around 2 billion people without access to clean fuels and technologies for cooking') and the figure with the table values. SEforALL notes its totals are its own country aggregation, slightly below the World Bank/ESMAP headline, so the WHO fact sheet (2.1 billion cooking with polluting fuels, Dec 2025) was added as a second, independent official source; both put the answer far from 1 billion. Asia fell from ~2.1 bn to ~911 m since 2010 and Africa is the only region still rising (both in the PDF). Still 'about 2 billion' is the only defensible option.",
+    "checker_notes": "Checked against the SEforALL PDF raw text and WHO fact sheet HTML. Edits: the quoted excerpt 'There are ~2 billion people in the world without access...' and the '1,990.9 million' figure were not in the PDF text (chart text is not extractable; table gives 1,991 and 3,014 million); replaced the excerpt with the verbatim sentence on the PDF ('around 2 billion people without access to clean fuels and technologies for cooking') and the figure with the table values. SEforALL notes its totals are its own country aggregation, slightly below the World Bank/ESMAP headline, so the WHO fact sheet (2.1 billion cooking with polluting fuels, Dec 2025) was added as a second, independent official source; both put the answer far from 1 billion. Asia fell from ~2.1 bn to ~911 m since 2010 and Africa is the only region still rising (both in the PDF). Still 'about 2 billion' is the only defensible option. Fix round (coordinator): plain-language pass: prompt explains 'clean fuels and technologies' in plain words.",
     "checker_verdict": "pass-with-edits"
   }
 }

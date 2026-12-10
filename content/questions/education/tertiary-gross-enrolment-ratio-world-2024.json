@@ -5,7 +5,7 @@
     "enrolment"
   ],
   "type": "level",
-  "prompt": "The gross enrolment ratio in tertiary education compares total enrolment, whatever the students' age, with the population of the age group that officially corresponds to tertiary education. Worldwide, about what was it in 2024?",
+  "prompt": "Worldwide in 2024, the number of students in higher education equalled roughly what share of the population of the usual university age?",
   "options": [
     "About 10%",
     "About 20%",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Re-fetched World Bank API: world SE.TER.ENRR = 43.615 (2024), 43.198 (2023), 19.484 (2000), matches figure; definition text matches sourceNote verbatim. Edit: the excerpt contained no figure, so the JSON data row for 2024 was added to the excerpt and the locator clarified. Answer (about 45%) clearly separated from 20% and 70%. Caveats: GER counts students of any age, so is not a share of young people (explanation already says so); the misconception 'tertiary is still elite' has no cited survey; the source is the UIS series as republished by the World Bank, no second source (UNESCO UIS) checked."
+    "checker_notes": "Re-fetched World Bank API: world SE.TER.ENRR = 43.615 (2024), 43.198 (2023), 19.484 (2000), matches figure; definition text matches sourceNote verbatim. Edit: the excerpt contained no figure, so the JSON data row for 2024 was added to the excerpt and the locator clarified. Answer (about 45%) clearly separated from 20% and 70%. Caveats: GER counts students of any age, so is not a share of young people (explanation already says so); the misconception 'tertiary is still elite' has no cited survey; the source is the UIS series as republished by the World Bank, no second source (UNESCO UIS) checked. Fix round (coordinator): plain-language pass: prompt simplified; the gross-ratio definition (students of any age) stays in the explanation."
   }
 }

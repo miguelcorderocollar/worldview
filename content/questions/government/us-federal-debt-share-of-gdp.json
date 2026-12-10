@@ -6,7 +6,7 @@
     "public-finance"
   ],
   "type": "level",
-  "prompt": "At the end of fiscal year 2025, roughly how large was US federal debt held by the public (debt owed to investors, the Federal Reserve and others outside federal government accounts) as a share of the country's annual economic output (GDP)?",
+  "prompt": "At the end of fiscal year 2025, US federal debt held by the public (owed to investors, the Federal Reserve and others outside the government) equalled about what share of a year's US economic output (GDP)?",
   "options": [
     "About 40%",
     "About 65%",
@@ -51,6 +51,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Parsed hist07z1_fy2027.xlsx (FY2027 Budget, latest): FY2025 held by the public 30,167,224 $m = 99.5% of GDP, gross 123.3%; title cell matches the excerpt verbatim (double space included). 'About 100%' clearly separated; the prompt defines the held-by-the-public measure, so the gross 123% does not make 150% defensible. SUERF excerpt verbatim in the PDF text; 13 countries, 27,000 respondents, April-May 2024 confirmed. Checked the US specifically in Figure 1: US median perceived ~70%, upper quartile ~100%, below both the plotted actual (~120%) and 99.5%, so the misconception holds for the US. Edits: source URL now points at the spreadsheet that contains the excerpt (landing page in locator); locator records the US chart reading. 'About 65%' is a good distractor near the US median guess."
+    "checker_notes": "Parsed hist07z1_fy2027.xlsx (FY2027 Budget, latest): FY2025 held by the public 30,167,224 $m = 99.5% of GDP, gross 123.3%; title cell matches the excerpt verbatim (double space included). 'About 100%' clearly separated; the prompt defines the held-by-the-public measure, so the gross 123% does not make 150% defensible. SUERF excerpt verbatim in the PDF text; 13 countries, 27,000 respondents, April-May 2024 confirmed. Checked the US specifically in Figure 1: US median perceived ~70%, upper quartile ~100%, below both the plotted actual (~120%) and 99.5%, so the misconception holds for the US. Edits: source URL now points at the spreadsheet that contains the excerpt (landing page in locator); locator records the US chart reading. 'About 65%' is a good distractor near the US median guess. Fix round (coordinator): plain-language pass: prompt simplified, keeping the debt definition and GDP comparison."
   }
 }

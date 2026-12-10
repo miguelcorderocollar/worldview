@@ -6,7 +6,7 @@
     "music"
   ],
   "type": "level",
-  "prompt": "Meta-analyses of music studies asked how much of the differences in musicians' performance can be statistically accounted for by the amount of deliberate practice (structured activity meant to improve performance). Roughly how much?",
+  "prompt": "In reviews of music studies, how much of the difference in performance between musicians was explained by how much deliberate practice (structured practice to improve) they had done?",
   "options": [
     "Almost none (under 5%)",
     "About a fifth to two-fifths",
@@ -61,6 +61,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Abstracts re-read from Europe PMC (Macnamara 2014 PMID 24986855: 21% for music; Platz PMID 25018742: 13 studies, N=788, rc=0.61 CI .54-.67; excerpts verbatim). Read the 2018 corrigendum PDF: it changes music from 21% to 23% (r .46 to .48), so the figure was out of date; edited figure/explanation and added the corrigendum as a source. Answer unchanged ('a fifth to two-fifths' contains 21-23% and 37%; other options far away). Representativeness: the two music meta-analyses disagree mostly on operationalisation (Platz r is attenuation-corrected, includes all task-relevant practice); Ericsson's critique that the studies are not true deliberate practice and Hambrick et al.'s reply (about one third of reliable variance) are in the literature but not cited; wording 'can be statistically accounted for' avoids a causal claim. Not checked: Macnamara & Maitra 2019 violin replication."
+    "checker_notes": "Abstracts re-read from Europe PMC (Macnamara 2014 PMID 24986855: 21% for music; Platz PMID 25018742: 13 studies, N=788, rc=0.61 CI .54-.67; excerpts verbatim). Read the 2018 corrigendum PDF: it changes music from 21% to 23% (r .46 to .48), so the figure was out of date; edited figure/explanation and added the corrigendum as a source. Answer unchanged ('a fifth to two-fifths' contains 21-23% and 37%; other options far away). Representativeness: the two music meta-analyses disagree mostly on operationalisation (Platz r is attenuation-corrected, includes all task-relevant practice); Ericsson's critique that the studies are not true deliberate practice and Hambrick et al.'s reply (about one third of reliable variance) are in the literature but not cited; wording 'can be statistically accounted for' avoids a causal claim. Not checked: Macnamara & Maitra 2019 violin replication. Fix round (coordinator): plain-language pass: prompt simplified, keeping 'explained' (share of variance) and the definition of deliberate practice."
   }
 }

@@ -7,7 +7,7 @@
     "violence"
   ],
   "type": "level",
-  "prompt": "Of the people brought into formal contact with the police as suspects in intentional homicides (countries with data, 2021), roughly what share were male?",
+  "prompt": "In countries with data for 2021, what share of people formally dealt with by police as suspects in intentional killings were men or boys?",
   "options": [
     "About 50%",
     "About 70%",
@@ -53,6 +53,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Verified the press-release excerpt verbatim (raw HTML) and the GSH 2023 Fig. 3 title and values (91/90/90/91%, 50-country series) on PDF p. 151. GSH 2023 is still the latest (4th) edition per the UNODC study page. Options are well separated; both errors named fairly; causal_claim none is honest. Edits: made the misconception belief a more plausible error (male share well below 90%) and corrected the locator to the PDF page. Caveat for Miguel: no survey backs the misconception and many people may already guess ~90%, so filter 3 (prone to systematic error) is the weakest point; consider replacing if pilot data show high accuracy."
+    "checker_notes": "Verified the press-release excerpt verbatim (raw HTML) and the GSH 2023 Fig. 3 title and values (91/90/90/91%, 50-country series) on PDF p. 151. GSH 2023 is still the latest (4th) edition per the UNODC study page. Options are well separated; both errors named fairly; causal_claim none is honest. Edits: made the misconception belief a more plausible error (male share well below 90%) and corrected the locator to the PDF page. Caveat for Miguel: no survey backs the misconception and many people may already guess ~90%, so filter 3 (prone to systematic error) is the weakest point; consider replacing if pilot data show high accuracy. Fix round (coordinator): plain-language pass: prompt simplified, keeping suspects, formal police contact, coverage and year."
   }
 }

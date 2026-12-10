@@ -7,7 +7,7 @@
     "v-dem"
   ],
   "type": "level",
-  "prompt": "According to the V-Dem Institute's Democracy Report 2026, roughly what share of the world's population lived in autocracies (closed and electoral) at the end of 2025?",
+  "prompt": "What share of the world's people lived in autocracies at the end of 2025, as classified by the V-Dem Institute (counting autocracies with and without multiparty elections)?",
   "options": [
     "About 25%",
     "About 45%",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "V-Dem Democracy Report 2026 PDF text: both excerpts verbatim (74% / 26%, 2bn vs 6bn, 92 autocracies and 87 democracies). 92 + 87 = 179 matches the explanation. Source kind other-official is honest (expert-coded research dataset). Edit: the explanation now says the figure follows V-Dem's classification (closed plus electoral autocracies) and that other regime indices classify countries differently, since the answer depends on one index; the prompt already attributes the figure to V-Dem. 'About 75%' is clearly separated from 60%."
+    "checker_notes": "V-Dem Democracy Report 2026 PDF text: both excerpts verbatim (74% / 26%, 2bn vs 6bn, 92 autocracies and 87 democracies). 92 + 87 = 179 matches the explanation. Source kind other-official is honest (expert-coded research dataset). Edit: the explanation now says the figure follows V-Dem's classification (closed plus electoral autocracies) and that other regime indices classify countries differently, since the answer depends on one index; the prompt already attributes the figure to V-Dem. 'About 75%' is clearly separated from 60%. Fix round (coordinator): plain-language pass: prompt explains V-Dem's closed and electoral autocracy categories in plain words."
   }
 }

@@ -7,7 +7,7 @@
     "pew"
   ],
   "type": "level",
-  "prompt": "In a 2023 Pew survey of 24 countries, people were asked whether rule by a strong leader who can decide without interference from parliament or the courts, or rule by the military, would be a good way to govern. In the median country, what share backed at least one of the two?",
+  "prompt": "In Pew's 2023 survey of 24 countries, what share backed military rule, or a strong leader who decides without interference from parliament or the courts (either counts), in the middle (median) country?",
   "options": [
     "About 1 in 20",
     "About 1 in 3",
@@ -53,6 +53,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Both excerpts verified verbatim (the '[...]' joins two sentences of the same paragraph); 'higher in middle-income countries' is on the page. Edited the prompt to Pew's wording ('without interference from parliament or the courts', 'a good way to govern'): the draft's 'without parliament or courts' described a harsher system than the one asked. Fixed locators: fieldwork dates and sample (27,285 + 3,576 = 30,861) are on the short-read page, not the second page. 31% vs 'about 1 in 3' clearly separated from 1 in 20 and half. Non-representative country set disclosed; both errors named; causal_claim none correct. Misconception has no survey backing."
+    "checker_notes": "Both excerpts verified verbatim (the '[...]' joins two sentences of the same paragraph); 'higher in middle-income countries' is on the page. Edited the prompt to Pew's wording ('without interference from parliament or the courts', 'a good way to govern'): the draft's 'without parliament or courts' described a harsher system than the one asked. Fixed locators: fieldwork dates and sample (27,285 + 3,576 = 30,861) are on the short-read page, not the second page. 31% vs 'about 1 in 3' clearly separated from 1 in 20 and half. Non-representative country set disclosed; both errors named; causal_claim none correct. Misconception has no survey backing. Fix round (coordinator): plain-language pass: prompt simplified, keeping both systems and that backing either counts."
   }
 }

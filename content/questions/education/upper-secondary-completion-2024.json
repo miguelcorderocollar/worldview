@@ -5,7 +5,7 @@
     "sdg4"
   ],
   "type": "level",
-  "prompt": "According to the UN's 2026 Sustainable Development Goals report, about what share of young people worldwide completed upper secondary education in 2024?",
+  "prompt": "According to the UN, what share of young people worldwide finished upper secondary school (the last stage of high school) in 2024?",
   "options": [
     "About 25%",
     "About 40%",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Raw HTML of unstats.un.org SDG Report 2026 Goal 4 re-read: excerpt verbatim (53 to 61 per cent upper secondary; sub-Saharan Africa 28 per cent). Completion rate undefined on page (flagged). Option 60% clearly separated from 40% and 80%. Same source as the out-of-school question, so the two are not independent. No duplicate among existing education files (girls-primary-completion, learning-poverty, adult-literacy cover other topics)."
+    "checker_notes": "Raw HTML of unstats.un.org SDG Report 2026 Goal 4 re-read: excerpt verbatim (53 to 61 per cent upper secondary; sub-Saharan Africa 28 per cent). Completion rate undefined on page (flagged). Option 60% clearly separated from 40% and 80%. Same source as the out-of-school question, so the two are not independent. No duplicate among existing education files (girls-primary-completion, learning-poverty, adult-literacy cover other topics). Fix round (coordinator): plain-language pass: prompt simplified; the proposed cohort definition was not added because the cited SDG page does not define the rate."
   }
 }

@@ -6,7 +6,7 @@
     "who"
   ],
   "type": "trend",
-  "prompt": "Since 2000, how has the global maternal mortality ratio (maternal deaths per 100,000 live births) changed?",
+  "prompt": "Worldwide, how did deaths from pregnancy or childbirth per 100,000 live births change from 2000 to 2023?",
   "options": [
     "Barely changed",
     "Fallen by about 40%",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "2026-12-10 check. Raw WHO fact sheet HTML: 'dropped by about 40% worldwide' (2000-2023), 197 per 100 000, 260 000 deaths, target below 70 by 2030 all present. Sub-Saharan Africa also fell 40%, so no regional reversal."
+    "checker_notes": "2026-12-10 check. Raw WHO fact sheet HTML: 'dropped by about 40% worldwide' (2000-2023), 197 per 100 000, 260 000 deaths, target below 70 by 2030 all present. Sub-Saharan Africa also fell 40%, so no regional reversal. Fix round (coordinator): plain-language pass: prompt: maternal mortality ratio in plain words, end year stated."
   }
 }

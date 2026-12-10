@@ -5,17 +5,17 @@
     "replication"
   ],
   "type": "level",
-  "prompt": "Two large preregistered multi-lab replications (2016 and 2021) tested the standard lab procedure for 'ego depletion' (a first self-control task impairing performance on a second). How large was the average effect in Cohen's d?",
+  "prompt": "How much did doing one self-control task affect performance on a second task in two large studies run across many labs, published in 2016 and 2021?",
   "options": [
-    "Large (d about 0.8)",
-    "Medium (d about 0.5)",
-    "Small (d about 0.3)",
-    "Essentially zero (d below 0.1)"
+    "Large, about 80% of the usual spread in scores",
+    "Medium, about 50% of the usual spread",
+    "Small, about 30% of the usual spread",
+    "Nearly zero, under 10% of the usual spread"
   ],
   "answer": 3,
   "figure": "d = 0.04 (95% CI -0.07 to 0.15; 23 labs, N = 2,141) in 2016; d = 0.06 (36 labs, N = 3,531) in 2021",
   "figure_year": 2021,
-  "explanation": "Both registered multi-lab replications found effects near zero for the standard laboratory tasks. This does not show that self-control does not exist, only that this particular task-sequence effect did not replicate.",
+  "explanation": "Both registered multi-lab replications found effects near zero for the standard laboratory tasks (d = 0.04 and 0.06, where d is the difference as a share of the usual spread in scores, the standard deviation). This does not show that self-control does not exist, only that this particular task-sequence effect did not replicate.",
   "misconception": {
     "belief": "Willpower is a depletable resource, as the classic lab effect (medium-sized in early meta-analyses) suggested.",
     "direction": "overestimate"
@@ -50,6 +50,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Both abstracts verified (PubMed/Crossref): k=23, N=2,141, d=0.04 CI [-0.07,0.15]; k=36, N=3,531, d=0.06. Edit: source uses a true minus sign (U+2212) in the CI; excerpt now matches verbatim. Both d<0.1 (2021 exploratory full-sample d=0.08 is also <0.1). Explanation properly limits claim to the task paradigm."
+    "checker_notes": "Both abstracts verified (PubMed/Crossref): k=23, N=2,141, d=0.04 CI [-0.07,0.15]; k=36, N=3,531, d=0.06. Edit: source uses a true minus sign (U+2212) in the CI; excerpt now matches verbatim. Both d<0.1 (2021 exploratory full-sample d=0.08 is also <0.1). Explanation properly limits claim to the task paradigm. Fix round (coordinator): plain-language pass: prompt simplified and Cohen's d options restated as shares of the usual spread (0.8/0.5/0.3/<0.1 unchanged), with d explained in the explanation."
   }
 }

@@ -6,7 +6,7 @@
     "who"
   ],
   "type": "level",
-  "prompt": "What share of all deaths worldwide are caused by noncommunicable diseases such as heart disease, cancer, diabetes and chronic lung disease?",
+  "prompt": "What share of deaths worldwide in 2023 came from diseases that don't spread from person to person, such as heart disease, cancer, diabetes and chronic lung disease?",
   "options": [
     "About 15%",
     "About 35%",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "2026-12-10 check. Raw WHO fact sheet HTML (8 Dec 2026): 45 million, 74% in 2023 and 73% of NCD deaths in LMIC verbatim. 75% is nearest option, 55% far. Global question; the share is lower in low-income countries but the prompt says worldwide."
+    "checker_notes": "2026-12-10 check. Raw WHO fact sheet HTML (8 Dec 2026): 45 million, 74% in 2023 and 73% of NCD deaths in LMIC verbatim. 75% is nearest option, 55% far. Global question; the share is lower in low-income countries but the prompt says worldwide. Fix round (coordinator): plain-language pass: prompt: 'noncommunicable' in plain words, year stated."
   }
 }

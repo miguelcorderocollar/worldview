@@ -7,7 +7,7 @@
     "gallup"
   ],
   "type": "level",
-  "prompt": "The Gallup World Poll asks adults in over 100 countries: \"Is religion an important part of your daily life?\" In the median country in 2024, what share said yes?",
+  "prompt": "Gallup asked adults in over 100 countries in 2024: \"Is religion an important part of your daily life?\" In the middle (median) country, what share said yes?",
   "options": [
     "About 35%",
     "About 55%",
@@ -17,7 +17,7 @@
   "answer": 2,
   "figure": "Global median of 83% said religion is important in their daily life (Gallup World Poll, 2024); OECD median 36%",
   "figure_year": 2024,
-  "explanation": "In the typical country more than four in five adults say religion is an important part of daily life, and the global median has averaged 81% since 2007. Rich countries are the exception: the median across the 38 OECD countries was 36%. In Gallup's country table the share ranges from 17% in Norway to 100% in Niger.",
+  "explanation": "In the typical country more than four in five adults say religion is an important part of daily life, and the global median has averaged 81% since 2007. The median was much lower across the 38 OECD countries, at 36%. In Gallup's country table the share ranges from 17% in Norway to 100% in Niger.",
   "misconception": {
     "belief": "Religion is fading worldwide, so only a minority in the typical country still says it matters in daily life.",
     "direction": "underestimate",
@@ -53,6 +53,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Both excerpts verbatim in the raw HTML (Gallup article of November 13, 2025; IHSN codebook WP119, which gives the exact item wording). The chart's global-median series has 18 values for 2007–2024, the last 83; OECD 36 on the page. Recomputed from the article's country table (139 countries, '% Religion important', latest year per country): median 83, min Norway 17, max Niger 100; Japan 21, Sweden 21. Gallup reports % yes of all respondents; DK handling not stated. World Poll covers about 140 countries, so the median country is close to a world description, and the prompt asks for the median country, not people. 83% clearly closest to 'About 80%' (95% is 12 points away). Both errors named; causal_claim none correct. Overlaps in theme only with us-belief-in-god-trend (US religiosity); not a duplicate. Misconception has no survey backing."
+    "checker_notes": "Both excerpts verbatim in the raw HTML (Gallup article of November 13, 2025; IHSN codebook WP119, which gives the exact item wording). The chart's global-median series has 18 values for 2007–2024, the last 83; OECD 36 on the page. Recomputed from the article's country table (139 countries, '% Religion important', latest year per country): median 83, min Norway 17, max Niger 100; Japan 21, Sweden 21. Gallup reports % yes of all respondents; DK handling not stated. World Poll covers about 140 countries, so the median country is close to a world description, and the prompt asks for the median country, not people. 83% clearly closest to 'About 80%' (95% is 12 points away). Both errors named; causal_claim none correct. Overlaps in theme only with us-belief-in-god-trend (US religiosity); not a duplicate. Misconception has no survey backing. Fix round (coordinator): replaced 'Rich countries are the exception' (overreach: e.g. UAE 82%) with the OECD median as a plain comparison, as the Codex review asked; prompt simplified, still asking for the median across all countries."
   }
 }

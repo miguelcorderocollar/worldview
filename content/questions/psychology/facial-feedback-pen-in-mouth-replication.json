@@ -5,7 +5,7 @@
     "replication"
   ],
   "type": "level",
-  "prompt": "In 1988 a study found people rated cartoons about 0.82 points funnier on a 10-point scale when holding a pen in their teeth ('smile') than in their lips ('pout'). In 2016, 17 labs ran the same procedure. What was the average difference they found?",
+  "prompt": "In 1988, people rated cartoons 0.82 points funnier out of 10 with a pen between their teeth than their lips. What difference did 17 labs find when they repeated the study in 2016?",
   "options": [
     "About 0.8 points, as in the original",
     "About 0.4 points, half the original",
@@ -50,6 +50,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Europe PMC abstracts (PMID 27784749, 36266452) re-read: both excerpts verbatim; 0.82, 0.03, CI -0.11 to 0.16, 17 labs, N=3,878, 19 countries all present. Explanation hedges correctly with Many Smiles result (other facial tasks do amplify happiness). Answer 'under 0.1' clear (CI upper bound 0.16 straddles 0.1, but the point estimate is 0.03 and other options are 0.2+). Prompt says 'In 2016, 17 labs ran' which is the publication year; minor."
+    "checker_notes": "Europe PMC abstracts (PMID 27784749, 36266452) re-read: both excerpts verbatim; 0.82, 0.03, CI -0.11 to 0.16, 17 labs, N=3,878, 19 countries all present. Explanation hedges correctly with Many Smiles result (other facial tasks do amplify happiness). Answer 'under 0.1' clear (CI upper bound 0.16 straddles 0.1, but the point estimate is 0.03 and other options are 0.2+). Prompt says 'In 2016, 17 labs ran' which is the publication year; minor. Fix round (coordinator): plain-language pass: prompt shortened, keeping the original result, scale and replication."
   }
 }

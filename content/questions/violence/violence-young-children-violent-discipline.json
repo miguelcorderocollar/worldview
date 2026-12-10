@@ -7,7 +7,7 @@
     "global"
   ],
   "type": "level",
-  "prompt": "Worldwide, what share of children under 5 regularly experience psychological aggression or physical punishment from caregivers at home?",
+  "prompt": "According to UNICEF's 2024 estimates, what share of children under 5 worldwide regularly face physical punishment or psychological aggression (such as shouting or insults) from caregivers at home?",
   "options": [
     "About 1 in 10",
     "About 1 in 4",
@@ -40,7 +40,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_notes": "UNICEF excerpt, 330 million, 100 countries and 52 per cent confirmed in raw HTML of the LAC mirror. 6 in 10 is clearly separated from 4 in 10 / 1 in 4. Caveat already noted: modelled from a subset of countries; newer Nov 2025 data brief could not be fetched (data.unicef.org returns 403), recheck at review. Prompt says 'regularly' as UNICEF does; neutral wording.",
+    "checker_notes": "UNICEF excerpt, 330 million, 100 countries and 52 per cent confirmed in raw HTML of the LAC mirror. 6 in 10 is clearly separated from 4 in 10 / 1 in 4. Caveat already noted: modelled from a subset of countries; newer Nov 2025 data brief could not be fetched (data.unicef.org returns 403), recheck at review. Prompt says 'regularly' as UNICEF does; neutral wording. Fix round (coordinator): plain-language pass: prompt names the 2024 UNICEF estimate and explains psychological aggression in plain words; 'regularly' kept from the source (the proposed 'past month' was not used in the prompt).",
     "checker_verdict": "pass"
   }
 }

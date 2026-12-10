@@ -7,7 +7,7 @@
     "regions"
   ],
   "type": "level",
-  "prompt": "In 2024, life expectancy at birth was highest in Spain's Comunidad de Madrid and lowest in Bulgaria's Severozapaden among the EU's regions. About how big was the gap between them?",
+  "prompt": "In 2024, how many years separated the EU regions with the highest and lowest life expectancy at birth, using Eurostat's regional figures?",
   "options": [
     "About 3 years",
     "About 6 years",
@@ -43,6 +43,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Excerpt verified verbatim against the raw HTML of the Eurostat news item of 13 March 2026 (first paragraph and 'Highest life expectancy in Comunidad de Madrid' section). Re-queried demo_r_mlifexp through the Eurostat API (2024, age Y_LT1, updated 2026-11-13): total 85.7 (ES30) and 73.9 (BG31), gap 11.8; men 70.1–83.5 (13.4), women 76.3/78.0–87.9 (9.9–11.6); exactly 5 EU NUTS 2 regions below 75.5. The answer 'about 12 years' holds for both sexes. Edit: added to the locator the dataset count (160 of 244 regions within 2 years of the EU average) behind the 'most regions' claim in the opposite error, which no cited text supported. Both errors named (uniform Europe / two Europes); causal_claim none is honest (no cause asserted). Misconception is argued, not measured."
+    "checker_notes": "Excerpt verified verbatim against the raw HTML of the Eurostat news item of 13 March 2026 (first paragraph and 'Highest life expectancy in Comunidad de Madrid' section). Re-queried demo_r_mlifexp through the Eurostat API (2024, age Y_LT1, updated 2026-11-13): total 85.7 (ES30) and 73.9 (BG31), gap 11.8; men 70.1–83.5 (13.4), women 76.3/78.0–87.9 (9.9–11.6); exactly 5 EU NUTS 2 regions below 75.5. The answer 'about 12 years' holds for both sexes. Edit: added to the locator the dataset count (160 of 244 regions within 2 years of the EU average) behind the 'most regions' claim in the opposite error, which no cited text supported. Both errors named (uniform Europe / two Europes); causal_claim none is honest (no cause asserted). Misconception is argued, not measured. Fix round (coordinator): plain-language pass: prompt leads with the gap; region names stay in the explanation."
   }
 }

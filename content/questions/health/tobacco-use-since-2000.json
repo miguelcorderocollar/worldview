@@ -6,7 +6,7 @@
     "who"
   ],
   "type": "trend",
-  "prompt": "Since 2000, how has the share of adults (aged 15 and over) worldwide who use tobacco changed?",
+  "prompt": "How did the share of people aged 15 and over worldwide who use tobacco change from 2000 to 2024?",
   "options": [
     "About the same share (around a third)",
     "Fallen from about a third to under a fifth",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "2026-12-10 check. WHO IRIS PDF text: 33.1% (2000), 26.2% (2010), 19.5% (2024), 19.2% (2025 projection) verbatim in 3.1.1 and Table 2 (age-standardized, both sexes); users 1.379bn to 1.202bn verbatim. Males 49.8 to 32.5 and females 16.5 to 6.6 so direction holds for both sexes. Modelled estimates."
+    "checker_notes": "2026-12-10 check. WHO IRIS PDF text: 33.1% (2000), 26.2% (2010), 19.5% (2024), 19.2% (2025 projection) verbatim in 3.1.1 and Table 2 (age-standardized, both sexes); users 1.379bn to 1.202bn verbatim. Males 49.8 to 32.5 and females 16.5 to 6.6 so direction holds for both sexes. Modelled estimates. Fix round (coordinator): plain-language pass: prompt names the end year (2024); the proposed age-adjustment clause was not added because it does not decide the answer."
   }
 }

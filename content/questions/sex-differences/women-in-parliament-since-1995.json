@@ -8,7 +8,7 @@
     "un-women"
   ],
   "type": "trend",
-  "prompt": "In 1995, women held about 11% of seats in national parliaments worldwide. What share did they hold on 1 January 2026?",
+  "prompt": "In 1995, women held about 11% of seats in national parliaments worldwide. What share of seats, counting all chambers, did they hold on 1 January 2026?",
   "options": [
     "About 11% (little change)",
     "About 18%",
@@ -16,9 +16,9 @@
     "About 45% (near parity)"
   ],
   "answer": 2,
-  "figure": "27.5% of national parliamentary seats held by women on 1 January 2026, up from 11% in 1995 (IPU data via UN Women)",
+  "figure": "27.5% of seats in all chambers of national parliaments held by women on 1 January 2026 (27.4% in lower or single chambers), up from 11.3% in 1995 (IPU)",
   "figure_year": 2026,
-  "explanation": "Women's share of parliamentary seats has risen from 11% in 1995 to 27.5% in 2026, but recent progress is slow (up only 0.3 points from 27.2% in 2025). Countries vary widely: seven have 50% or more women in their single or lower house, while 21 have under 10%.",
+  "explanation": "Women's share of parliamentary seats has risen from 11.3% in 1995 to 27.5% in 2026, but recent progress is slow (up only 0.3 points from 27.2% in 2025). Countries vary widely: seven have 50% or more women in their single or lower house, while 21 have under 10%.",
   "misconception": {
     "belief": "Women's representation in parliaments has barely changed since the 1990s.",
     "direction": "too-pessimistic",
@@ -31,9 +31,29 @@
       "publisher": "UN Women",
       "kind": "un-agency",
       "url": "https://www.unwomen.org/en/articles/facts-and-figures/facts-and-figures-womens-leadership-and-political-participation",
-      "excerpt": "Only 27.5 per cent of parliamentarians are women, up from 11 per cent in 1995 [7].Only seven countries have 50 per cent or more women in parliament in single or lower houses",
-      "locator": "Section 'Women in national parliaments'; footnote [7]: 'Inter-Parliamentary Union. Women in national parliaments, as of 1 January 2026.' Same section, also verbatim: 'Globally, there are 21 States in which women account for less than 10 per cent of parliamentarians in single or lower houses, including three lower chambers with no women at all [10].' Excerpt keeps the page's non-breaking space and missing space after '[7].' Same section, also verbatim: 'At the current rate of progress, gender parity in national legislative bodies will not be achieved before 2063 [11].' URL updated to the canonical address (the previous what-we-do URL 301-redirects here).",
+      "excerpt": "Only 27.5 per cent of parliamentarians are women, up from 11 per cent in 1995 [7]. […] Only seven countries have 50 per cent or more women in parliament in single or lower houses",
+      "locator": "Section 'Women in national parliaments'; footnote [7]: 'Inter-Parliamentary Union. Women in national parliaments, as of 1 January 2026.' Same section, also verbatim: 'Globally, there are 21 States in which women account for less than 10 per cent of parliamentarians in single or lower houses, including three lower chambers with no women at all [10].' The two sentences are separate list items on the page, joined here with […]; the non-breaking space is the page's Same section, also verbatim: 'At the current rate of progress, gender parity in national legislative bodies will not be achieved before 2063 [11].' URL updated to the canonical address (the previous what-we-do URL 301-redirects here).",
       "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Global and regional averages of women in national parliaments (as of 1 January 2026)",
+      "publisher": "Inter-Parliamentary Union (IPU Parline)",
+      "kind": "other-official",
+      "url": "https://data.ipu.org/women-averages/?date_month=01&date_year=2026",
+      "excerpt": "Percentage of women 27.4% 27.8% 27.5%",
+      "locator": "Table 'Global averages', 'Averages as of 1st January 2026'; columns: Lower chamber and unicameral | Upper chamber | All chambers (women 10,095 + 1,987 = 12,082 of 43,995 MPs with known gender).",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Women in parliament 1995-2025",
+      "publisher": "Inter-Parliamentary Union",
+      "kind": "other-official",
+      "url": "https://www.ipu.org/resources/publications/reports/2025-03/women-in-parliament-1995-2025",
+      "excerpt": "A new IPU report analysing three decades of women in national parliaments reveals that the percentage of seats held by women has risen from 11.3% in 1995 to 27.2% in 2025.",
+      "locator": "Report landing page, first paragraph.",
+      "year": 2025,
       "accessed": "2026-12-10"
     },
     {
@@ -54,6 +74,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "UN Women page (raw HTML): excerpt verbatim incl. nbsp and missing space after '[7].'; footnote [7] = IPU, as of 1 January 2026; '21 States ... less than 10 per cent' verbatim. IPU press release (6 March 2026) excerpt verbatim, 27.2% in 2025. Strict tier is met by UN Women (un-agency), not IPU alone. Edits: source URL changed to the canonical UN Women address (old one 301-redirects); added the sourced 'parity not before 2063' sentence to the locator to back the opposite error's 'not expected for decades'. 27.5% clearly 'about 27%'. Descriptive."
+    "checker_notes": "UN Women page (raw HTML): excerpt verbatim incl. nbsp and missing space after '[7].'; footnote [7] = IPU, as of 1 January 2026; '21 States ... less than 10 per cent' verbatim. IPU press release (6 March 2026) excerpt verbatim, 27.2% in 2025. Strict tier is met by UN Women (un-agency), not IPU alone. Edits: source URL changed to the canonical UN Women address (old one 301-redirects); added the sourced 'parity not before 2063' sentence to the locator to back the opposite error's 'not expected for decades'. 27.5% clearly 'about 27%'. Descriptive. Fix round (coordinator): per the Codex review, the prompt says 'counting all chambers' (IPU: 27.5% all chambers, 27.4% lower/single), the figure and explanation use IPU's 11.3% for 1995 (IPU 1995-2025 report page added), the IPU averages page is cited, and the UN Women excerpt now marks the break between its two list items with […]."
   }
 }

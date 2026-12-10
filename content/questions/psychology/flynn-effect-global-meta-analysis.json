@@ -6,7 +6,7 @@
     "trend"
   ],
   "type": "trend",
-  "prompt": "A meta-analysis of IQ test results from 31 countries between 1909 and 2013 asked how average full-scale IQ test performance changed over generations. What did it find?",
+  "prompt": "How did overall IQ test scores change per decade in a review combining results from 31 countries from 1909 to 2013?",
   "options": [
     "It fell by about 3 points per decade",
     "It stayed flat",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Europe PMC abstract (PMID 25987509) matches excerpt verbatim: 271 samples, almost 4 million, 31 countries, 0.28 full-scale per year. 2.8/decade is derived arithmetic and flagged in locator. Largest/most-cited meta-analysis; later work (recalled from memory, not re-verified) shows decline in recent decades, which the explanation covers ('decreased in more recent decades'), and the prompt is tied to 1909-2013. Distractor 'fell by 3 per decade' and 'rose 10/decade' clear. Note the figure year 2013 is the end of the data, published 2015."
+    "checker_notes": "Europe PMC abstract (PMID 25987509) matches excerpt verbatim: 271 samples, almost 4 million, 31 countries, 0.28 full-scale per year. 2.8/decade is derived arithmetic and flagged in locator. Largest/most-cited meta-analysis; later work (recalled from memory, not re-verified) shows decline in recent decades, which the explanation covers ('decreased in more recent decades'), and the prompt is tied to 1909-2013. Distractor 'fell by 3 per decade' and 'rose 10/decade' clear. Note the figure year 2013 is the end of the data, published 2015. Fix round (coordinator): plain-language pass: prompt: 'full-scale' and 'meta-analysis' in plain words; 'per decade' matches the options."
   }
 }

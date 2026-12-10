@@ -6,7 +6,7 @@
     "population-peak"
   ],
   "type": "level",
-  "prompt": "According to the United Nations' 2024 medium projection, what will happen to world population this century?",
+  "prompt": "What does the UN's main 2024 projection say will happen to world population this century?",
   "options": [
     "It has already peaked, at about 8 billion",
     "It will peak at about 9 billion around 2050",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "2026-12-10 check. Read WPP2024 Summary PDF text: excerpt verbatim (Key messages); 10.3bn mid-2080s, 8.2bn 2024, 10.2bn by 2100 and 80 per cent peak probability all in the text; raw CSV max world population is 2084 (10,289,315 thousand). Distractors clearly separated; uncertainty stated in explanation."
+    "checker_notes": "2026-12-10 check. Read WPP2024 Summary PDF text: excerpt verbatim (Key messages); 10.3bn mid-2080s, 8.2bn 2024, 10.2bn by 2100 and 80 per cent peak probability all in the text; raw CSV max world population is 2084 (10,289,315 thousand). Distractors clearly separated; uncertainty stated in explanation. Fix round (coordinator): plain-language pass: prompt: 'medium projection' replaced by 'main projection'."
   }
 }

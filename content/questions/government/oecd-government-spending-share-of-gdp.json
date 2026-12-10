@@ -7,7 +7,7 @@
     "public-spending"
   ],
   "type": "level",
-  "prompt": "In 2023, total general government spending (central, state and local governments plus social security funds) averaged roughly what share of GDP across OECD countries?",
+  "prompt": "On average across OECD countries, what share of GDP (the economy's yearly output) did government spending at all levels, including social security funds, make up in 2023?",
   "options": [
     "About 15%",
     "About 25%",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Verified in the official OECD PDF text: 42.6% in 2023, 2020 peak 48.3%, EU-member OECD average 49.3% in 2024 (excerpt verbatim; the Figure 15.2 parenthetical is in the text). 'About 43%' is clearly separated from 25% and 60%. Government at a Glance 2025 is the latest edition (biennial). The prompt defines general government."
+    "checker_notes": "Verified in the official OECD PDF text: 42.6% in 2023, 2020 peak 48.3%, EU-member OECD average 49.3% in 2024 (excerpt verbatim; the Figure 15.2 parenthetical is in the text). 'About 43%' is clearly separated from 25% and 60%. Government at a Glance 2025 is the latest edition (biennial). The prompt defines general government. Fix round (coordinator): plain-language pass: prompt simplified, keeping all levels of government and social security funds."
   }
 }

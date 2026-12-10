@@ -7,7 +7,7 @@
     "renewables"
   ],
   "type": "trend",
-  "prompt": "Since 2010, by roughly how much has the global average cost of electricity (levelised cost) from new utility-scale solar photovoltaic projects fallen?",
+  "prompt": "From 2010 to 2025, by roughly how much did the average cost of electricity from new large solar farms fall worldwide?",
   "options": [
     "About 20% cheaper",
     "About 50% cheaper",
@@ -17,7 +17,7 @@
   "answer": 3,
   "figure": "Global weighted-average LCOE of utility-scale solar PV was 89% lower in 2025 than in 2010 (USD 44/MWh in 2025)",
   "figure_year": 2025,
-  "explanation": "IRENA estimates the average cost of electricity from new utility-scale solar PV projects fell 89% between 2010 and 2025, to USD 44/MWh. Over the same period onshore wind fell 71% and offshore wind 63%.",
+  "explanation": "IRENA estimates the global weighted-average cost of electricity from new utility-scale solar PV projects, counted over each project's lifetime (levelised cost), fell 89% between 2010 and 2025, to USD 44/MWh. Over the same period onshore wind fell 71% and offshore wind 63%.",
   "misconception": {
     "belief": "Solar power is still an expensive technology that has become only modestly cheaper.",
     "direction": "too-pessimistic"
@@ -40,7 +40,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_notes": "IRENA report text confirms 'This value was 1% higher than in 2024 and 89% lower than in 2010', USD 44/MWh, onshore wind 71%, offshore 63%. Prompt says new utility-scale solar LCOE, matching the series. Only 'about 90%' fits. IRENA is an intergovernmental agency, single source; a second (e.g. BNEF/Lazard) would add robustness.",
+    "checker_notes": "IRENA report text confirms 'This value was 1% higher than in 2024 and 89% lower than in 2010', USD 44/MWh, onshore wind 71%, offshore 63%. Prompt says new utility-scale solar LCOE, matching the series. Only 'about 90%' fits. IRENA is an intergovernmental agency, single source; a second (e.g. BNEF/Lazard) would add robustness. Fix round (coordinator): plain-language pass: prompt simplified; levelised cost and capacity weighting moved to the explanation.",
     "checker_verdict": "pass"
   }
 }

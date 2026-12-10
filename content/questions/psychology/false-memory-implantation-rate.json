@@ -5,7 +5,7 @@
     "suggestion"
   ],
   "type": "level",
-  "prompt": "In studies where researchers suggested to adults a false childhood event that never happened (for example, being lost in a shopping mall), roughly what share of participants were classified as having formed a false memory of it?",
+  "prompt": "In eight studies, researchers suggested made-up childhood events to adults. What share were judged to have formed a memory of the event, based on what they described?",
   "options": [
     "Almost none (under 2%)",
     "About 10%",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Europe PMC abstract (PMID 27892833) re-read: excerpt verbatim; N=423, eight studies, 30.4% and another 23% match. Explanation scoped correctly (suggested plausible childhood events, lab). Concern noted: 30.4% depends on the authors' seven-criterion coding;  the figure rises to 46.1% under favourable conditions (not used). Misconception direction has no cited survey. Options spaced widely (about 10% vs 30%) the correct option is the best-supported."
+    "checker_notes": "Europe PMC abstract (PMID 27892833) re-read: excerpt verbatim; N=423, eight studies, 30.4% and another 23% match. Explanation scoped correctly (suggested plausible childhood events, lab). Concern noted: 30.4% depends on the authors' seven-criterion coding;  the figure rises to 46.1% under favourable conditions (not used). Misconception direction has no cited survey. Options spaced widely (about 10% vs 30%) the correct option is the best-supported. Fix round (coordinator): plain-language pass: prompt simplified and tied to the eight studies behind the 30.4% figure."
   }
 }

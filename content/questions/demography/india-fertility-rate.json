@@ -6,7 +6,7 @@
     "india"
   ],
   "type": "level",
-  "prompt": "About how many children per woman does the UN estimate India has today (its total fertility rate)?",
+  "prompt": "About how many children would a woman in India have over her lifetime at 2024 birth rates, according to the UN?",
   "options": [
     "About 1.2",
     "About 2.0",
@@ -50,6 +50,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "2026-12-10 check. Raw CSV India 2024 TFR=1.9622. Summary PDF text confirms replacement level 2.1 and the excerpt is verbatim. 2.0 clearly separated from 1.2/3.0. National surveys (SRS/NFHS) also report about 2.0."
+    "checker_notes": "2026-12-10 check. Raw CSV India 2024 TFR=1.9622. Summary PDF text confirms replacement level 2.1 and the excerpt is verbatim. 2.0 clearly separated from 1.2/3.0. National surveys (SRS/NFHS) also report about 2.0. Fix round (coordinator): plain-language pass: prompt now says what the fertility rate measures in plain words and names the year (2024)."
   }
 }

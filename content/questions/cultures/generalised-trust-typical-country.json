@@ -7,7 +7,7 @@
     "world-values-survey"
   ],
   "type": "level",
-  "prompt": "The World Values Survey and European Values Study asked people in about 90 countries and territories (2017–2022) whether \"most people can be trusted\". In the typical (median) country, what share said yes?",
+  "prompt": "The World Values Survey and European Values Study asked people in 91 countries and territories (2017–2022) whether \"most people can be trusted\". In the middle (median) country, what share said yes?",
   "options": [
     "About 5%",
     "About 20%",
@@ -53,6 +53,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Both excerpts verbatim (WVS trend page; OWID grapher page). Recomputed from the OWID CSV: 91 countries/territories excluding Northern Ireland give median 20.58%, min Zimbabwe 2.14%, max Denmark 73.87%, over 60% exactly the six named; 21% is robust (20.8% with NI). Edited the explanation: eight countries are under 6% (also Nicaragua, Indonesia, Ecuador), so the list is now 'including'. Added the NI/denominator note to the locator. Options clearly separated (20% vs 5%/40%). The primary values-survey source meets the strict tier; the computation goes through OWID, which is disclosed. Interpretation caveat present; both errors named; causal_claim none correct. Misconception has no survey backing."
+    "checker_notes": "Both excerpts verbatim (WVS trend page; OWID grapher page). Recomputed from the OWID CSV: 91 countries/territories excluding Northern Ireland give median 20.58%, min Zimbabwe 2.14%, max Denmark 73.87%, over 60% exactly the six named; 21% is robust (20.8% with NI). Edited the explanation: eight countries are under 6% (also Nicaragua, Indonesia, Ecuador), so the list is now 'including'. Added the NI/denominator note to the locator. Options clearly separated (20% vs 5%/40%). The primary values-survey source meets the strict tier; the computation goes through OWID, which is disclosed. Interpretation caveat present; both errors named; causal_claim none correct. Misconception has no survey backing. Fix round (coordinator): plain-language pass: prompt simplified (91 places stated exactly; median explained as the middle country)."
   }
 }

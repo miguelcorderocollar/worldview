@@ -8,7 +8,7 @@
     "taxation"
   ],
   "type": "level",
-  "prompt": "In 2023, the average African country (38 countries covered by the OECD's Revenue Statistics in Africa) collected tax revenue, including social security contributions, equal to roughly what share of its GDP?",
+  "prompt": "In 2023, taxes (including social security contributions) averaged roughly what share of GDP across the 38 African countries in the OECD's Revenue Statistics in Africa?",
   "options": [
     "About 6%",
     "About 16%",
@@ -42,6 +42,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "OECD Revenue Statistics in Africa 2025 PDF text: excerpt verbatim (apart from a footnote marker), and the executive-summary 'below 15% in 20 of the 38 countries' sentence is present. 16.1 / 33.9 = 47.5%, so 'less than half' holds. Prompt states unweighted average, 38 countries, and includes social security contributions. Caveat: the 2026 edition (2024 data, Africa 15.8%, OECD 34.1% per the locator) exists but its pages were not reachable; the answer is the same either way. Consider refreshing the figure year once the PDF is reachable."
+    "checker_notes": "OECD Revenue Statistics in Africa 2025 PDF text: excerpt verbatim (apart from a footnote marker), and the executive-summary 'below 15% in 20 of the 38 countries' sentence is present. 16.1 / 33.9 = 47.5%, so 'less than half' holds. Prompt states unweighted average, 38 countries, and includes social security contributions. Caveat: the 2026 edition (2024 data, Africa 15.8%, OECD 34.1% per the locator) exists but its pages were not reachable; the answer is the same either way. Consider refreshing the figure year once the PDF is reachable. Fix round (coordinator): plain-language pass: prompt simplified, keeping the 38-country average and social security contributions."
   }
 }

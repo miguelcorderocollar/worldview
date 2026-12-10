@@ -5,7 +5,7 @@
     "methods"
   ],
   "type": "level",
-  "prompt": "In 2015 the Open Science Collaboration redid 100 published psychology experiments and correlational studies with high-powered designs. About what share of the replications reached statistical significance (the original studies nearly all had)?",
+  "prompt": "In 2015, researchers repeated 100 published psychology studies. In what share of the repeats was the result statistically significant, as it had been in nearly all the originals?",
   "options": [
     "About 10%",
     "About 35%",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass",
-    "checker_notes": "Excerpt verbatim in PubMed abstract (Science 349:aac4716): 97% originals, 36% replications significant, effects half the magnitude. Explanation avoids overclaiming that the rest were false."
+    "checker_notes": "Excerpt verbatim in PubMed abstract (Science 349:aac4716): 97% originals, 36% replications significant, effects half the magnitude. Explanation avoids overclaiming that the rest were false. Fix round (coordinator): plain-language pass: prompt simplified; the proposed 'same direction' criterion was not added because the 36% figure is the plain significance rate."
   }
 }

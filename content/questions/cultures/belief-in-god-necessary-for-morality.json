@@ -8,7 +8,7 @@
     "pew"
   ],
   "type": "level",
-  "prompt": "In 2025 Pew asked people in 25 countries to choose between \"It is not necessary to believe in God in order to be moral and have good values\" and \"It is necessary to believe in God in order to be moral and have good values\". In the median country, what share chose \"necessary\"?",
+  "prompt": "Pew asked people in 25 countries in 2025 whether it is necessary to believe in God to be moral and have good values. In the middle (median) country, what share said it is?",
   "options": [
     "About 10%",
     "About 30%",
@@ -64,6 +64,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "All three excerpts verbatim (topline PDF text; both pages' HTML). Every topline value in the locator matches the Spring 2025 rows of Q18 and BELIEVE_GOD (US 31). Recomputed: 25 values, unweighted, median = 13th = 31 (US); without the US 32; DK excluded 31. 'About a dozen' with two-thirds or more saying not necessary checks (13 incl. US 68). 'More than half Europe, North America and Australia' checks (13 of 25). 10% Sweden, 99% Indonesia, 94% Kenya, 2019 median 45% all on the cited pages. Edit: locator notes the US mode difference and the robustness checks. Prompt uses Pew's exact two statements; 25 countries disclosed and the explanation says neither median describes the world. Caveat (pattern, not fixed): the answer depends on Pew's country set; the 2019 34-country median of 45% would sit nearer 'About 55%'. The prompt pins the 2025 set, so the answer is correct as asked. Both errors named; causal_claim none correct. No overlap with us-belief-in-god-trend (different item and population)."
+    "checker_notes": "All three excerpts verbatim (topline PDF text; both pages' HTML). Every topline value in the locator matches the Spring 2025 rows of Q18 and BELIEVE_GOD (US 31). Recomputed: 25 values, unweighted, median = 13th = 31 (US); without the US 32; DK excluded 31. 'About a dozen' with two-thirds or more saying not necessary checks (13 incl. US 68). 'More than half Europe, North America and Australia' checks (13 of 25). 10% Sweden, 99% Indonesia, 94% Kenya, 2019 median 45% all on the cited pages. Edit: locator notes the US mode difference and the robustness checks. Prompt uses Pew's exact two statements; 25 countries disclosed and the explanation says neither median describes the world. Caveat (pattern, not fixed): the answer depends on Pew's country set; the 2019 34-country median of 45% would sit nearer 'About 55%'. The prompt pins the 2025 set, so the answer is correct as asked. Both errors named; causal_claim none correct. No overlap with us-belief-in-god-trend (different item and population). Fix round (coordinator): plain-language pass: prompt simplified (survey and item kept, quoted pair of options replaced by a plain 'whether' question; median explained as the middle country)."
   }
 }

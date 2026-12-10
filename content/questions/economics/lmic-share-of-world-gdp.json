@@ -6,7 +6,7 @@
     "global-trends"
   ],
   "type": "level",
-  "prompt": "Adjusting for differences in prices between countries (PPP), what share of world economic output (GDP) is produced by low- and middle-income countries as a group?",
+  "prompt": "What share of the world's economic output came from low- and middle-income countries in 2024, after adjusting for price differences between countries?",
   "options": [
     "About one in five",
     "About one in three",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "WDI definition excerpt verbatim in API metadata. Recomputed from API: LMY 2024 104,618,007,872,100 / WLD 199,814,055,759,344 = 52.36%; 2000: 18,134,337,976,155 / 49,560,066,314,828 = 36.59%. Both match the figure. Edit: explanation said LMIC share at market exchange rates is 'much smaller'; no cited source gives that, so it now says 'smaller' (WDI NY.GDP.MKTP.CD gives about 35%, so the direction is right). 'A little over half' is clearly separated."
+    "checker_notes": "WDI definition excerpt verbatim in API metadata. Recomputed from API: LMY 2024 104,618,007,872,100 / WLD 199,814,055,759,344 = 52.36%; 2000: 18,134,337,976,155 / 49,560,066,314,828 = 36.59%. Both match the figure. Edit: explanation said LMIC share at market exchange rates is 'much smaller'; no cited source gives that, so it now says 'smaller' (WDI NY.GDP.MKTP.CD gives about 35%, so the direction is right). 'A little over half' is clearly separated. Fix round (coordinator): plain-language pass: prompt simplified (PPP in plain words, year 2024 stated)."
   }
 }

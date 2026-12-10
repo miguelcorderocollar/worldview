@@ -7,7 +7,7 @@
     "trend"
   ],
   "type": "level",
-  "prompt": "In the Crime Survey for England and Wales, how far is the estimated number of violence incidents (with or without injury) from its 1995 peak?",
+  "prompt": "In the Crime Survey for England and Wales, how did the number of violent incidents, with or without injury, in the year ending June 2026 compare with the 1995 peak?",
   "options": [
     "About 20% below the peak",
     "About 50% below the peak",
@@ -40,7 +40,7 @@
   "status": "checked",
   "pipeline": {
     "batch": "2026-12-grow",
-    "checker_notes": "939,000, 36% (decade), 79% below the YE Dec 1995 peak of 4.5 million, and theft 77% below 11.6 million all confirmed in the raw ONS bulletin HTML. Edit: explanation now states the estimate covers adults aged 16+ and that the survey underestimates domestic violence (ONS says so), so the fall is not read as covering all violence; answer unchanged. 80% below is the only option near 79%. Police-recorded violence is a different series, not a competing answer to this prompt, which names the survey.",
+    "checker_notes": "939,000, 36% (decade), 79% below the YE Dec 1995 peak of 4.5 million, and theft 77% below 11.6 million all confirmed in the raw ONS bulletin HTML. Edit: explanation now states the estimate covers adults aged 16+ and that the survey underestimates domestic violence (ONS says so), so the fall is not read as covering all violence; answer unchanged. 80% below is the only option near 79%. Police-recorded violence is a different series, not a competing answer to this prompt, which names the survey. Fix round (coordinator): plain-language pass: prompt names the comparison period (year ending June 2026).",
     "checker_verdict": "pass-with-edits"
   }
 }

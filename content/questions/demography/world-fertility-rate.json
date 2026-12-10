@@ -6,7 +6,7 @@
     "gapminder"
   ],
   "type": "level",
-  "prompt": "On average, how many children does a woman in the world have over her lifetime today (the global total fertility rate)?",
+  "prompt": "Worldwide, about how many children would a woman have over her lifetime at 2024 birth rates?",
   "options": [
     "About 1.5",
     "About 2.3",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass",
-    "checker_notes": "WPP2024 Summary of Results: 'Currently, the global fertility rate stands at 2.25 live births per woman, one child fewer than a generation ago (figure 1.6).' confirmed verbatim in the PDF text; 3.31 in 1990 confirmed in key findings. 'About 2.3' is clearly separated from 1.5 and 3.5. Latest WPP edition. Wording clear."
+    "checker_notes": "WPP2024 Summary of Results: 'Currently, the global fertility rate stands at 2.25 live births per woman, one child fewer than a generation ago (figure 1.6).' confirmed verbatim in the PDF text; 3.31 in 1990 confirmed in key findings. 'About 2.3' is clearly separated from 1.5 and 3.5. Latest WPP edition. Wording clear. Fix round (coordinator): plain-language pass: prompt says what the fertility rate measures in plain words and names the year (2024)."
   }
 }

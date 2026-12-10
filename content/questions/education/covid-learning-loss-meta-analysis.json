@@ -6,7 +6,7 @@
     "meta-analysis"
   ],
   "type": "level",
-  "prompt": "A meta-analysis of 42 studies in 15 countries (Betthäuser, Bach-Mortensen and Engzell, 2023) estimated that, on average, the COVID-19 pandemic cost school-aged children about how much of a normal school year's learning?",
+  "prompt": "In a 2023 review of 42 studies from 15 countries, about how much of a normal school year's learning did children lose to the COVID-19 pandemic, on average?",
   "options": [
     "Almost nothing (under 5%)",
     "About a third of a school year",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Nature Human Behaviour page raw HTML and Europe PMC abstract re-read: 42 studies, 15 countries, d=-0.14 (CI -0.17 to -0.10), 0.14/0.4 = about 35% sentence verbatim. Explanation claims (larger in maths than reading, larger for low SES, persists over time) all in abstract. Caveat: 0.4 SD per year benchmark is an assumption and evidence is mostly high/middle-income countries (flagged in locator). Options clear (about a third vs a full year)."
+    "checker_notes": "Nature Human Behaviour page raw HTML and Europe PMC abstract re-read: 42 studies, 15 countries, d=-0.14 (CI -0.17 to -0.10), 0.14/0.4 = about 35% sentence verbatim. Explanation claims (larger in maths than reading, larger for low SES, persists over time) all in abstract. Caveat: 0.4 SD per year benchmark is an assumption and evidence is mostly high/middle-income countries (flagged in locator). Options clear (about a third vs a full year). Fix round (coordinator): plain-language pass: prompt leads with the measure; author names dropped from the prompt."
   }
 }

@@ -7,7 +7,7 @@
     "numeracy"
   ],
   "type": "level",
-  "prompt": "In the OECD's 2023 Survey of Adult Skills (PIAAC), about what share of adults across OECD countries scored at or below Level 1 in literacy or numeracy, the lowest levels of proficiency?",
+  "prompt": "In the OECD's 2023 Survey of Adult Skills, what share of adults scored at the lowest levels (Level 1 or below) in reading or maths, on average across the OECD countries that took part?",
   "options": [
     "About 5%",
     "About 15%",
@@ -43,6 +43,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "Internet Archive copy of the OECD page re-read from raw HTML: excerpt verbatim (both quoted passages exist; the [...] joins them); 31 OECD countries and economies, 31%, Finland/Japan/Netherlands/Norway/Sweden under one in five, Chile over three in five all present. 31% includes 3.1 pp from doorstep and background-questionnaire-only respondents, noted in locator. Prompt wording 'in literacy or numeracy' is ambiguous (reads as either), but the OECD definition is 'either', which matches. Clear options."
+    "checker_notes": "Internet Archive copy of the OECD page re-read from raw HTML: excerpt verbatim (both quoted passages exist; the [...] joins them); 31 OECD countries and economies, 31%, Finland/Japan/Netherlands/Norway/Sweden under one in five, Chile over three in five all present. 31% includes 3.1 pp from doorstep and background-questionnaire-only respondents, noted in locator. Prompt wording 'in literacy or numeracy' is ambiguous (reads as either), but the OECD definition is 'either', which matches. Clear options. Fix round (coordinator): plain-language pass: prompt simplified (literacy/numeracy in plain words, participating countries kept; the proposed 16-65 age range was not added because the cited page does not state it)."
   }
 }

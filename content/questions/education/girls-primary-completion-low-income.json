@@ -6,7 +6,7 @@
     "gender"
   ],
   "type": "level",
-  "prompt": "In low-income countries, roughly what share of girls complete primary school (primary completion rate)?",
+  "prompt": "In low-income countries in 2023, roughly what share of girls reached the last year of primary school?",
   "options": [
     "About 20%",
     "About 40%",
@@ -42,6 +42,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass",
-    "checker_notes": "World Bank API re-queried: LIC female SE.PRM.CMPT.FE.ZS 2023 = 61.0197296142578, lastupdated 2026-11-11; excerpt matches the JSON. World female 2024 = 87.74 (explanation \"about 88%\") confirmed. 2024 LIC value not available."
+    "checker_notes": "World Bank API re-queried: LIC female SE.PRM.CMPT.FE.ZS 2023 = 61.0197296142578, lastupdated 2026-11-11; excerpt matches the JSON. World female 2024 = 87.74 (explanation \"about 88%\") confirmed. 2024 LIC value not available. Fix round (coordinator): plain-language pass: prompt describes what the completion rate counts (entry to the last primary grade, defined in the explanation) and names the year."
   }
 }

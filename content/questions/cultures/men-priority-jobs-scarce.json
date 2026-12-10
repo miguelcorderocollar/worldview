@@ -7,7 +7,7 @@
     "pew"
   ],
   "type": "level",
-  "prompt": "In 2019 Pew asked people in 34 countries whether they agree or disagree that \"when jobs are scarce, men should have more right to a job than women\". In the median country, what share agreed (completely or mostly)?",
+  "prompt": "Pew asked people in 34 countries in 2019 whether men should have more right to a job than women when jobs are scarce. In the middle (median) country, what share agreed (completely or mostly)?",
   "options": [
     "About 10%",
     "About 25%",
@@ -43,6 +43,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Excerpt verbatim in the raw PDF text (p. 14, printed 13). Chart values Sweden 7, Canada 11, India 79, Tunisia 81 and the 'majorities in the African countries' sentence confirmed; Q62 wording confirmed on topline printed p. 36 (PDF p. 37). Recomputed the medians from the 34 chart values: Agree 40, Disagree 56. Gender gaps in nine countries and education gap in 30 of 34 on the report pages. No newer Pew wave found (2010 earlier wave only). WVS wave 7 asks a five-point version of the item; not used, but the question pins Pew 2019. Edits: explanation now notes within-country variation (education); locator adds the recomputation and DK handling. Prompt uses Pew's exact statement; 40% clearly separated; both errors named; causal_claim none correct. Misconception has no survey backing."
+    "checker_notes": "Excerpt verbatim in the raw PDF text (p. 14, printed 13). Chart values Sweden 7, Canada 11, India 79, Tunisia 81 and the 'majorities in the African countries' sentence confirmed; Q62 wording confirmed on topline printed p. 36 (PDF p. 37). Recomputed the medians from the 34 chart values: Agree 40, Disagree 56. Gender gaps in nine countries and education gap in 30 of 34 on the report pages. No newer Pew wave found (2010 earlier wave only). WVS wave 7 asks a five-point version of the item; not used, but the question pins Pew 2019. Edits: explanation now notes within-country variation (education); locator adds the recomputation and DK handling. Prompt uses Pew's exact statement; 40% clearly separated; both errors named; causal_claim none correct. Misconception has no survey backing. Fix round (coordinator): plain-language pass: prompt simplified, keeping Pew's 'more right to a job' wording and both agreement levels."
   }
 }

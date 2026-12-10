@@ -7,7 +7,7 @@
     "trend"
   ],
   "type": "level",
-  "prompt": "Sub-Saharan Africa had about 6.7 children per woman in 1970. About how many does the UN estimate per woman there today?",
+  "prompt": "At 1970 birth rates, a woman in sub-Saharan Africa would have about 6.7 children over her lifetime. About how many at 2024 rates, according to the UN?",
   "options": [
     "Still over 6",
     "About 5.5",
@@ -41,6 +41,6 @@
   "pipeline": {
     "batch": "2026-12-grow",
     "checker_verdict": "pass",
-    "checker_notes": "2026-12-10 check. Raw CSV rows for Sub-Saharan Africa (SDG region) TFR 1970=6.7158, 2024=4.2553; fall 36.6% so 'more than a third' holds. Prompt gives the 1970 anchor; options well separated."
+    "checker_notes": "2026-12-10 check. Raw CSV rows for Sub-Saharan Africa (SDG region) TFR 1970=6.7158, 2024=4.2553; fall 36.6% so 'more than a third' holds. Prompt gives the 1970 anchor; options well separated. Fix round (coordinator): plain-language pass: prompt says what the rate measures in plain words and names the year (2024)."
   }
 }
