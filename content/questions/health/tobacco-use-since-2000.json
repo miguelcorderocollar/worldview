@@ -1,0 +1,45 @@
+{
+  "id": "tobacco-use-since-2000",
+  "domain": "health",
+  "tags": [
+    "tobacco",
+    "who"
+  ],
+  "type": "trend",
+  "prompt": "Since 2000, how has the share of adults (aged 15 and over) worldwide who use tobacco changed?",
+  "options": [
+    "About the same share (around a third)",
+    "Fallen from about a third to under a fifth",
+    "Fallen from about half to a third",
+    "Risen to about 40%"
+  ],
+  "answer": 1,
+  "figure": "Age-standardized adult tobacco use fell from 33.1% in 2000 to 19.5% in 2024",
+  "figure_year": 2024,
+  "explanation": "The share of people aged 15 and over using tobacco fell from 33.1% in 2000 to 19.5% in 2024, with the 2025 projection at 19.2%. The number of users also fell, from 1.379 billion in 2000 to 1.202 billion in 2024.",
+  "misconception": {
+    "belief": "Smoking and tobacco use are as common worldwide as ever.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "WHO global report on trends in prevalence of tobacco use 2000-2024 and projections 2025-2030",
+      "publisher": "World Health Organization",
+      "kind": "un-agency",
+      "url": "https://iris.who.int/server/api/core/bitstreams/2eca3aea-b772-4272-a2ae-6fa26f3f9cd5/content",
+      "year": 2024,
+      "excerpt": "An estimated 33.1% of people aged 15 years and older were using tobacco in 2000, and 10 years later, in 2010, the estimate was lower at 26.2%. By 2024, this number was 19.5% and the 2025 projection is 19.2%.",
+      "locator": "Section 3.1.1 (PDF p. 16) and Table 2, both sexes age-standardized prevalence (33.1% in 2000, 19.5% in 2024). Section on number of users (Table 6): 'In 2000, an estimated 1.379 billion people aged 15 years and older were current users of one or more tobacco products. That number has declined steadily over time to reach 1.202 billion in 2024'. Current use of any tobacco product, modelled estimates.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. WHO IRIS PDF text: 33.1% (2000), 26.2% (2010), 19.5% (2024), 19.2% (2025 projection) verbatim in 3.1.1 and Table 2 (age-standardized, both sexes); users 1.379bn to 1.202bn verbatim. Males 49.8 to 32.5 and females 16.5 to 6.6 so direction holds for both sexes. Modelled estimates."
+  }
+}

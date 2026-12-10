@@ -1,0 +1,55 @@
+{
+  "id": "adults-with-account-global",
+  "tags": [
+    "financial-inclusion",
+    "global-trends"
+  ],
+  "type": "level",
+  "prompt": "Worldwide, what share of adults (aged 15 and over) have an account at a bank or similar financial institution, or with a mobile money provider?",
+  "options": [
+    "About one in four",
+    "About half",
+    "About two in three",
+    "About four in five"
+  ],
+  "answer": 3,
+  "figure": "79% of adults worldwide had an account in 2024 (74% in 2021, 51% in 2011); 75% in low- and middle-income economies",
+  "figure_year": 2024,
+  "explanation": "Account ownership has risen from about half of adults in 2011 to 79% in 2024. Mobile phones and mobile money helped drive the rise in low- and middle-income economies, where 75% of adults now have an account.",
+  "misconception": {
+    "belief": "Most people in developing countries have no access to a bank account or any formal financial service.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Digital technology is unlocking financial inclusion (Global Findex 2025)",
+      "publisher": "World Bank, Let's Talk Development blog on the Global Findex Database 2025",
+      "kind": "world-bank",
+      "url": "https://blogs.worldbank.org/en/allaboutfinance/digital-technology-is-unlocking-financial-inclusion",
+      "excerpt": "Worldwide, 79 percent of adults have an account at a bank or similar financial institution or through a mobile money provider, or both (map 1), up from 74 in 2021 and up from 51 percent in 2011 when the first round of Global Findex data was collected.",
+      "locator": "Section 'Globally, 79 percent of adults now have an account'. Same page: 'In low- and middle-income economies, 75 percent of adults now have an account.' Findex 2025 surveyed about 145,000 adults in 141 economies in 2024 (microdata.worldbank.org/catalog/7860). WDI indicator FX.OWN.TOTL.ZS defines account as: 'the percentage of respondents who report having an account (by themselves or together with someone else) at a bank or another type of financial institution or report personally using a mobile money service in the past 12 months (% age 15+).' World 2024 = 78.74%.",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Global Findex 2025 press release: Number of Adults Using Accounts to Save Rises at Fastest Clip in a Decade",
+      "publisher": "World Bank Group",
+      "kind": "world-bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/07/16/mobile-phone-technology-powers-saving-surge-in-developing-economies",
+      "excerpt": "More adults than ever in low- and middle-income countries now have bank or other financial accounts, leading to a rise in formal saving",
+      "locator": "Opening sentence of the 16 July 2025 release, which continues 'according to the World Bank Group's Global Findex 2025 report.'",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "economics",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Verified verbatim in raw HTML: both World Bank blog sentences (79% / 74% / 51%; 75% in LMICs) and the press-release opening line. WDI API FX.OWN.TOTL.ZS: World 2024 78.74, 2021 73.83, 2011 50.61; LMY 2024 75.4, so 79% / 75% hold. Blog supports the mobile-money explanation. 'About four in five' is the only option near 79%. Note: the second source's excerpt is generic and supports only the direction, not the figure."
+  }
+}

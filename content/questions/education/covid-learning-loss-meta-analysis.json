@@ -1,0 +1,46 @@
+{
+  "id": "covid-learning-loss-meta-analysis",
+  "tags": [
+    "covid",
+    "learning",
+    "meta-analysis"
+  ],
+  "type": "level",
+  "prompt": "A meta-analysis of 42 studies in 15 countries (Betthäuser, Bach-Mortensen and Engzell, 2023) estimated that, on average, the COVID-19 pandemic cost school-aged children about how much of a normal school year's learning?",
+  "options": [
+    "Almost nothing (under 5%)",
+    "About a third of a school year",
+    "About a full school year",
+    "About two school years"
+  ],
+  "answer": 1,
+  "figure": "Pooled learning deficit d = −0.14 SD, about 35% of a school year's worth of learning (42 studies, 15 countries, 2023)",
+  "figure_year": 2023,
+  "explanation": "The pooled deficit across 42 studies was 0.14 standard deviations, which the authors translate into about 35% of a school year's learning. Deficits were larger in maths than reading and for children from low socio-economic backgrounds, and they had not closed by the time of the later studies.",
+  "misconception": {
+    "belief": "Pandemic learning loss was either negligible or amounted to years of lost schooling.",
+    "direction": "other"
+  },
+  "sources": [
+    {
+      "title": "A systematic review and meta-analysis of the evidence on learning during the COVID-19 pandemic",
+      "publisher": "Betthäuser, Bach-Mortensen & Engzell, Nature Human Behaviour 7, 375–385",
+      "kind": "meta-analysis",
+      "url": "https://www.nature.com/articles/s41562-022-01506-4",
+      "excerpt": "Under normal circumstances, students generally improve their performance by around 0.4 standard deviations per school year. Thus, the overall effect of d = −0.14 suggests that students lost out on 0.14/0.4, or about 35%, of a school year’s worth of learning.",
+      "locator": "Results, 'Overall learning deficit' (text under Fig. 3; superscript citation numbers omitted from the excerpt); pooled d = −0.14, 95% CI −0.17 to −0.10 (Abstract). Includes studies mostly from high- and middle-income countries; the abstract notes a lack of evidence for low-income countries",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Nature Human Behaviour page raw HTML and Europe PMC abstract re-read: 42 studies, 15 countries, d=-0.14 (CI -0.17 to -0.10), 0.14/0.4 = about 35% sentence verbatim. Explanation claims (larger in maths than reading, larger for low SES, persists over time) all in abstract. Caveat: 0.4 SD per year benchmark is an assumption and evidence is mostly high/middle-income countries (flagged in locator). Options clear (about a third vs a full year)."
+  }
+}

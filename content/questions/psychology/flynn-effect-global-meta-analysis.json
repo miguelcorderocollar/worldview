@@ -1,0 +1,46 @@
+{
+  "id": "flynn-effect-global-meta-analysis",
+  "tags": [
+    "intelligence",
+    "iq",
+    "trend"
+  ],
+  "type": "trend",
+  "prompt": "A meta-analysis of IQ test results from 31 countries between 1909 and 2013 asked how average full-scale IQ test performance changed over generations. What did it find?",
+  "options": [
+    "It fell by about 3 points per decade",
+    "It stayed flat",
+    "It rose by about 3 points per decade",
+    "It rose by about 10 points per decade"
+  ],
+  "answer": 2,
+  "figure": "+0.28 IQ points per year for full-scale IQ (about 2.8 per decade; 271 samples, almost 4 million participants, 31 countries, 1909-2013)",
+  "figure_year": 2013,
+  "explanation": "Over the 20th century, average IQ test scores rose by about 0.28 points a year, roughly 2.8 per decade, a pattern called the Flynn effect. Gains varied by type of test and have decreased in more recent decades.",
+  "misconception": {
+    "belief": "People are getting less intelligent, or average IQ test performance has barely changed over generations.",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "One century of global IQ gains: a formal meta-analysis of the Flynn effect (1909-2013)",
+      "publisher": "Pietschnig & Voracek, Perspectives on Psychological Science",
+      "kind": "meta-analysis",
+      "url": "https://doi.org/10.1177/1745691615577701",
+      "excerpt": "This first formal meta-analysis on the topic revealed worldwide IQ gains across more than one century (1909-2013), based on 271 independent samples, totaling almost 4 million participants, from 31 countries. Key findings include that IQ gains vary according to domain (estimated 0.41, 0.30, 0.28, and 0.21 IQ points annually for fluid, spatial, full-scale, and crystallized IQ test performance, respectively), are stronger for adults than children, and have decreased in more recent decades.",
+      "locator": "Abstract (PMID 25987509). Full-scale = 0.28 points annually; 2.8 per decade is that figure times ten. Text from Europe PMC.",
+      "year": 2015,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "psychology",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Europe PMC abstract (PMID 25987509) matches excerpt verbatim: 271 samples, almost 4 million, 31 countries, 0.28 full-scale per year. 2.8/decade is derived arithmetic and flagged in locator. Largest/most-cited meta-analysis; later work (recalled from memory, not re-verified) shows decline in recent decades, which the explanation covers ('decreased in more recent decades'), and the prompt is tied to 1909-2013. Distractor 'fell by 3 per decade' and 'rose 10/decade' clear. Note the figure year 2013 is the end of the data, published 2015."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "violence-young-children-violent-discipline",
+  "domain": "violence",
+  "tags": [
+    "children",
+    "violent-discipline",
+    "global"
+  ],
+  "type": "level",
+  "prompt": "Worldwide, what share of children under 5 regularly experience psychological aggression or physical punishment from caregivers at home?",
+  "options": [
+    "About 1 in 10",
+    "About 1 in 4",
+    "About 4 in 10",
+    "About 6 in 10"
+  ],
+  "answer": 3,
+  "figure": "Nearly 400 million children under 5, or 6 in 10 (UNICEF 2024 estimates)",
+  "figure_year": 2024,
+  "explanation": "UNICEF estimates 6 in 10 children under 5 regularly endure psychological aggression or physical punishment at home, and around 330 million of the nearly 400 million are punished physically. The estimate covers 100 countries with data, 52 per cent of the world's children under 5.",
+  "misconception": {
+    "belief": "Violent discipline of young children is a rare problem.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Nearly 400 million young children worldwide regularly experience violent discipline at home (press release)",
+      "publisher": "UNICEF",
+      "kind": "un-agency",
+      "url": "https://www.unicef.org/lac/en/press-releases/nearly-400-million-young-children-worldwide-experience-violent-discipline",
+      "excerpt": "Nearly 400 million children under 5 — or 6 in 10 children within that age group globally — regularly endure psychological aggression or physical punishment at home, according to new UNICEF estimates. Of them, around 330 million are punished by physical means .",
+      "locator": "Press release, 11 June 2024, first paragraph (UNICEF Latin America and Caribbean mirror; data.unicef.org returns 403 to automated clients). Coverage in Notes to editors: 100 countries, 2010-2023, 52 per cent of children under 5. UNICEF indicator definition: caregiver violent discipline in the past month.",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "UNICEF excerpt, 330 million, 100 countries and 52 per cent confirmed in raw HTML of the LAC mirror. 6 in 10 is clearly separated from 4 in 10 / 1 in 4. Caveat already noted: modelled from a subset of countries; newer Nov 2025 data brief could not be fetched (data.unicef.org returns 403), recheck at review. Prompt says 'regularly' as UNICEF does; neutral wording.",
+    "checker_verdict": "pass"
+  }
+}

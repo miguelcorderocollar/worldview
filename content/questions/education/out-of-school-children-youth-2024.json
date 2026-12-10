@@ -1,0 +1,46 @@
+{
+  "id": "out-of-school-children-youth-2024",
+  "tags": [
+    "school-access",
+    "sdg4"
+  ],
+  "type": "level",
+  "prompt": "According to the UN's 2026 Sustainable Development Goals report, about how many children and young people worldwide were out of school in 2024?",
+  "options": [
+    "About 30 million",
+    "About 70 million",
+    "About 140 million",
+    "About 270 million",
+    "About 540 million"
+  ],
+  "answer": 3,
+  "figure": "273 million children and young people out of school (2024); out-of-school rate 16.8% (17.4% in 2015)",
+  "figure_year": 2024,
+  "explanation": "The UN's 2026 SDG report puts the number of children and young people out of school at 273 million in 2024. The rate barely moved, from 17.4% in 2015 to 16.8% in 2024.",
+  "misconception": {
+    "belief": "Nearly all children now go to school; out-of-school children are a small remaining group.",
+    "direction": "too-optimistic"
+  },
+  "sources": [
+    {
+      "title": "The Sustainable Development Goals Report 2026: Goal 4, Quality education",
+      "publisher": "United Nations (UN DESA / UNSD)",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/report/2026/Goal-04/",
+      "excerpt": "Beyond completion rates, the global out-of-school rate declined only marginally – from 17.4 per cent in 2015 to 16.8 per cent in 2024 – leaving 273 million children and young people without access to education.",
+      "locator": "Section \"While more children and youth are completing school, 273 million still lack access to education\" (the page does not define the age range)",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2027-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Raw HTML of unstats.un.org SDG Report 2026 Goal 4 re-read: excerpt verbatim (17.4% in 2015 to 16.8% in 2024, 273 million). Page does not state age range, flagged in locator; prompt says 'children and young people' as the report does. Options spaced by factors of two; correct option clear. Misconception has no survey cited (too-optimistic claim is argued)."
+  }
+}

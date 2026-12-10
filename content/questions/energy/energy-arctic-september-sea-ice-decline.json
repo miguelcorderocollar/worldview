@@ -1,0 +1,46 @@
+{
+  "id": "energy-arctic-september-sea-ice-decline",
+  "domain": "energy",
+  "tags": [
+    "arctic",
+    "sea-ice",
+    "climate"
+  ],
+  "type": "trend",
+  "prompt": "Between 1979–1988 and 2010–2019, by roughly what share did the Arctic's September sea ice area shrink?",
+  "options": [
+    "About 5%",
+    "About 15%",
+    "About 40%",
+    "About 70%"
+  ],
+  "answer": 2,
+  "figure": "Decrease of about 40% in September (and about 10% in March) in Arctic sea ice area, 1979–1988 to 2010–2019",
+  "figure_year": 2019,
+  "explanation": "Arctic sea ice area has shrunk by about 40% in September, when it is at its minimum, and about 10% in March, according to the IPCC. Human influence is very likely the main driver.",
+  "misconception": {
+    "belief": "Arctic sea ice has barely changed, or has changed only a little.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Climate Change 2021: The Physical Science Basis. Summary for Policymakers",
+      "publisher": "IPCC AR6 WGI",
+      "kind": "ipcc",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf",
+      "excerpt": "the decrease in Arctic sea ice area between 1979–1988 and 2010–2019 (decreases of about 40% in September and about 10% in March).",
+      "locator": "Statement A.1.5 (SPM p. 8, PDF page 5). Excerpt is a contiguous part of the sentence; it begins mid-sentence after 'Human influence is very likely the main driver of the global retreat of glaciers since the 1990s and'.",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "Excerpt confirmed in AR6 WGI SPM PDF text (A.1.5); about 40% Sept / 10% March, 1979-1988 to 2010-2019. Only 'about 40%' fits; AR6 is still the latest IPCC assessment. Prompt names 'area', matching the source. Causal statement ('very likely the main driver') is the IPCC's own wording. No perception survey located.",
+    "checker_verdict": "pass"
+  }
+}

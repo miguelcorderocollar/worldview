@@ -1,0 +1,45 @@
+{
+  "id": "road-traffic-deaths-per-year",
+  "domain": "health",
+  "tags": [
+    "road-safety",
+    "who"
+  ],
+  "type": "level",
+  "prompt": "Roughly how many people die each year as a result of road traffic crashes worldwide?",
+  "options": [
+    "About 120,000",
+    "About 400,000",
+    "About 1.2 million",
+    "About 4 million"
+  ],
+  "answer": 2,
+  "figure": "Approximately 1.16 million road traffic deaths each year (WHO fact sheet, July 2026; reference year not stated on the page)",
+  "figure_year": 2026,
+  "explanation": "Road crashes kill about 1.2 million people a year, and they are the leading cause of death for children and young adults aged 5 to 29. About 92% of the deaths occur in low- and middle-income countries.",
+  "misconception": {
+    "belief": "Road deaths are a minor cause of death compared with disease and violence.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Road traffic injuries (fact sheet, 20 July 2026 edition)",
+      "publisher": "World Health Organization",
+      "kind": "un-agency",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-injuries",
+      "year": 2026,
+      "excerpt": "Approximately 1.16 million people die each year as a result of road traffic crashes. Road traffic injuries are the leading cause of death for children and young adults aged 5–29 years. 92% of the world's fatalities on the roads occur in low- and middle-income countries",
+      "locator": "Key facts, first three bullets. The page does not state a reference year for the 1.16 million; figure_year is the edition year. The WHO Global status report on road safety 2023 is the underlying report.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw WHO fact sheet HTML (20 July 2026): 1.16 million, ages 5-29 leading cause, 92% LMIC verbatim in Key facts. Page gives no reference year, so figure_year 2026 is the edition year (declared in locator); the 2023 global status report gave about 1.19 million, so '1.2 million' is robust. 1.2 million vs 400,000 / 4 million clearly separated."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "us-share-of-world-military-spending",
+  "domain": "government",
+  "tags": [
+    "global",
+    "united-states",
+    "military",
+    "sipri"
+  ],
+  "type": "level",
+  "prompt": "In 2025, roughly what share of the world's total military spending (at current exchange rates) was by the United States, according to SIPRI?",
+  "options": [
+    "About 10%",
+    "About 20%",
+    "About 33%",
+    "About 50%"
+  ],
+  "answer": 2,
+  "figure": "United States $954 billion of $2 887 billion world military expenditure = 33% (2025)",
+  "figure_year": 2025,
+  "explanation": "The US spent $954 billion on its military in 2025, a third of the world total. China was next with an estimated 12%, and the top five spenders together accounted for 58%.",
+  "misconception": {
+    "belief": "The US accounts for a much smaller share of world military spending than it does, or is about level with China.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Trends in World Military Expenditure, 2025 (SIPRI Fact Sheet), Table 1",
+      "publisher": "Stockholm International Peace Research Institute (SIPRI)",
+      "kind": "other-official",
+      "url": "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf",
+      "year": 2025,
+      "excerpt": "At $954 billion, US military expenditure in 2025 was 7.5 per cent lower than in 2024 but was still 11 per cent higher than in 2016.",
+      "locator": "PDF p. 3 (text). Table 1 (PDF p. 2), 'Share of world spending (%), 2025' column: United States 954 [spending, $ b.], 33; China [336], [12]; Subtotal top 5: 58; World 2 887 [$ b.], 100. Spending at current prices and exchange rates (market exchange rates, not PPP); square brackets denote SIPRI estimates.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "SIPRI Fact Sheet April 2026 PDF text: excerpt verbatim; Table 1 gives United States 954 / 33%, China [336] / [12]%, top 5 58%, World 2 887. Recomputed 954 / 2887 = 33.0%. Source kind other-official is honest. The prompt states current exchange rates; at PPP the US share would be lower, but the prompt excludes that reading. 'About 33%' clearly separated from 20% and 50%."
+  }
+}

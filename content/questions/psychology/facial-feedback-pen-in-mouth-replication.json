@@ -1,0 +1,55 @@
+{
+  "id": "facial-feedback-pen-in-mouth-replication",
+  "tags": [
+    "emotion",
+    "replication"
+  ],
+  "type": "level",
+  "prompt": "In 1988 a study found people rated cartoons about 0.82 points funnier on a 10-point scale when holding a pen in their teeth ('smile') than in their lips ('pout'). In 2016, 17 labs ran the same procedure. What was the average difference they found?",
+  "options": [
+    "About 0.8 points, as in the original",
+    "About 0.4 points, half the original",
+    "About 0.2 points",
+    "Close to zero (under 0.1 points)"
+  ],
+  "answer": 3,
+  "figure": "0.03 units (95% CI -0.11 to 0.16) across 17 replications vs 0.82 in the original",
+  "figure_year": 2016,
+  "explanation": "The 17-lab replication found a difference of 0.03 units, essentially zero. A later 19-country study (N = 3,878) found other facial tasks could affect happiness, but evidence from the pen-in-mouth task was less conclusive, so this shows the classic procedure is unreliable, not that facial expressions never affect feelings.",
+  "misconception": {
+    "belief": "Holding a pen in your teeth to force a smile makes things seem funnier, as the classic study showed.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Registered Replication Report: Strack, Martin, & Stepper (1988)",
+      "publisher": "Wagenmakers et al., Perspectives on Psychological Science",
+      "kind": "large-study",
+      "url": "https://doi.org/10.1177/1745691616674458",
+      "excerpt": "The original Strack et al. (1988) study reported a rating difference of 0.82 units on a 10-point Likert scale. Our meta-analysis revealed a rating difference of 0.03 units with a 95% confidence interval ranging from -0.11 to 0.16.",
+      "locator": "Abstract (PMID 27784749); 17 independent direct replications of Study 1, same vetted protocol. Text from Europe PMC.",
+      "year": 2016,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration",
+      "publisher": "Coles et al., Nature Human Behaviour",
+      "kind": "large-study",
+      "url": "https://doi.org/10.1038/s41562-022-01458-9",
+      "excerpt": "Data from n = 3,878 participants spanning 19 countries indicated that a facial mimicry and voluntary facial action task could both amplify and initiate feelings of happiness. However, evidence of facial feedback effects was less conclusive when facial feedback was manipulated unobtrusively via a pen-in-mouth task.",
+      "locator": "Abstract (PMID 36266452). Text from Europe PMC.",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "psychology",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Europe PMC abstracts (PMID 27784749, 36266452) re-read: both excerpts verbatim; 0.82, 0.03, CI -0.11 to 0.16, 17 labs, N=3,878, 19 countries all present. Explanation hedges correctly with Many Smiles result (other facial tasks do amplify happiness). Answer 'under 0.1' clear (CI upper bound 0.16 straddles 0.1, but the point estimate is 0.03 and other options are 0.2+). Prompt says 'In 2016, 17 labs ran' which is the publication year; minor."
+  }
+}

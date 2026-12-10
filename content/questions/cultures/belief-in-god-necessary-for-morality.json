@@ -1,0 +1,69 @@
+{
+  "id": "belief-in-god-necessary-for-morality",
+  "domain": "cultures",
+  "tags": [
+    "religion",
+    "morality",
+    "values",
+    "pew"
+  ],
+  "type": "level",
+  "prompt": "In 2025 Pew asked people in 25 countries to choose between \"It is not necessary to believe in God in order to be moral and have good values\" and \"It is necessary to believe in God in order to be moral and have good values\". In the median country, what share chose \"necessary\"?",
+  "options": [
+    "About 10%",
+    "About 30%",
+    "About 55%",
+    "About 80%"
+  ],
+  "answer": 1,
+  "figure": "Median of 31% across 25 countries say belief in God is necessary to be moral (Spring 2025); range 10% in Sweden to 99% in Indonesia",
+  "figure_year": 2025,
+  "explanation": "In the median country about three in ten said belief in God is necessary to be moral, but countries are far apart: 10% in Sweden and 15% in Spain against 94% in Kenya and 99% in Indonesia. In Pew's 2019 survey of 34 countries the median was 45%; the 2025 set is smaller and more than half of it is Europe, North America and Australia, so neither median describes the world as a whole.",
+  "misconception": {
+    "belief": "Linking morality to belief in God is a rare view held by small minorities in most countries.",
+    "direction": "underestimate",
+    "opposite": "Assuming most people everywhere think morality requires belief in God, when in about a dozen of the 25 countries two-thirds or more say it does not."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Topline questionnaire, Spring 2025 Global Attitudes Survey (March 5, 2026 release)",
+      "publisher": "Pew Research Center (Global Attitudes)",
+      "kind": "values-survey",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/03/SR_26.03.05_morality-belief_topline.pdf",
+      "excerpt": "Q18. Please choose the statement that comes closer to your own views – even if neither is exactly right.",
+      "locator": "pp. 2–3, Q18, 'It is necessary to believe in God in order to be moral and have good values' column, Spring 2025 rows for 24 countries: Canada 21, France 16, Germany 21, Greece 30, Hungary 27, Italy 25, Netherlands 18, Poland 16, Spain 15, Sweden 10, UK 22, Australia 11, India 85, Indonesia 99, Japan 34, South Korea 47, Israel 43, Turkey 76, Kenya 94, Nigeria 77, South Africa 80, Argentina 44, Brazil 74, Mexico 53. p. 5, BELIEVE_GOD (US adults, American Trends Panel, online), Mar 24-30, 2025: 31. Median over these 25 values (unweighted, one per country) = 31% (13th of 25; neighbours 30 and 34). DK/Refused is in the denominator and not excluded. Median computed by us; Pew does not publish one for 2025. The US value comes from a different mode (American Trends Panel, online, 'No answer' instead of DK); Pew counts the US among its 25 countries. Without the US the 24-country median is 32 (Greece 30, Japan 34); with DK dropped from the denominator it is 31.",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "In the U.S. and other countries, fewer people now say it’s necessary to believe in God to be moral",
+      "publisher": "Pew Research Center",
+      "kind": "values-survey",
+      "url": "https://www.pewresearch.org/short-reads/2026/03/05/in-the-us-and-other-countries-fewer-people-now-say-its-necessary-to-believe-in-god-to-be-moral/",
+      "excerpt": "Nearly everyone in Indonesia (99%), as well as the vast majority of people in Kenya (94%), India (85%) and South Africa (80%), say it’s necessary to believe in God to be moral. By contrast, in about a dozen countries, two-thirds of adults or more say it’s not necessary to believe in God to be moral.",
+      "locator": "Short read of March 5, 2026; opening says 'a 2025 Pew Research Center survey of 25 countries'. Later on the page: 'just 10% of Swedes say this type of belief is necessary to be moral and have good values.'",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "The Global God Divide",
+      "publisher": "Pew Research Center (Global Attitudes)",
+      "kind": "values-survey",
+      "url": "https://www.pewresearch.org/global/2020/07/20/the-global-god-divide/",
+      "excerpt": "Across the 34 countries, which span six continents, a median of 45% say it is necessary to believe in God to be moral and have good values.",
+      "locator": "Opening section; Spring 2019 survey of 38,426 people in 34 countries (May 13 to Oct. 2, 2019).",
+      "year": 2019,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-31",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "All three excerpts verbatim (topline PDF text; both pages' HTML). Every topline value in the locator matches the Spring 2025 rows of Q18 and BELIEVE_GOD (US 31). Recomputed: 25 values, unweighted, median = 13th = 31 (US); without the US 32; DK excluded 31. 'About a dozen' with two-thirds or more saying not necessary checks (13 incl. US 68). 'More than half Europe, North America and Australia' checks (13 of 25). 10% Sweden, 99% Indonesia, 94% Kenya, 2019 median 45% all on the cited pages. Edit: locator notes the US mode difference and the robustness checks. Prompt uses Pew's exact two statements; 25 countries disclosed and the explanation says neither median describes the world. Caveat (pattern, not fixed): the answer depends on Pew's country set; the 2019 34-country median of 45% would sit nearer 'About 55%'. The prompt pins the 2025 set, so the answer is correct as asked. Both errors named; causal_claim none correct. No overlap with us-belief-in-god-trend (different item and population)."
+  }
+}

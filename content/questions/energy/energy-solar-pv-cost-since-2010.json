@@ -1,0 +1,46 @@
+{
+  "id": "energy-solar-pv-cost-since-2010",
+  "domain": "energy",
+  "tags": [
+    "solar",
+    "costs",
+    "renewables"
+  ],
+  "type": "trend",
+  "prompt": "Since 2010, by roughly how much has the global average cost of electricity (levelised cost) from new utility-scale solar photovoltaic projects fallen?",
+  "options": [
+    "About 20% cheaper",
+    "About 50% cheaper",
+    "About 70% cheaper",
+    "About 90% cheaper"
+  ],
+  "answer": 3,
+  "figure": "Global weighted-average LCOE of utility-scale solar PV was 89% lower in 2025 than in 2010 (USD 44/MWh in 2025)",
+  "figure_year": 2025,
+  "explanation": "IRENA estimates the average cost of electricity from new utility-scale solar PV projects fell 89% between 2010 and 2025, to USD 44/MWh. Over the same period onshore wind fell 71% and offshore wind 63%.",
+  "misconception": {
+    "belief": "Solar power is still an expensive technology that has become only modestly cheaper.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Renewable Power Generation Costs in 2025",
+      "publisher": "IRENA",
+      "kind": "other-official",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_in_2025_2026.pdf",
+      "excerpt": "This value was 1% higher than in 2024 and 89% lower than in 2010.",
+      "locator": "Section 3.6 'Levelised cost of electricity' (PDF page 70), Figure 3.6; the Executive Summary (PDF page 15) repeats: 'Since 2010, the LCOE of solar PV has fallen by 89%, CSP by 72%, onshore wind by 71%, offshore wind by 63% and bioenergy by 3%.' IRENA is an intergovernmental agency. LCOE = global weighted average for projects commissioned in the year.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "IRENA report text confirms 'This value was 1% higher than in 2024 and 89% lower than in 2010', USD 44/MWh, onshore wind 71%, offshore 63%. Prompt says new utility-scale solar LCOE, matching the series. Only 'about 90%' fits. IRENA is an intergovernmental agency, single source; a second (e.g. BNEF/Lazard) would add robustness.",
+    "checker_verdict": "pass"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "tertiary-enrolment-gender-parity",
+  "domain": "sex-differences",
+  "tags": [
+    "tertiary-education",
+    "university",
+    "gender-parity-index",
+    "world-bank",
+    "cross-country"
+  ],
+  "type": "comparison",
+  "prompt": "Worldwide in 2024, how did women's enrolment rate in tertiary education (universities and colleges) compare with men's, as measured by the gender parity index (women's gross enrolment ratio divided by men's)?",
+  "options": [
+    "About 0.8 (men well ahead)",
+    "About 0.95 (men slightly ahead)",
+    "About 1.0 (equal)",
+    "About 1.12 (women ahead)"
+  ],
+  "answer": 3,
+  "figure": "World tertiary gender parity index 1.12 in 2024 (0.96 in 1995); Sub-Saharan Africa 0.79 (2021)",
+  "figure_year": 2024,
+  "explanation": "Worldwide, women's tertiary enrolment rate is about 12% higher than men's (index 1.12 in 2024), a reversal since 1995, when it was 0.96. This is not universal: in Sub-Saharan Africa the index was 0.79 in 2021, meaning men were still well ahead.",
+  "misconception": {
+    "belief": "Men still outnumber women in higher education worldwide.",
+    "direction": "wrong-direction",
+    "opposite": "Assuming women are ahead everywhere; in Sub-Saharan Africa men's tertiary enrolment rate is still clearly higher."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "World Development Indicators: School enrollment, tertiary (gross), gender parity index (GPI), SE.ENR.TERT.FM.ZS, World",
+      "publisher": "World Bank (data from UNESCO Institute for Statistics)",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/v2/country/WLD;SSF/indicator/SE.ENR.TERT.FM.ZS?format=json&date=1995:2024&per_page=100",
+      "excerpt": "\"country\":{\"id\":\"1W\",\"value\":\"World\"},\"countryiso3code\":\"WLD\",\"date\":\"2024\",\"value\":1.12214994430542",
+      "locator": "JSON records for World (WLD): 2024 = 1.12214994430542, 2000 = 0.994579970836639, 1995 = 0.964250028133392; Sub-Saharan Africa (SSF): 2021 = 0.794170022010803 (latest non-null; 2022–2024 null). Dataset last updated 2026-11-11. Human-readable page: https://data.worldbank.org/indicator/SE.ENR.TERT.FM.ZS",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Indicator metadata: School enrollment, tertiary (gross), gender parity index (GPI)",
+      "publisher": "World Bank (source: UNESCO Institute for Statistics)",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/v2/indicator/SE.ENR.TERT.FM.ZS?format=json",
+      "excerpt": "Gender parity index for gross enrollment ratio in tertiary education is the ratio of women to men enrolled at tertiary level in public and private schools.",
+      "locator": "sourceNote field. The GPI divides the female gross enrolment ratio by the male one, so it adjusts for the size of each sex's age group.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "World Bank API (lastupdated 2026-11-11): WLD 2024 = 1.12215, 2000 = 0.99458, 1995 = 0.96425; SSF 2021 = 0.79417, 2022-2024 null; excerpt string matches the raw JSON. Metadata sourceNote verbatim. 1.12 well separated from 1.0; stable 1.12-1.13 since 2021. Opposite error (assuming women ahead everywhere, Sub-Saharan Africa 0.79) named. Descriptive, no causal claim, nothing about individuals."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "life-evaluation-median-country",
+  "domain": "cultures",
+  "tags": [
+    "happiness",
+    "well-being",
+    "world-happiness-report",
+    "gallup"
+  ],
+  "type": "level",
+  "prompt": "Gallup asks people to imagine a ladder from 0 (\"the worst possible life for you\") to 10 (\"the best possible life for you\") and say which step they stand on. Across 147 countries (2023–2025), what is the average in the median country?",
+  "options": [
+    "About 3",
+    "About 4.5",
+    "About 6",
+    "About 7.5"
+  ],
+  "answer": 2,
+  "figure": "Median country 5.94 on the 0–10 ladder (Hungary, rank 74 of 147; 2023–2025 average); top Finland 7.76, bottom Afghanistan 1.45",
+  "figure_year": 2025,
+  "explanation": "In the middle-ranked country people put themselves at about 6 out of 10. The range is wide, from 7.76 in Finland to 1.45 in Afghanistan, but the top twenty countries span less than one point while the bottom twenty spread three times as much. These are national averages, not scores for individuals.",
+  "misconception": {
+    "belief": "Most of the world rates its life poorly, so the typical country sits well below the middle of the scale.",
+    "direction": "too-pessimistic",
+    "opposite": "Assuming most countries are near Nordic levels, when only 10 of 147 countries average 7 or more."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "World Happiness Report 2026, Chapter 2 (with Data for Figure 2.1, 2011–2025)",
+      "publisher": "Wellbeing Research Centre, University of Oxford / Gallup / UN SDSN",
+      "kind": "values-survey",
+      "url": "https://files.worldhappiness.report/WHR26_Ch02.pdf",
+      "excerpt": "Second, there remains a large gap between the top and bottom countries – more than six points (on the 0–10 scale) between Finland at the top and Afghanistan at the bottom. The top countries are more tightly grouped than the bottom ones. The top twenty have a spread of less than one point on the 0–10 scale, with the corresponding spread among the bottom twenty being three times as great.",
+      "locator": "Excerpt on PDF p. 12 (printed page 24); Figure 2.1 (parts 1–3, pp. 9–11) lists rank 1 Finland (7.764), rank 74 Hungary (5.937) and rank 147 Afghanistan (1.446). Median computed from the Figure 2.1 data file https://files.worldhappiness.report/WHR26_Data_Figure_2.1.xlsx: the 147 rows with Year = 2025 (three-year average of Gallup World Poll responses 2023–2025); 147 is odd, so the median is the 74th value, Hungary 5.937. Rows at 7.0 or above: 10. Country averages are weighted national means; no don't-know handling is reported in the file.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "World Happiness Report 2026, Statistical Appendix for Chapter 2",
+      "publisher": "World Happiness Report",
+      "kind": "values-survey",
+      "url": "https://files.worldhappiness.report/WHR26_Statistical_Appendix.pdf",
+      "excerpt": "The English wording of the question is “Please imagine a ladder, with steps numbered from 0 at the bottom to 10 at the top. The top of the ladder represents the best possible life for you and the bottom of the ladder represents the worst possible life for you. On which step of the ladder would you say you personally feel you stand at this time?”",
+      "locator": "p. 2, definition of life evaluations (Cantril ladder), Gallup World Poll",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-06-30",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Both excerpts verbatim in the raw PDF text (Ch. 2 p. 12; Statistical Appendix p. 2). Recomputed from WHR26_Data_Figure_2.1.xlsx: 147 rows with Year = 2025, sorted by 'Life evaluation (3-year average)', 74th = Hungary 5.937 (neighbours Mauritius 5.939, Mongolia 5.936); Finland 7.764, Afghanistan 1.446; 10 rows at 7.0 or above; top-20 spread 0.94 vs bottom-20 2.86. Country means are of valid ladder responses, so don't-knows cannot enter. Prompt quotes the anchors exactly and paraphrases the rest of the Cantril item faithfully; 147 countries and 2023–2025 disclosed. 5.94 clearly closest to 'About 6'. Individual-vs-national caveat present; both errors named; causal_claim none correct. Misconception has no survey backing."
+  }
+}

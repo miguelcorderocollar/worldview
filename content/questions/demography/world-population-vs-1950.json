@@ -1,0 +1,45 @@
+{
+  "id": "world-population-vs-1950",
+  "domain": "demography",
+  "tags": [
+    "population-growth",
+    "trend"
+  ],
+  "type": "comparison",
+  "prompt": "How does the world's population today compare with its size in 1950?",
+  "options": [
+    "About double",
+    "About triple",
+    "About quadruple",
+    "About six times as large"
+  ],
+  "answer": 1,
+  "figure": "8,162 million in mid-2024 vs 2,493 million in mid-1950, a factor of 3.3",
+  "figure_year": 2024,
+  "explanation": "World population has grown about 3.3 times since 1950, from 2.5 billion to 8.2 billion people.",
+  "misconception": {
+    "belief": "It has far more than tripled, or only doubled.",
+    "direction": "other"
+  },
+  "sources": [
+    {
+      "title": "World Population Prospects 2024: Demographic Indicators, medium variant (CSV)",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "Location=World; Variant=Medium; Time=1950; TPopulation1July=2493092.848 […] Location=World; Variant=Medium; Time=2024; TPopulation1July=8161972.572",
+      "locator": "CSV column TPopulation1July (total population on 1 July, thousands), rows for Location 'World' (LocID 900). Ratio computed: 8,161,972.572 / 2,493,092.848 = 3.27."
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw CSV: World TPopulation1July 1950=2,493,092.848, 2024=8,161,972.572; ratio recomputed 3.27 (about triple, clear of 2x and 4x)."
+  }
+}

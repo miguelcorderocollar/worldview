@@ -1,0 +1,46 @@
+{
+  "id": "violence-england-wales-violence-since-1995",
+  "domain": "violence",
+  "tags": [
+    "crime",
+    "england-wales",
+    "trend"
+  ],
+  "type": "level",
+  "prompt": "In the Crime Survey for England and Wales, how far is the estimated number of violence incidents (with or without injury) from its 1995 peak?",
+  "options": [
+    "About 20% below the peak",
+    "About 50% below the peak",
+    "About 80% below the peak",
+    "At or above the peak"
+  ],
+  "answer": 2,
+  "figure": "79% below the YE December 1995 peak (4.5 million incidents then; 939,000 in the year ending June 2026)",
+  "figure_year": 2026,
+  "explanation": "The survey of adults aged 16 and over, which counts crime whether or not it was reported to police, estimates about 939,000 violent incidents in the year ending June 2026 against 4.5 million at the 1995 peak. It underestimates domestic violence, and theft incidents are 77% below their peak.",
+  "misconception": {
+    "belief": "Crime in England and Wales keeps getting worse.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Crime in England and Wales: year ending June 2026",
+      "publisher": "ONS",
+      "kind": "national-statistics",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingjune2026",
+      "excerpt": "this was 36% lower than estimated a decade ago (1.5 million incidents in YE March 2016) and 79% below its peak in YE December 1995 (4.5 million incidents).",
+      "locator": "Section 'Violence with or without injury' (the 939,000 estimate is in the sentence just before). Section 'Theft offences' gives 77% below the 1995 peak (11.6 million incidents).",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-04-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "939,000, 36% (decade), 79% below the YE Dec 1995 peak of 4.5 million, and theft 77% below 11.6 million all confirmed in the raw ONS bulletin HTML. Edit: explanation now states the estimate covers adults aged 16+ and that the survey underestimates domestic violence (ONS says so), so the fall is not read as covering all violence; answer unchanged. 80% below is the only option near 79%. Police-recorded violence is a different series, not a competing answer to this prompt, which names the survey.",
+    "checker_verdict": "pass-with-edits"
+  }
+}

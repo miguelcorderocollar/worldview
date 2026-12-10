@@ -1,0 +1,46 @@
+{
+  "id": "violence-americas-vs-europe-homicide-rate",
+  "domain": "violence",
+  "tags": [
+    "homicide",
+    "regions",
+    "comparison"
+  ],
+  "type": "comparison",
+  "prompt": "Compared with Europe, about how many times higher was the homicide rate per capita in the Americas in 2021?",
+  "options": [
+    "About the same",
+    "About 2 times",
+    "About 7 times",
+    "About 20 times"
+  ],
+  "answer": 2,
+  "figure": "Americas 15 vs Europe 2.2 homicides per 100,000 population (2021), about 7 times",
+  "figure_year": 2021,
+  "explanation": "The Americas had the highest regional homicide rate, 15 per 100,000, against 2.2 in Europe. Organised crime accounted for about 50% of homicides in the Americas, and firearms for about 75% of killings.",
+  "misconception": {
+    "belief": "Homicide rates are about the same across the major regions of the world.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Fifty-two people lost their lives to homicide globally every hour in 2021, says new report from UNODC (press release, Global Study on Homicide 2023)",
+      "publisher": "UNODC",
+      "kind": "un-agency",
+      "url": "https://unodc.org/unodc/press/releases/2023/December/fifty-two-people-lost-their-lives-to-homicide-globally-every-hour-in-2021--says-new-report-from-unodc.html",
+      "excerpt": "The Americas had the highest regional homicide rate per capita in the world (15 per 100,000 population, or 154,000 people) in 2021, while Africa had the highest absolute number of homicides (176,000, or 12.7 per 100,000 population). The homicide rates in Asia (2.3), Europe (2.2), and Oceania (2.9) fell well below the global per capita average of 5.8 per 100,000 population.",
+      "locator": "Section 'Homicide rates vary by region'; the organised crime 50 per cent and firearms 75 per cent figures are in the preceding and following paragraphs",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "15 vs 2.2 per 100,000, the 50% organised crime and 75% firearms figures all confirmed in the raw UNODC release; 6.8x makes 'about 7 times' clearly separated. Edit: misconception belief said 'rich regions' but the Americas as defined by UNODC span the US to Latin America and are not a rich-region contrast; reworded to 'similar across regions'. Overlap: the existing violence-world-homicide-rate explanation already states about 15 in the Americas and about 2 in Europe, so the two items leak each other's answer if drawn in one test; coordinator should keep them out of the same test or soften the older explanation. Note 2021 was a high year; SDG 2026 shows the regional gap persists in 2024.",
+    "checker_verdict": "pass-with-edits"
+  }
+}

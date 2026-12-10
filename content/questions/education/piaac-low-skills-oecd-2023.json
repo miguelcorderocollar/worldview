@@ -1,0 +1,48 @@
+{
+  "id": "piaac-low-skills-oecd-2023",
+  "tags": [
+    "piaac",
+    "adult-skills",
+    "literacy",
+    "numeracy"
+  ],
+  "type": "level",
+  "prompt": "In the OECD's 2023 Survey of Adult Skills (PIAAC), about what share of adults across OECD countries scored at or below Level 1 in literacy or numeracy, the lowest levels of proficiency?",
+  "options": [
+    "About 5%",
+    "About 15%",
+    "About 31%",
+    "About 50%",
+    "About 70%"
+  ],
+  "answer": 2,
+  "figure": "31% of adults across OECD countries scored at or below Level 1 in literacy or numeracy (2023)",
+  "figure_year": 2023,
+  "explanation": "On average across OECD countries, 31% of adults had low foundational skills, scoring at or below Level 1 in literacy or numeracy. The share ranged from under one in five in Finland, Japan, the Netherlands, Norway and Sweden to over three in five in Chile.",
+  "misconception": {
+    "belief": "Nearly all adults in rich countries have solid reading and maths skills.",
+    "direction": "too-optimistic"
+  },
+  "sources": [
+    {
+      "title": "Navigating Life with Low Literacy and Numeracy: How many adults have low skills and why does it matter? (Survey of Adult Skills 2023)",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/en/publications/navigating-life-with-low-literacy-and-numeracy_c198a20f-en/full-report/how-many-adults-have-low-skills-and-why-does-it-matter_8fb4cae4.html",
+      "excerpt": "Across the 31 OECD countries and economies that participated in the 2023 Survey of Adult Skills, almost one in three adults displayed low foundational skills, scoring at or below Level 1 in either the literacy or the numeracy assessment. This share ranges from fewer than one in five adults in Finland, Japan, the Netherlands, Norway and Sweden to over three in five adults in Chile. […] On average, almost one in three (31%) adults in OECD countries had low foundational skills in 2023.",
+      "locator": "'In Brief' and 'How many adults have low foundational skills?' sections. The 31% figure covers literacy or numeracy (not literacy alone) and includes doorstep respondents and those who completed only the background questionnaire. oecd.org returns HTTP 403 to automated clients; text read from the Internet Archive copy of this exact URL",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Internet Archive copy of the OECD page re-read from raw HTML: excerpt verbatim (both quoted passages exist; the [...] joins them); 31 OECD countries and economies, 31%, Finland/Japan/Netherlands/Norway/Sweden under one in five, Chile over three in five all present. 31% includes 3.1 pp from doorstep and background-questionnaire-only respondents, noted in locator. Prompt wording 'in literacy or numeracy' is ambiguous (reads as either), but the OECD definition is 'either', which matches. Clear options."
+  }
+}

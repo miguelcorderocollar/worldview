@@ -1,0 +1,58 @@
+{
+  "id": "us-poor-non-hispanic-white-share",
+  "domain": "group-differences",
+  "tags": [
+    "poverty",
+    "united-states",
+    "race-and-ethnicity"
+  ],
+  "type": "level",
+  "prompt": "Of all people in the United States living below the official poverty line in 2025, about what share were non-Hispanic White?",
+  "options": [
+    "About 10%",
+    "About 25%",
+    "About 40%",
+    "About 60%"
+  ],
+  "answer": 2,
+  "figure": "About 41%: 14.16 million of the 34.51 million people in poverty were non-Hispanic White (official poverty measure, 2025)",
+  "figure_year": 2025,
+  "explanation": "In 2025, 14.16 million of the 34.51 million Americans below the official poverty line were non-Hispanic White, about 41%; 9.73 million were Hispanic and 7.87 million Black. Share of the poor is not the poverty rate: 7.5% of non-Hispanic White people were poor, against 17.3% of Black and 13.9% of Hispanic people. Among poor children the pattern differs: 36% were Hispanic (3.47 million) and 29% non-Hispanic White (2.78 million).",
+  "misconception": {
+    "belief": "That non-Hispanic White people make up only a small fraction of the poor, perhaps a tenth or a quarter. No current survey measures this guess; the direction is argued.",
+    "direction": "underestimate",
+    "opposite": "Concluding from the large White share that poverty rates are similar across groups: the rate among Black people (17.3%) is more than twice the non-Hispanic White rate (7.5%), and the Hispanic rate is 13.9%."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Poverty in the United States: 2025, Table 1. Number and Percentage of People in Poverty Using the Official Poverty Measure: 2024 and 2025",
+      "publisher": "U.S. Census Bureau",
+      "kind": "national-statistics",
+      "url": "https://www2.census.gov/programs-surveys/demo/tables/p60/290/table_1_opm_person.xlsx",
+      "excerpt": "....Total | 337000 | 36030 | 846 | 10.7 | 0.3 | 338100 | 34510 | 909 | 10.2 | 0.3 | -1522 | -0.5 […] ...White, not Hispanic | 186400 | 14060 | 508 | 7.5 | 0.3 | 189100 | 14160 | 604 | 7.5 | 0.3 | 94 | -0.1 Black | 44980 | 8291 | 434 | 18.4 | 1 | 45360 | 7866 | 428 | 17.3 | 0.9 | -425 | -1.1 […] Hispanic (any race) | 69000 | 10410 | 515 | 15.1 | 0.7 | 69910 | 9725 | 474 | 13.9 | 0.7 | -687 | -1.2",
+      "locator": "Table 1 of report P60-290 (released 15 September 2026; CPS ASEC 2026). Population in thousands. Columns: 2024 total, number below poverty, margin of error, percent, margin of error; then the same for 2025; then the change. Cells copied from the workbook and joined with ' | '; percentages stored as binary floats (e.g. 10.199999999999999) are shown as the table displays them (10.2). Race groups are race alone ('White, not Hispanic' is White alone, not Hispanic); Hispanic people may be of any race. Share computed by us: 14,160 / 34,510 = 41.0%; Hispanic 9,725 / 34,510 = 28.2%; Black alone 7,866 / 34,510 = 22.8%.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "POV-01: Age and Sex of All People, Family Members and Unrelated Individuals: 2025 (White Alone, Not Hispanic; Hispanic (Any Race))",
+      "publisher": "U.S. Census Bureau",
+      "kind": "national-statistics",
+      "url": "https://www2.census.gov/programs-surveys/cps/tables/pov-01/2026/pov01_100_4.xlsx",
+      "excerpt": "Below 100% of Poverty -- White Alone, Not Hispanic (1, 2) […] Total | 189100 | 14160 | 7.5 […] ..Under 18 years | 32710 | 2781 | 8.5 […]",
+      "locator": "Subgroup check. CPS ASEC 2026 detailed table POV-01, first three columns (all people: total, number below poverty, percent), population in thousands. The matching rows for Hispanic (any race), from https://www2.census.gov/programs-surveys/cps/tables/pov-01/2026/pov01_100_9.xlsx, read 'Total | 69910 | 9725 | 13.9' and '..Under 18 years | 19550 | 3473 | 17.8'. All races: under 18 below poverty 9,607. So non-Hispanic White people are the largest group of the poor overall (41%) but not among children (2,781 / 9,607 = 29%, against 3,473 / 9,607 = 36% Hispanic); among adults 18 and over the White share is higher than overall.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-09-30",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Table 1 (P60-290) and POV-01 workbooks downloaded and parsed: every excerpt cell matches (rows 8, 11, 12, 16; POV-01 Total and Under 18 rows for White alone not Hispanic, Hispanic, all races). Footnote 3 confirms race-alone groups. Recomputed 14,160 / 34,510 = 41.0%, Hispanic 28.2%, Black 22.8%. Subgroups: adults 18+ 11,379 / 24,903 = 45.7%, 65+ 54.6%, but children 2,781 / 9,607 = 29%, which is nearer the 25% option. Edits: (1) the misconception belief said 'most poor Americans belong to racial or ethnic minorities', which is true (59% are not non-Hispanic White); reworded to the actual error (White people a small fraction of the poor). (2) Explanation now gives the children shares (36% Hispanic, 29% non-Hispanic White) so the reversal for a large subgroup is disclosed with numbers. Answer unchanged and clearly separated (41% vs 25%/60%, MOE about ±1.5 points). Opposite error (rates are similar) named with rates; causal_claim none correct; share-vs-rate distinction prevents judging individuals by group."
+  }
+}

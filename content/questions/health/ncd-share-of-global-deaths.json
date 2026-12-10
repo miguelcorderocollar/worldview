@@ -1,0 +1,45 @@
+{
+  "id": "ncd-share-of-global-deaths",
+  "domain": "health",
+  "tags": [
+    "causes-of-death",
+    "who"
+  ],
+  "type": "level",
+  "prompt": "What share of all deaths worldwide are caused by noncommunicable diseases such as heart disease, cancer, diabetes and chronic lung disease?",
+  "options": [
+    "About 15%",
+    "About 35%",
+    "About 55%",
+    "About 75%"
+  ],
+  "answer": 3,
+  "figure": "Noncommunicable diseases killed 45 million people in 2023, 74% of deaths globally",
+  "figure_year": 2023,
+  "explanation": "Most people in the world die of noncommunicable diseases, not infections. About 73% of NCD deaths occur in low- and middle-income countries.",
+  "misconception": {
+    "belief": "Infectious diseases are still the main killers in most of the world.",
+    "direction": "other"
+  },
+  "sources": [
+    {
+      "title": "Noncommunicable diseases (fact sheet, 8 December 2026 edition)",
+      "publisher": "World Health Organization",
+      "kind": "un-agency",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases",
+      "year": 2023,
+      "excerpt": "Noncommunicable diseases (NCDs) killed 45 million people in 2023, equivalent to 74% of deaths globally.",
+      "locator": "Key facts, first sentence; same list states 'Of all NCD deaths, 73% are in low- and middle-income countries.'",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw WHO fact sheet HTML (8 Dec 2026): 45 million, 74% in 2023 and 73% of NCD deaths in LMIC verbatim. 75% is nearest option, 55% far. Global question; the share is lower in low-income countries but the prompt says worldwide."
+  }
+}

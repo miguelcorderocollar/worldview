@@ -1,0 +1,66 @@
+{
+  "id": "region-most-extreme-poor",
+  "tags": [
+    "poverty",
+    "regions",
+    "global-trends"
+  ],
+  "type": "comparison",
+  "prompt": "Which region of the world is home to the largest number of people in extreme poverty (living on less than $3 a day)?",
+  "options": [
+    "South Asia",
+    "Sub-Saharan Africa",
+    "East Asia and Pacific",
+    "Latin America and the Caribbean"
+  ],
+  "answer": 1,
+  "figure": "Sub-Saharan Africa: about 586 million of 811 million people in extreme poverty (about 72%) in 2026 at $3.00 a day (2021 PPP); South Asia 29 million",
+  "figure_year": 2026,
+  "explanation": "Most of the world's extreme poor now live in Sub-Saharan Africa, about 586 million of 811 million people in 2026. South Asia now has about 29 million, down from about 101 million in 2022. The shares are computed from World Bank Poverty and Inequality Platform regional figures.",
+  "misconception": {
+    "belief": "Most of the world's extremely poor people live in Asia (India and China), as they did a generation ago.",
+    "direction": "other"
+  },
+  "sources": [
+    {
+      "title": "Poverty overview (World Bank Group)",
+      "publisher": "World Bank Group",
+      "kind": "world-bank",
+      "url": "https://www.worldbank.org/en/topic/poverty/overview",
+      "excerpt": "Extreme poverty has become increasingly concentrated in Sub-Saharan Africa, and places affected by conflict and fragility.",
+      "locator": "Context section; nowcast for 2026",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Poverty and Inequality Platform API, regional aggregates at the $3.00 line (2021 PPP), 2026 nowcast",
+      "publisher": "World Bank",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/pip/v1/pip-grp?country=all&year=2026&povline=3&group_by=wb&format=json",
+      "excerpt": "\"region_name\":\"Sub-Saharan Africa\",\"reporting_year\":2026,\"poverty_line\":3,\"reporting_pop\":1355055394",
+      "locator": "Raw JSON from the PIP API (queried 2026-12-10). Sub-Saharan Africa record: \"pop_in_poverty\":586221869,\"headcount\":0.4326; South Asia (SAS): \"pop_in_poverty\":28811938; East Asia & Pacific (EAS) 38,902,093; Latin America & Caribbean (LCN) 27,163,924; World (WLD) 810,946,777; all 'nowcast'. The share (586/811, about 72%) is our computation. The same query for 2022 (survey-based 'actual' estimates) gives Sub-Saharan Africa 560,717,908 of 868,816,345 (about 65%) and South Asia 101,009,429, so the ranking does not depend on the nowcast. Uses the World Bank's current regional classification (Africa not split).",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Poverty, Prosperity, and Planet Report 2026: Jobs at the Center of Poverty Eradication",
+      "publisher": "World Bank Group",
+      "kind": "world-bank",
+      "url": "https://www.worldbank.org/en/publication/poverty-prosperity-and-planet",
+      "excerpt": "In 2026, 811 million people, 1 in 10, live on less than $3.00 a day, a rate unchanged since 2019.",
+      "locator": "Key findings, 'Extreme poverty reduction has stalled and might rise'",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "domain": "economics",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "review_after": "2028-12-10",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "PIP API re-queried: 2026 nowcast at $3.00, SSF pop_in_poverty 586,221,869 of WLD 810,946,777 = 72.3%; SAS 28,811,938; EAS 38,902,093; LCN 27,163,924. The JSON excerpt is verbatim in the raw API response. 2022 survey-based: SSF 560.7m of 868.8m, SAS 101.0m, so the ranking does not rest on the nowcast. World Bank overview and PPP-report sentences verbatim in raw HTML. Edit: explanation claimed South Asia 'had the most extreme poor not long ago', which no source states; replaced with the sourced 2022 comparison. Note: PIP's 'South Asia' excludes Afghanistan and Pakistan (grouped in MENA-AP, 122m in 2026), which does not change the answer."
+  }
+}

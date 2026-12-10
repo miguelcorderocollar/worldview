@@ -1,0 +1,56 @@
+{
+  "id": "energy-people-without-clean-cooking",
+  "domain": "energy",
+  "tags": [
+    "clean-cooking",
+    "energy-access",
+    "health"
+  ],
+  "type": "level",
+  "prompt": "In 2024, about how many people worldwide lacked access to clean fuels and technologies for cooking?",
+  "options": [
+    "About 0.2 billion",
+    "About 0.5 billion",
+    "About 1 billion",
+    "About 2 billion"
+  ],
+  "answer": 3,
+  "figure": "About 2 billion people (1,991 million in SEforALL's aggregation of World Bank/ESMAP data) without access to clean fuels and technologies for cooking in 2024, down from 3,014 million in 2010",
+  "figure_year": 2024,
+  "explanation": "About 2 billion people still lack clean cooking, down from about 3 billion in 2010. Most of the reduction came from Asia, while the number in Africa has kept rising.",
+  "misconception": {
+    "belief": "Clean cooking is a niche problem that is mostly solved; only a few hundred million people are affected.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Tracking SDG7: The Energy Progress Report 2026 (Executive Version, 22 Jul 2026)",
+      "publisher": "IEA, IRENA, UNSD, World Bank, WHO (custodian agencies; published by SEforALL)",
+      "kind": "un-agency",
+      "url": "https://www.seforall.org/system/files/2026-07/SEforALL%20Tracking%20SDG7%20-%20The%20Energy%20Progress%20Report%202026_Executive%20Version_22Jul2026-2.pdf",
+      "excerpt": "There are currently around 2 billion people without access to clean fuels and technologies for cooking.",
+      "locator": "Executive Version, key-findings text ('1 There are currently around 2 billion people without access...') and the data table (PDF page 4: 3,014 million in 2010, 1,991 million in 2024). SEforALL's own aggregation of World Bank/ESMAP Tracking SDG7 data, slightly below the report's headline. trackingsdg7.esmap.org blocks automated fetches, so the SEforALL-hosted PDF was used.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Household air pollution",
+      "publisher": "World Health Organization",
+      "kind": "un-agency",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health",
+      "excerpt": "Around 2.1 billion people worldwide (around a quarter of the global population) cook using open fires or inefficient stoves fuelled by kerosene, biomass (wood, animal dung and crop waste) and coal",
+      "locator": "Fact sheet, Key facts (16 December 2025). Counts polluting-fuel users, a slightly different definition from 'lacking clean fuels and technologies', cited as independent corroboration of the ~2 billion order of magnitude.",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "Checked against the SEforALL PDF raw text and WHO fact sheet HTML. Edits: the quoted excerpt 'There are ~2 billion people in the world without access...' and the '1,990.9 million' figure were not in the PDF text (chart text is not extractable; table gives 1,991 and 3,014 million); replaced the excerpt with the verbatim sentence on the PDF ('around 2 billion people without access to clean fuels and technologies for cooking') and the figure with the table values. SEforALL notes its totals are its own country aggregation, slightly below the World Bank/ESMAP headline, so the WHO fact sheet (2.1 billion cooking with polluting fuels, Dec 2025) was added as a second, independent official source; both put the answer far from 1 billion. Asia fell from ~2.1 bn to ~911 m since 2010 and Africa is the only region still rising (both in the PDF). Still 'about 2 billion' is the only defensible option.",
+    "checker_verdict": "pass-with-edits"
+  }
+}

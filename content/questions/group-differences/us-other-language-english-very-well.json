@@ -1,0 +1,58 @@
+{
+  "id": "us-other-language-english-very-well",
+  "domain": "group-differences",
+  "tags": [
+    "language",
+    "united-states",
+    "immigration"
+  ],
+  "type": "level",
+  "prompt": "In 2025, about 74 million US residents aged 5 and over spoke a language other than English at home. About what share of them said they speak English \"very well\"?",
+  "options": [
+    "About 15%",
+    "About 35%",
+    "About 60%",
+    "About 85%"
+  ],
+  "answer": 2,
+  "figure": "About 63%: 46.8 million of the 74.2 million people who speak another language at home speak English \"very well\" (ACS 2025)",
+  "figure_year": 2025,
+  "explanation": "The 2025 American Community Survey counts 74.2 million people aged 5 and over (22.9%) who speak a language other than English at home; 27.4 million of them (8.5% of everyone aged 5 and over) speak English less than \"very well\", so about 63% speak it very well. The share is similar for Spanish speakers (about 62%) and for adults (about 60%), but higher among children aged 5 to 17 (about 78%) and lower among people 65 and over (about 45%). Ability is self-reported.",
+  "misconception": {
+    "belief": "That most people who speak another language at home speak little English. No survey measuring this guess was found; the direction is argued.",
+    "direction": "underestimate",
+    "opposite": "Treating language barriers as negligible: 27.4 million US residents aged 5 and over, 8.5%, say they speak English less than \"very well\"."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Selected Social Characteristics in the United States (table DP02), 2025 American Community Survey 1-Year Estimates",
+      "publisher": "U.S. Census Bureau",
+      "kind": "national-statistics",
+      "url": "https://data.census.gov/table/ACSDP1Y2025.DP02?g=010XX00US",
+      "excerpt": "LANGUAGE SPOKEN AT HOME | Population 5 years and over | 323,581,343 | ±23,924 || English only | 249,390,588 | 77.1% || Language other than English | 74,190,755 | ±265,651 | 22.9% | ±0.1 || Speak English less than \"very well\" | 27,372,272 | ±182,275 | 8.5% | ±0.1 || Spanish | 44,921,985 | 13.9% || Speak English less than \"very well\" | 17,282,610 | 5.3%",
+      "locator": "Table DP02, section 'LANGUAGE SPOKEN AT HOME', geography United States. data.census.gov renders the table in JavaScript, so values were read from its table API (https://data.census.gov/api/access/data/table?id=ACSDP1Y2025.DP02&g=010XX00US) and are laid out here as label | estimate | margin of error | percent | percent margin of error, with rows separated by ' || ' (margins of error omitted for some rows). Variables DP02_0112E, DP02_0113E/PE, DP02_0114E/M/PE/PM, DP02_0115E/M/PE/PM, DP02_0116E/PE, DP02_0117E/PE; labels from https://api.census.gov/data/2025/acs/acs1/profile/variables.json (e.g. DP02_0115E 'Estimate!!LANGUAGE SPOKEN AT HOME!!Population 5 years and over!!Language other than English!!Speak English less than \"very well\"'). Share computed by us: (74,190,755 − 27,372,272) / 74,190,755 = 63.1% speak English 'very well'; Spanish speakers (44,921,985 − 17,282,610) / 44,921,985 = 61.5%. Subgroup check: Asian and Pacific Islander languages 58.9% (DP02_0120E 12,288,841, DP02_0121E 5,045,917), other Indo-European 69.7%; all round to about 60–70%. Age breakdown not in DP02.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Language Spoken at Home (table S1601), 2025 American Community Survey 1-Year Estimates",
+      "publisher": "U.S. Census Bureau",
+      "kind": "national-statistics",
+      "url": "https://data.census.gov/table/ACSST1Y2025.S1601?g=010XX00US",
+      "excerpt": "Speak a language other than English | 74,190,755 | 22.9% | 46,818,483 | 63.1% | 27,372,272 | 36.9% || Spanish | 5 to 17 years old | 7,733,794 | 5,986,782 | 77.4% || 18 to 64 years old | 31,850,063 | 19,340,855 | 60.7% || 65 years old and over | 5,338,128 | 2,311,738 | 43.3%",
+      "locator": "Table S1601, geography United States, read from the data.census.gov table API (https://data.census.gov/api/access/data/table?id=ACSST1Y2025.S1601&g=010XX00US) with labels from https://api.census.gov/data/2025/acs/acs1/subject/variables.json. First row: total | percent of population 5+ | speak English only or 'very well' | percent | less than 'very well' | percent (S1601_C01_003E, C02_003E, C03_003E, C04_003E, C05_003E, C06_003E); then Spanish speakers by age: total | 'very well' | percent (C01, C03, C04, rows 005-007). Age shares across all four language groups computed by us from rows 005-019: ages 5-17, 8,872,471 of 11,436,119 = 77.6%; 18-64, 33,197,987 of 52,202,125 = 63.6%; 65 and over, 4,748,025 of 10,552,511 = 45.0%; 18 and over, 37,946,012 of 62,754,636 = 60.5%. The groups sum to the 74,190,755 and 46,818,483 totals.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-10-01",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "DP02 cells re-read from the data.census.gov table API and matched to variable labels: all excerpt values verified. Recomputed 63.1% overall, 61.5% Spanish, 69.7% other Indo-European, 58.9% Asian/Pacific Island. Table S1601 publishes 63.1% directly. Subgroup check (S1601 by age): 77.6% at 5-17, 63.6% at 18-64, 60.5% for all adults, but 45.0% at 65 and over (10.6 million people, 14% of the group), which is nearer 35% than 60%. Edits: added S1601 as a second source and disclosed the age gradient (children about 78%, adults about 60%, 65+ about 45%) in the explanation. Answer unchanged: 63% clearly picks 'About 60%' over 35% and 85%. Both errors named; causal_claim none correct; self-report caveat present."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "violence-road-deaths-vs-homicide",
+  "domain": "violence",
+  "tags": [
+    "road-safety",
+    "homicide",
+    "global"
+  ],
+  "type": "comparison",
+  "prompt": "Worldwide, how do deaths from road traffic crashes compare with deaths from intentional homicide in the same year?",
+  "options": [
+    "Road crashes kill far fewer people than homicide",
+    "About the same number",
+    "Road crashes kill about 2–3 times as many",
+    "Road crashes kill about 10 times as many"
+  ],
+  "answer": 2,
+  "figure": "About 1.19 million road traffic deaths vs about 458,000 homicide victims worldwide (2021), a ratio of about 2.6",
+  "figure_year": 2021,
+  "explanation": "In 2021 road crashes killed an estimated 1.19 million people, against 458,000 homicide victims, and 2021 was an exceptionally lethal year for homicide. WHO's latest estimate is still 1.16 million road deaths in 2025.",
+  "misconception": {
+    "belief": "Violent crime kills more people than traffic crashes.",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "Despite notable progress, road safety remains urgent global issue (news release, Global status report on road safety 2023)",
+      "publisher": "WHO",
+      "kind": "un-agency",
+      "url": "https://www.who.int/news/item/13-12-2023-despite-notable-progress-road-safety-remains-urgent-global-issue",
+      "excerpt": "The annual number of road traffic deaths fell slightly to 1.19 million per year, according to the latest WHO report.",
+      "locator": "News release, 13 December 2023, first paragraph; the report covers progress between 2010 and 2021 (same release, final paragraph)",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Fifty-two people lost their lives to homicide globally every hour in 2021, says new report from UNODC (press release, Global Study on Homicide 2023)",
+      "publisher": "UNODC",
+      "kind": "un-agency",
+      "url": "https://unodc.org/unodc/press/releases/2023/December/fifty-two-people-lost-their-lives-to-homicide-globally-every-hour-in-2021--says-new-report-from-unodc.html",
+      "excerpt": "2021 was an exceptionally lethal year with 458,000 deaths, a spike linked, in part, to the economic consequences of COVID-19 and a rise in organized crime and gang-related and sociopolitical violence.",
+      "locator": "Second paragraph of the release",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Road deaths fall by 21% globally but stronger action is needed to save lives (news release)",
+      "publisher": "WHO",
+      "kind": "un-agency",
+      "url": "https://www.who.int/news/item/20-07-2026-road-deaths-fall-by-21--globally-but-stronger-action-is-needed-to-save-lives",
+      "excerpt": "road traffic crashes still claimed 1.16 million people's lives in 2025.",
+      "locator": "News release, 20 July 2026, first paragraph (newest WHO estimate, different year, cited only for the 1.16 million figure)",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "WHO 2023 (1.19 million, 2021), UNODC (458,000) and WHO July 2026 (1.16 million in 2025) confirmed in raw HTML. Ratio 2.6 holds with the SDG 2024 rate (about 5.1 per 100,000, roughly 420,000 deaths) and WHO 2025, so '2-3 times' is stable; other options far off. Homicide excludes war deaths, as prompt says 'intentional homicide'. Neutral wording.",
+    "checker_verdict": "pass"
+  }
+}

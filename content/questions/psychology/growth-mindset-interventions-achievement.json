@@ -1,0 +1,46 @@
+{
+  "id": "growth-mindset-interventions-achievement",
+  "tags": [
+    "education",
+    "mindset",
+    "replication"
+  ],
+  "type": "level",
+  "prompt": "A 2023 meta-analysis pooled 63 studies (N = 97,672) of brief 'growth mindset' interventions for students. What was the average effect on academic achievement, in Cohen's d?",
+  "options": [
+    "Large (d about 0.8)",
+    "Medium (d about 0.5)",
+    "Small (d about 0.2)",
+    "Negligible (d below 0.1)"
+  ],
+  "answer": 3,
+  "figure": "Average d = 0.05 (95% CI 0.02 to 0.09; 63 studies, N = 97,672); d = 0.02 in the 6 highest-quality studies",
+  "figure_year": 2023,
+  "explanation": "Across all studies the average effect was d = 0.05, nonsignificant once publication bias was corrected, and d = 0.02 among the highest-quality studies. This describes the average effect on achievement; it does not rule out larger effects for particular students or settings.",
+  "misconception": {
+    "belief": "Teaching students that intelligence is changeable produces large gains in grades.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Do growth mindset interventions impact students' academic achievement? A systematic review and meta-analysis with recommendations for best practices",
+      "publisher": "Macnamara & Burgoyne, Psychological Bulletin",
+      "kind": "meta-analysis",
+      "url": "https://doi.org/10.1037/bul0000352",
+      "excerpt": "Across all studies, we observed a small overall effect: d¯ = 0.05, 95% CI = [0.02, 0.09], which was nonsignificant after correcting for potential publication bias. No theoretically meaningful moderators were significant. When examining only studies demonstrating the intervention influenced students' mindsets as intended (13 studies, N = 18,355), the effect was nonsignificant: d¯ = 0.04, 95% CI = [-0.01, 0.10]. When examining the highest-quality evidence (6 studies, N = 13,571), the effect was nonsignificant: d¯ = 0.02, 95% CI = [-0.06, 0.10].",
+      "locator": "Abstract (PMID 36326645); 'all studies' = 63 studies, N = 97,672 (same abstract). Text from Europe PMC. Authors' conclusion is that apparent effects are likely attributable to design flaws and bias; this is the main critical meta-analysis, and proponents dispute it.",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "psychology",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Europe PMC abstract (PMID 36326645) re-read: excerpt verbatim; 63 studies, N=97,672, d=0.05 [0.02,0.09], 13 studies N=18,355, 6 studies N=13,571 d=0.02 all match. The 'nonsignificant after publication-bias correction' wording is in the abstract. Contested: From memory and a search snippet (not opened): Burnette et al. (2023) argues heterogeneity/subgroup effects and an exploratory reanalysis disputes the conclusions; locator and explanation flag that it does not rule out larger effects for subgroups. Option boundary 'below 0.1' vs 0.05 is clear. Acceptable but one-sided critical meta-analysis; consider also citing Sisk 2018 as corroboration."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "unpaid-care-work-time-ratio",
+  "domain": "sex-differences",
+  "tags": [
+    "unpaid-care",
+    "time-use",
+    "ilo",
+    "cross-country"
+  ],
+  "type": "level",
+  "prompt": "According to time-use surveys, how much time do women spend on unpaid care and domestic work (housework, caring for family members) compared with men, on average worldwide?",
+  "options": [
+    "About the same",
+    "About 1.5 times as much",
+    "About 3 times as much",
+    "About 10 times as much"
+  ],
+  "answer": 2,
+  "figure": "Women do 3.2 times as much unpaid care work as men, 76.2% of all hours (ILO, 64 countries, 2018); 2.5 times in UN SDG time-use data (2025)",
+  "figure_year": 2018,
+  "explanation": "ILO estimates from 64 countries found women do 3.2 times as much unpaid care work as men (4 hours 25 minutes a day against 1 hour 23 minutes); newer UN data put the ratio at about 2.5. Men's share of these hours ranges from about 8% in Mali to 44.7% in Sweden. Because men do more paid work, the gap in total working time (paid plus unpaid) is much smaller: 7 hours 28 minutes a day for women against 6 hours 44 minutes for men.",
+  "misconception": {
+    "belief": "Housework and family care are now shared roughly equally between men and women.",
+    "direction": "underestimate",
+    "opposite": "Assuming women work far longer days in total; once paid work is counted, the average gap is about 44 minutes a day, and in some countries men do over 40% of unpaid care."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Care work and care jobs for the future of decent work",
+      "publisher": "International Labour Organization (ILO)",
+      "kind": "un-agency",
+      "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/@publ/documents/publication/wcms_633135.pdf",
+      "excerpt": "Across the world, without exception, women perform three-quarters of unpaid care work, or 76.2 per cent of the total of hours provided. In no country in the world do men and women provide an equal share of unpaid care work. Women dedicate on average 3.2 times more time than men to unpaid care work: 4 hours and 25 minutes per day, against 1 hour and 23 minutes for men.",
+      "locator": "Executive summary, p. xxix (PDF p. 30); estimates from time-use surveys in 64 countries (66.9% of the world's working-age population), ages 15+, latest available survey year per country. Chapter 2, p. 54 (PDF p. 101), verbatim: \"the total working hours per day for women (7 hours and 28 minutes) is higher than that for men (6 hours and 44 minutes)\" and \"In Sweden, Norway and Denmark, men perform, respectively, 44.7, 43.9 and 43.4 per cent of the total, followed by Canada, Finland and Estonia (each over 39 per cent). At the other end of the scale, men in Mali, Cambodia, Pakistan and India provide less than 10 per cent of the total unpaid care work (8.0, 8.7, 8.9 and 9.5 per cent, respectively).\" PDF line breaks replaced by spaces.",
+      "year": 2018,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "The Sustainable Development Goals Report 2025, Goal 5",
+      "publisher": "UN DESA Statistics Division",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/report/2025/Goal-05/",
+      "excerpt": "Global time-use data underscore a persistent reality: on average, women devote two and a half times as many hours per day to these tasks as men.",
+      "locator": "Section 'Time-use data reveal persistent gender roles and unequal distribution of care and domestic chores' (SDG indicator 5.4.1; unpaid domestic and care work, a narrower definition than the ILO's, which includes volunteer work).",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "ILO 2018 PDF: executive-summary excerpt verbatim (PDF p. 30); 64 countries / 66.9% of working-age population, ages 15+; p. 101 verbatim for total working time (7:28 vs 6:44, world average, weighted) and country shares (Sweden 44.7, Mali 8.0). ILO unpaid care includes volunteer work (5.2% of hours), confirming the locator's definitional note. SDG Report 2025 Goal 5 excerpt verbatim ('two and a half times'). 3.2 and 2.5 both closer to 'about 3' than to 1.5. Opposite error (total working day) named and sourced. Descriptive, no causal claim. Note: ILO data use each country's latest survey (various years), so the ratio is older than figure_year suggests; the SDG 2025 figure covers that."
+  }
+}

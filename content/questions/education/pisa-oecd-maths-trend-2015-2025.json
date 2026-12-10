@@ -1,0 +1,45 @@
+{
+  "id": "pisa-oecd-maths-trend-2015-2025",
+  "tags": [
+    "pisa",
+    "mathematics",
+    "learning"
+  ],
+  "type": "trend",
+  "prompt": "Between 2015 and 2025, how did the average mathematics score of 15-year-olds across OECD countries in PISA change?",
+  "options": [
+    "It rose clearly",
+    "It stayed about the same",
+    "It fell clearly"
+  ],
+  "answer": 2,
+  "figure": "OECD average PISA mathematics score fell by 22 points between 2015 and 2025, just over one year of learning",
+  "figure_year": 2025,
+  "explanation": "OECD countries' average PISA maths score fell by 22 points between 2015 and 2025, which the OECD equates to just over one year of learning. PISA 2025 recorded the lowest OECD average ever in mathematics.",
+  "misconception": {
+    "belief": "Rich countries keep improving their schools, so student scores should be rising or flat.",
+    "direction": "too-optimistic"
+  },
+  "sources": [
+    {
+      "title": "PISA 2025: Students' reading and mathematics performance declined sharply across the OECD",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/en/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html",
+      "excerpt": "Student performance across OECD countries has continued to decline, reaching the lowest average ever recorded by the OECD Programme for International Student Assessment (PISA) in mathematics and reading. […] Average reading scores fell by 28 points across OECD countries between 2015 and 2025, equivalent to about one and a half years of learning. Mathematics scores fell by 22 points, equivalent to just over one year of learning.",
+      "locator": "Press release, 8 September 2026, paragraphs 1 and 4. oecd.org returns HTTP 403 to automated clients; text read from the Internet Archive copy of this exact URL",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Internet Archive copy of the OECD press release (8 Sept 2026) re-read from raw HTML: excerpt verbatim (28-point reading, 22-point maths fall, 'just over one year of learning', lowest average ever). Answer 'fell clearly' is clear; 22 points is large. Explanation numbers all in the source. Trend options have no 'rose' ambiguity; the OECD average composition changes with membership, which the press release does not address, minor."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "agriculture-share-of-world-employment",
+  "tags": [
+    "employment",
+    "agriculture",
+    "global-trends"
+  ],
+  "type": "level",
+  "prompt": "Roughly what share of the world's workers are employed in agriculture (farming, forestry and fishing)?",
+  "options": [
+    "About 5%",
+    "About 10%",
+    "About a quarter",
+    "About half"
+  ],
+  "answer": 2,
+  "figure": "About 26% of total world employment was in agriculture in 2024 (about 43% in 1992), modelled ILO estimate",
+  "figure_year": 2024,
+  "explanation": "About one in four of the world's workers still works in agriculture, a share that has fallen from roughly 43% in the early 1990s. It remains far higher in low-income countries than in rich ones, so global averages hide big differences.",
+  "misconception": {
+    "belief": "Agriculture has become a marginal sector employing only a small fraction of workers worldwide, as in rich countries.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "World Development Indicators: Employment in agriculture (% of total employment) (modeled ILO estimate) (SL.AGR.EMPL.ZS)",
+      "publisher": "World Bank (ILO Modelled Estimates database, ILOSTAT)",
+      "kind": "world-bank",
+      "url": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS",
+      "excerpt": "The agriculture sector consists of activities in agriculture, hunting, forestry and fishing, in accordance with division 1 (ISIC 2) or categories A-B (ISIC 3) or category A (ISIC 4).",
+      "locator": "Indicator definition (WDI metadata). Data via World Bank API (database last updated 2026-11-11), aggregate World (WLD): 1992 = 42.60%; 2024 = 26.07%; 2025 = 25.76% (latest, modelled). Employment is defined there as persons of working age engaged in any activity to produce goods or services for pay or profit. Low-income aggregate (LIC) 2024 = 59.81%; high-income (HIC) 2.97%.",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "economics",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "WDI definition excerpt matches the API metadata (indicator sourceNote) verbatim. Recomputed from API (updated 2026-11-11): World 1992 42.60, 2024 26.07, 2025 25.76; LIC 2024 59.81; HIC 2.97. 'About a quarter' is clearly separated from 10% and half. Excerpt is a definition only (data are in the locator), as in other accepted WDI questions; figures are modelled ILO estimates."
+  }
+}

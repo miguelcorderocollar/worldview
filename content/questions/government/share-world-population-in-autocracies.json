@@ -1,0 +1,46 @@
+{
+  "id": "share-world-population-in-autocracies",
+  "domain": "government",
+  "tags": [
+    "global",
+    "democracy",
+    "v-dem"
+  ],
+  "type": "level",
+  "prompt": "According to the V-Dem Institute's Democracy Report 2026, roughly what share of the world's population lived in autocracies (closed and electoral) at the end of 2025?",
+  "options": [
+    "About 25%",
+    "About 45%",
+    "About 60%",
+    "About 75%"
+  ],
+  "answer": 3,
+  "figure": "74% of the world population (about 6 billion people) lived in autocracies at the end of 2025",
+  "figure_year": 2025,
+  "explanation": "V-Dem classifies 92 of 179 countries as autocracies, and they hold nearly three quarters of the world's people. Only 26% live in democracies. These shares follow V-Dem's classification, which counts electoral autocracies; other regime indices classify some countries differently.",
+  "misconception": {
+    "belief": "Most people in the world live in democracies.",
+    "direction": "too-optimistic"
+  },
+  "sources": [
+    {
+      "title": "Democracy Report 2026: Unraveling the Democratic Era?",
+      "publisher": "V-Dem Institute, University of Gothenburg",
+      "kind": "other-official",
+      "url": "https://www.v-dem.net/documents/75/V-Dem_Institute_Democracy_Report_2026_lowres.pdf",
+      "year": 2025,
+      "excerpt": "Three out of four people in the world – 74% – now live in autocracies, while only 26% reside in democracies (Figure 6, left panel). The total population in democracies is just over two billion, versus six billion in autocracies (Figure 6, right panel).",
+      "locator": "PDF p. 11, section 'Most People Live in Autocracies' (Figure 6). Also p. 10 summary: 'The world has 92 autocracies and 87 democracies at the end of 2025.' Population-weighted share of closed plus electoral autocracies in V-Dem's Regimes of the World classification (an expert-coded research dataset, not an official statistic).",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "V-Dem Democracy Report 2026 PDF text: both excerpts verbatim (74% / 26%, 2bn vs 6bn, 92 autocracies and 87 democracies). 92 + 87 = 179 matches the explanation. Source kind other-official is honest (expert-coded research dataset). Edit: the explanation now says the figure follows V-Dem's classification (closed plus electoral autocracies) and that other regime indices classify countries differently, since the answer depends on one index; the prompt already attributes the figure to V-Dem. 'About 75%' is clearly separated from 60%."
+  }
+}

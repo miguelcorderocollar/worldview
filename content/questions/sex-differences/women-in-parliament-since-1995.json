@@ -1,0 +1,59 @@
+{
+  "id": "women-in-parliament-since-1995",
+  "domain": "sex-differences",
+  "tags": [
+    "parliament",
+    "political-representation",
+    "trend",
+    "un-women"
+  ],
+  "type": "trend",
+  "prompt": "In 1995, women held about 11% of seats in national parliaments worldwide. What share did they hold on 1 January 2026?",
+  "options": [
+    "About 11% (little change)",
+    "About 18%",
+    "About 27%",
+    "About 45% (near parity)"
+  ],
+  "answer": 2,
+  "figure": "27.5% of national parliamentary seats held by women on 1 January 2026, up from 11% in 1995 (IPU data via UN Women)",
+  "figure_year": 2026,
+  "explanation": "Women's share of parliamentary seats has risen from 11% in 1995 to 27.5% in 2026, but recent progress is slow (up only 0.3 points from 27.2% in 2025). Countries vary widely: seven have 50% or more women in their single or lower house, while 21 have under 10%.",
+  "misconception": {
+    "belief": "Women's representation in parliaments has barely changed since the 1990s.",
+    "direction": "too-pessimistic",
+    "opposite": "Assuming parliaments are close to gender parity; women still hold just over a quarter of seats, and parity is not expected for decades at the current pace."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Facts and figures: Women's leadership and political participation",
+      "publisher": "UN Women",
+      "kind": "un-agency",
+      "url": "https://www.unwomen.org/en/articles/facts-and-figures/facts-and-figures-womens-leadership-and-political-participation",
+      "excerpt": "Only 27.5 per cent of parliamentarians are women, up from 11 per cent in 1995 [7].Only seven countries have 50 per cent or more women in parliament in single or lower houses",
+      "locator": "Section 'Women in national parliaments'; footnote [7]: 'Inter-Parliamentary Union. Women in national parliaments, as of 1 January 2026.' Same section, also verbatim: 'Globally, there are 21 States in which women account for less than 10 per cent of parliamentarians in single or lower houses, including three lower chambers with no women at all [10].' Excerpt keeps the page's non-breaking space and missing space after '[7].' Same section, also verbatim: 'At the current rate of progress, gender parity in national legislative bodies will not be achieved before 2063 [11].' URL updated to the canonical address (the previous what-we-do URL 301-redirects here).",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Women's representation in parliament sees sluggish gains (press release on the report Women in parliament 2025)",
+      "publisher": "Inter-Parliamentary Union",
+      "kind": "other-official",
+      "url": "https://www.ipu.org/news/press-releases/2026-03/womens-representation-in-parliament-sees-sluggish-gains",
+      "excerpt": "As of 1 January 2026, women hold 27.5% of national parliamentary seats worldwide, up modestly from 27.2% in 2025, according to the Inter-Parliamentary Union (IPU) report Women in parliament 2025.",
+      "locator": "First paragraph (Geneva, 6 March 2026). IPU is the primary data source behind the UN Women figure.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-03-31",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "UN Women page (raw HTML): excerpt verbatim incl. nbsp and missing space after '[7].'; footnote [7] = IPU, as of 1 January 2026; '21 States ... less than 10 per cent' verbatim. IPU press release (6 March 2026) excerpt verbatim, 27.2% in 2025. Strict tier is met by UN Women (un-agency), not IPU alone. Edits: source URL changed to the canonical UN Women address (old one 301-redirects); added the sourced 'parity not before 2063' sentence to the locator to back the opposite error's 'not expected for decades'. 27.5% clearly 'about 27%'. Descriptive."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "world-growth-rate-vs-1960s",
+  "domain": "demography",
+  "tags": [
+    "population-growth",
+    "trend"
+  ],
+  "type": "comparison",
+  "prompt": "World population growth peaked in the 1960s. How does the world's annual growth rate today compare with that peak?",
+  "options": [
+    "Less than half the peak rate",
+    "About three-quarters of the peak rate",
+    "About the same as at the peak",
+    "Higher than at the peak"
+  ],
+  "answer": 0,
+  "figure": "Growth rate 2.283% per year in 1963 (peak) vs 0.858% in 2024, about 38% of the peak",
+  "figure_year": 2024,
+  "explanation": "The world's population is still growing, but much more slowly in percentage terms: about 0.9% a year in 2024, against a peak of 2.3% in 1963.",
+  "misconception": {
+    "belief": "The population explosion of the 1960s is still going on at the same pace.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "World Population Prospects 2024: Demographic Indicators, medium variant (CSV)",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "Location=World; Variant=Medium; Time=1963; PopGrowthRate=2.283 […] Location=World; Variant=Medium; Time=2024; PopGrowthRate=0.858",
+      "locator": "CSV column PopGrowthRate (annual population growth rate, per cent), rows for Location 'World' (LocID 900). 1963 is the maximum over all years 1950-2100 (checked in the file): 2.283; 2024: 0.858. Values quoted as field=value pairs from the raw rows."
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Parsed raw WPP2024 medium CSV: World PopGrowthRate max 2.283 in 1963 (over 1950-2100), 0.858 in 2024; ratio 37.6%, so 'less than half' is clear and the next option (three-quarters) is far off. No subgroup issue."
+  }
+}

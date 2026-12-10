@@ -1,0 +1,46 @@
+{
+  "id": "energy-sea-level-rise-rate-now",
+  "domain": "energy",
+  "tags": [
+    "sea-level",
+    "climate",
+    "oceans"
+  ],
+  "type": "trend",
+  "prompt": "Global average sea level rose by about 1.3 mm per year between 1901 and 1971. Roughly how fast was it rising between 2006 and 2018?",
+  "options": [
+    "About the same, around 1 mm per year",
+    "About 2 mm per year",
+    "About 4 mm per year",
+    "About 8 mm per year"
+  ],
+  "answer": 2,
+  "figure": "3.7 [3.2 to 4.2] mm per year in 2006–2018, versus 1.3 [0.6 to 2.1] mm per year in 1901–1971",
+  "figure_year": 2018,
+  "explanation": "The IPCC estimates the rate of global sea level rise has roughly tripled: from 1.3 mm per year over 1901–1971 to 3.7 mm per year over 2006–2018. Total rise from 1901 to 2018 was 0.20 m.",
+  "misconception": {
+    "belief": "Sea level rise is slow and steady, at about the same pace as a century ago.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Climate Change 2021: The Physical Science Basis. Summary for Policymakers",
+      "publisher": "IPCC AR6 WGI",
+      "kind": "ipcc",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf",
+      "excerpt": "The average rate of sea level rise was 1.3 [0.6 to 2.1] mm yr–1 between 1901 and 1971, increasing to 1.9 [0.8 to 2.9] mm yr–1 between 1971 and 2006, and further increasing to 3.7 [3.2 to 4.2] mm yr–1 between 2006 and 2018 (high confidence).",
+      "locator": "Statement A.1.7 (SPM p. 8, PDF page 5). The 0.20 m total is from the sentence just before ('Global mean sea level increased by 0.20 [0.15 to 0.25] m between 1901 and 2018.').",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "AR6 WGI SPM A.1.7 excerpt confirmed in PDF text: 1.3 [0.6-2.1] (1901-1971), 1.9 (1971-2006), 3.7 [3.2-4.2] mm/yr (2006-2018), and 0.20 m total. 4 mm is the only option near 3.7; 2 mm is the 1971-2006 rate, deliberately a distractor, and is outside 3.2-4.2. Prompt anchors the 1901-1971 rate so the comparison is clear. 'Roughly tripled' (2.85x) is fair. Later satellite-era rates are higher, which would not change the answer.",
+    "checker_verdict": "pass"
+  }
+}

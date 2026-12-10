@@ -1,0 +1,49 @@
+{
+  "id": "raw-pay-gap-oecd-median",
+  "domain": "sex-differences",
+  "tags": [
+    "pay-gap",
+    "earnings",
+    "oecd",
+    "cross-country"
+  ],
+  "type": "level",
+  "prompt": "Across OECD countries, how large was the raw (unadjusted) gender gap in median earnings of full-time employees in 2024, i.e. how much less the median full-time woman earned than the median full-time man?",
+  "options": [
+    "About 2%",
+    "About 10%",
+    "About 25%",
+    "About 40%"
+  ],
+  "answer": 1,
+  "figure": "OECD average gap in median full-time earnings 10.1% (2024 or latest), ranging from 29.0% in Korea to -8.4% in Luxembourg",
+  "figure_year": 2024,
+  "explanation": "The OECD average raw gap was 10.1%, down 8.4 percentage points since 2000, and it varies widely: from 29.0% in Korea to below zero in Luxembourg, with most countries between 5% and 15%. It compares all full-time men and women, not people in the same job, so on its own it measures neither discrimination nor its absence: the OECD notes it is not corrected for differences in observable characteristics that may explain part of the gap, and how much of what remains reflects discrimination is debated. It says nothing about any individual's pay.",
+  "misconception": {
+    "belief": "Full-time working women typically earn a quarter or more less than men across rich countries.",
+    "direction": "overestimate",
+    "opposite": "Claiming there is no raw earnings gap; on the OECD average the median full-time woman still earns about a tenth less, and 20% or more less in Japan, Korea and Israel."
+  },
+  "causal_claim": "contested",
+  "sources": [
+    {
+      "title": "OECD Family Database, LMF1.5: Gender pay gaps for full-time workers and earnings differentials by educational attainment",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://webfs.oecd.org/els-com/Family_Database/LMF_1_5_Gender_pay_gaps_for_full_time_workers.pdf",
+      "excerpt": "In 2024 (or latest available year), the gender gap in median earnings ranged from as high as 29.0% in Korea to as low as -8.4% in Luxembourg, with the gap in most OECD countries somewhere between 5% and 15% and an OECD average of 10.1%. The widest gender pay gaps (20% or more) are in the two East Asian OECD countries (Japan and Korea), and Israel.",
+      "locator": "Key findings, p. 1 (updated September 2026). Same page, also verbatim: \"Overall, the OECD average gender pay gap has fallen by 8.4 percentage points since 2000.\" Definition, p. 1: \"The gender gap in median earnings of full-time employees, defined as the difference between the median earnings of men and of women as a proportion of the median earnings of men. The gap is unadjusted, that is, not corrected for gender differences in observable characteristics that may explain part of the earnings gap.\" Source data: OECD Employment Database. PDF line breaks replaced by spaces.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "OECD Family Database LMF1.5 PDF (created 8 Sep 2026): key-findings excerpt, 'fallen by 8.4 percentage points since 2000' and the definition all verbatim. 10.1% clearly 'about 10%'; median full-time measure stated in the prompt. Edits: (1) explanation said the raw gap 'is not a measure of unequal pay for equal work', which reads as implying the gap is not discrimination; reworded so it measures neither discrimination nor its absence, quoting the source's 'observable characteristics that may explain part of the earnings gap', and saying the discriminatory share of the remainder is debated; causal_claim none -> contested accordingly (no cause is the answer). (2) opposite said 'over 20%' for Japan, Korea, Israel; source says '20% or more'. Both errors named; individual caveat present."
+  }
+}

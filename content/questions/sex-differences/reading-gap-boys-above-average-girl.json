@@ -1,0 +1,60 @@
+{
+  "id": "reading-gap-boys-above-average-girl",
+  "domain": "sex-differences",
+  "tags": [
+    "pisa",
+    "reading",
+    "effect-size",
+    "overlap",
+    "education"
+  ],
+  "type": "level",
+  "prompt": "In PISA 2025, 15-year-old girls outscored boys in reading by 30 points on average across OECD countries (about 0.3 standard deviations). Roughly what share of boys would score above the average girl?",
+  "options": [
+    "Almost none (under 5%)",
+    "About 1 in 5 (20%)",
+    "About 4 in 10 (38%)",
+    "About half (50%)"
+  ],
+  "answer": 2,
+  "figure": "Girls ahead by 30 PISA reading points (OECD average, 2025), d ≈ 0.30; under normality about 38% of boys score above the average girl and the distributions overlap about 88%",
+  "figure_year": 2025,
+  "explanation": "The reading gap is one of the larger and more consistent sex differences in school tests: girls led in every PISA 2025 country except Kenya and Zambia (no significant gap) and Rwanda (boys ahead by 6 points), and a US study of 3.9 million students found d = −0.32 by Grade 12. Still, assuming normal distributions with equal spread, about 38% of boys read better than the average girl and the scores overlap about 88%, so the average says little about any one student.",
+  "misconception": {
+    "belief": "Boys and girls read about equally well at 15, or any gap is trivial.",
+    "direction": "underestimate",
+    "opposite": "Picturing girls and boys as separate groups of readers; the distributions overlap about 88% and many boys outscore the average girl."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "PISA 2025 Results (Volume I): Future-Ready Students",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/pisa-2025-results-volume-i_5265bfb1/73451bc5-en.pdf",
+      "excerpt": "In reading, girls outperformed boys on average mean score (by 30 score points), and at both extremes of the performance distribution (Table I.B1.2c.2). Girls outperformed boys in reading in all countries and economies, with three exceptions (in Kenya and Zambia, the difference in reading performance between boys and girls is not statistically significant, and in Rwanda, boys outperform girls by 6 score points).",
+      "locator": "Chapter 2, PDF p. 131 (PDF line breaks replaced by spaces). That the 30 points is the OECD average is stated in the Executive summary: \"Girls outperformed boys in reading by 30 points on average across OECD countries, while boys outperformed girls in mathematics by 13 points.\" Box 1, PDF p. 25: \"a onepoint difference on the PISA scale therefore corresponds to an effect size (Cohen’s d) of 0.01\" (text layer drops the hyphen in 'one-point'). Share of boys above the girls' mean = Φ(−0.30) ≈ 38.2%; overlap coefficient = 2Φ(−0.15) ≈ 88.1%; both computed by us assuming normal distributions with equal variance (boys' scores are somewhat more spread out, so this is approximate).",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Gender differences in reading and writing achievement: Evidence from the National Assessment of Educational Progress (NAEP) (American Psychologist 74(4):445-458)",
+      "publisher": "Reilly, Neumann & Andrews (2019), American Psychological Association",
+      "kind": "large-study",
+      "url": "https://europepmc.org/article/MED/30234314",
+      "excerpt": "We examined 3 decades of U.S. student achievement in reading and writing from the National Assessment of Educational Progress to determine the magnitude of gender differences (N = 3.9 million), and whether these were declining over time as claimed by Feingold (1988). Examination of effect sizes found a developmental progression from initially small gender differences in Grade 4 toward larger effects as students progress through schooling. Differences for reading were small-to-medium (d = -.32 by Grade 12)",
+      "locator": "Abstract (PMID 30234314, DOI 10.1037/amp0000356), via Europe PMC; negative d = females higher. Corroborates the PISA effect size in a separate, larger dataset.",
+      "year": 2019,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "PISA 2025 Vol I PDF: excerpt verbatim on p. 131; Box 1 (p. 25) 1 point = d 0.01; the chapter excerpt only says 'on average mean score', so added the executive-summary sentence confirming the 30 points is the OECD average. NAEP abstract (Europe PMC REST, PMID 30234314) verbatim, N = 3.9 million, d = -.32 Grade 12 (also d = -.55 writing). Recomputed Phi(-0.30) = 38.2%, OVL = 2Phi(-0.15) = 88.1%. Boys' SD is larger (p. 130), so the equal-variance figure is approximate, as the locator says; 38% stays clearly in 'about 4 in 10'. Complements math-score-gap-size (same PISA cycle, d 0.13 for boys) without overlap; together they show gaps in both directions. Caveat for future editing: the reading gap is smaller at age 10 and among adults (PIRLS, PIAAC); not added since uncited. Both errors named, individual caveat present."
+  }
+}

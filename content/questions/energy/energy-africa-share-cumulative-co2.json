@@ -1,0 +1,47 @@
+{
+  "id": "energy-africa-share-cumulative-co2",
+  "domain": "energy",
+  "tags": [
+    "africa",
+    "emissions",
+    "climate",
+    "inequality"
+  ],
+  "type": "level",
+  "prompt": "Africa is home to nearly one-fifth of the world's population. Roughly what share of the world's energy-related CO2 emissions to date (cumulative, over time) has Africa accounted for?",
+  "options": [
+    "Under 3%",
+    "About 8%",
+    "About 15%",
+    "About 20%"
+  ],
+  "answer": 0,
+  "figure": "Less than 3% of the world's energy-related CO2 emissions to date, with nearly one-fifth of the world's population",
+  "figure_year": 2022,
+  "explanation": "The IEA finds Africa has contributed less than 3% of the world's energy-related CO2 emissions to date, despite having nearly a fifth of the world's population, and the lowest emissions per person of any region.",
+  "misconception": {
+    "belief": "Africa's contribution to energy-related CO2 emissions is roughly proportional to its population.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Africa Energy Outlook 2022: Key findings",
+      "publisher": "IEA",
+      "kind": "iea",
+      "url": "https://www.iea.org/reports/africa-energy-outlook-2022/key-findings",
+      "excerpt": "With nearly one-fifth of the world’s population today, Africa accounts for less than 3% of the world’s energy-related carbon dioxide (CO 2 ) emissions to date and has the lowest emissions per capita of any region.",
+      "locator": "Key findings section. iea.org returns HTTP 403 to automated fetches, so the text was read from an Internet Archive copy (web.archive.org, 2024 capture) of the same page. The figure is cumulative ('to date'), not the annual share.",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "Excerpt confirmed in the Internet Archive raw copy of the IEA Africa Energy Outlook 2022 key findings (iea.org blocks bots). Prompt states 'cumulative' and 'energy-related' so no annual-share confusion. 'Under 3%' vs 'about 8%' is well separated, though other datasets put Africa near 3% so the threshold is tight; single IEA source (accepted kind); the 2022 outlook should be rechecked for a newer edition at review.",
+    "checker_verdict": "pass"
+  }
+}
