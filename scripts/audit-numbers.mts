@@ -8,40 +8,11 @@
  */
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
+import { auditNumbers, tokens } from "../lib/audit-numbers";
 import { DOMAINS, QuestionSchema } from "../lib/schema";
 
 const filter = process.argv[2];
 const dir = join(import.meta.dirname, "..", "content", "questions");
-// One tokenizer for both sides: optional sign, grouped (1,234,567) or plain
-// digits, optional decimals, or a bare decimal (.05).
-const NUM = /(?<![\w.,])([-−]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|[-−]?\.\d+)(?![\d,]*\d)/g;
-
-/** Canonical form: no grouping commas, ASCII minus, leading 0, no trailing fractional zeros. */
-function norm(raw: string): string {
-  let n = raw.replace(/,/g, "").replace("−", "-");
-  n = n.replace(/^(-?)\./, "$10.");
-  if (n.includes(".")) n = n.replace(/0+$/, "").replace(/\.$/, "");
-  return n;
-}
-
-function tokens(text: string): { n: string; after: string }[] {
-  return [...text.matchAll(NUM)].map((m) => ({ n: norm(m[1]), after: text.slice(m.index! + m[0].length, m.index! + m[0].length + 12) }));
-}
-
-/** Numbers worth checking: skips bare years and small bare counts, keeps anything with a unit. */
-function auditNumbers(text: string): string[] {
-  const out = new Set<string>();
-  for (const { n, after } of tokens(text)) {
-    const unit = /^\s?(%|x\b|×|per\b|percent|percentage|points?\b|pp\b|years?\b|million|billion)/i.test(after);
-    const v = Number(n);
-    const bareInt = /^-?\d+$/.test(n);
-    if (bareInt && !unit && v >= 1900 && v <= 2100) continue;
-    if (bareInt && !unit && Math.abs(v) <= 10) continue;
-    out.add(n);
-  }
-  return [...out];
-}
-
 let flagged = 0;
 let total = 0;
 for (const d of DOMAINS) {
@@ -52,7 +23,7 @@ for (const d of DOMAINS) {
     if (filter && q.pipeline?.batch !== filter && q.id !== filter) continue;
     total++;
     const hay = new Set(tokens(q.sources.map((s) => `${s.excerpt} ${s.locator ?? ""}`).join(" ")).map((t) => t.n));
-    const missing = auditNumbers(`${q.prompt} ${q.figure} ${q.explanation}`).filter((n) => !hay.has(n) && !hay.has(n.replace(/^-/, "")));
+    const missing = auditNumbers(`${q.prompt} ${q.figure} ${q.explanation}`).filter((n) => !hay.has(n));
     if (missing.length) {
       flagged++;
       console.log(`${d.id}/${q.id}: ${missing.join(", ")}`);

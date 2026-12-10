@@ -30,7 +30,7 @@ Things to look for:
   - Pew's "God is necessary for morality" country median was 45% across 34 countries in 2019 and 31% across 25 countries in 2025. Same question, different country sample, different option.
 - **Prefer wide coverage.** For cross-country attitudes, prefer the World Values Survey or Gallup World Poll (90–140 countries) over a 25–34-country Pew wave when they carry the same item.
 - **Avoid single-index answers where you can.** If the answer is one organisation's classification (V-Dem regimes, SIPRI spending), name it in the prompt and say in the explanation that other indices differ.
-- **Watch the balance of the bank.** Spread topics across groups and regions. The 2026-12-grow batch drafted three Muslim-population items for "Populations & groups" (one was dropped at the check and one in the cross-vendor review), and four of that domain's nine items at the end of the batch are about the US. In "Men & women", correct the overstatement error as often as the denial error.
+- **Watch the balance of the bank.** Spread topics across groups and regions. "Populations & groups" had one Muslim-population item from the pilot, and the 2026-12-grow batch drafted two more (both were later dropped); four of the domain's nine items at the end of the batch are about the US. In "Men & women", correct the overstatement error as often as the denial error.
 
 ## 2. Research: find the number that holds up
 
@@ -82,7 +82,7 @@ The owner could not follow the original heritability prompt on first read ("…t
   - the named index or survey and its year.
 
   Keep the qualifiers that decide the answer, and cut the ones that don't.
-- **Use the survey's own wording** for attitude items ("men should have more right to a job than women when jobs are scarce"), and name its response categories separately (e.g. "completely or mostly agree"). "Speak English less than very well" is not "speak little English".
+- **Use the survey's own wording** for attitude items (Pew's questionnaire item: "When jobs are scarce, men should have more right to a job than women"), and name its response categories separately (e.g. "completely or mostly agree"). "Speak English less than very well" is not "speak little English".
 - **Stay neutral.** No loaded verbs, no trick questions, no double negatives, no "which of these is NOT".
 
 ## 4. Write the options
@@ -122,7 +122,7 @@ A fresh checker who didn't write the question:
 1. Opens every URL and confirms each excerpt in the raw text.
 2. Recomputes every computed number.
 3. Tries the alternatives from section 2 (definition, population, year, subgroup, weighting) and records where each lands.
-4. Checks by hand that every number in the prompt, figure and explanation is sourced. `pnpm audit:numbers` gives leads (numbers no excerpt quotes literally), not a complete list.
+4. Checks by hand that every number in the prompt, figure and explanation is sourced. `pnpm audit:numbers` gives leads (numbers that no excerpt or locator quotes literally), not a complete list.
 5. Reads the prompt once as a newcomer: is it plain, exact and neutral?
 6. Checks that the misconception is false and the source kinds are honest.
 7. Writes `pass`, `pass-with-edits` or `fail` with notes. A fix that would change what the question tests is a `fail`.
