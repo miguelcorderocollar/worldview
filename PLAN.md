@@ -38,21 +38,45 @@ Question filters (every question must pass all):
 4. **Stable for years** — the answer won't flip next year.
 5. **Backed by an authoritative source** (section 3).
 
-Domains (~10):
+Domains (11):
 1. Demography & population
 2. Health & biology
 3. Economics & development
 4. Human nature & psychology (heritability, biases, what replicates)
-5. Sex & population differences — report effect sizes and overlap, test
-   knowledge of what the data says, never invite a conclusion
-6. Countries & cultures (values surveys, religion, institutions)
-7. Energy, environment & climate
-8. Violence, crime & conflict
-9. Education, science & technology
-10. Government & politics (budgets, democracy, public spending)
+5. **Men & women** — sex differences: effect sizes, overlap, trends, how gaps
+   vary across countries *(sensitive pillar)*
+6. **Populations & groups** — differences between populations and ethnic
+   groups in official data *(sensitive pillar)*
+7. **Countries & cultures** — values surveys, religion, institutions
+   *(sensitive pillar)*
+8. Energy, environment & climate
+9. Violence, crime & conflict
+10. Education, science & technology
+11. Government & politics (budgets, democracy, public spending)
 
-Sensitive domains get stricter sourcing (meta-analyses / large official
-datasets only) and neutral wording.
+### Sensitive topics are a core pillar (issue #10)
+
+Differences between men and women, between populations and ethnic groups, and
+between countries and cultures are what people avoid discussing, yet they
+shape society, psychology and policy. A good mental model cannot skip them.
+
+- **Weight**: domains 5–7 are first-class. Tests are stratified evenly across
+  all 11 domains, so these three make up roughly a quarter of every test
+  length, comparable to economics or health.
+- **Strictest sourcing**: large official datasets, meta-analyses and major
+  surveys only (World Values Survey, OECD/PISA, WHO, national statistics,
+  large meta-analyses of sex differences).
+- **Neutral, descriptive wording**: test *measured* facts — the size of a gap
+  (effect size), how much distributions overlap, the direction of a trend,
+  how a difference varies across countries.
+- **Measured vs. why**: keep what is measured separate from why it exists.
+  When the cause is scientifically contested, the explanation says so, and a
+  contested causal claim is never the correct answer (`causal_claim` field).
+- **Both errors**: explanations name the misconception of people who
+  overstate differences *and* of people who deny measured ones
+  (`misconception.opposite`).
+- **Extra scrutiny**: the adversarial checker reviews these questions for
+  loaded framing and cherry-picked sources.
 
 ## 2. Question format
 
