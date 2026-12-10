@@ -30,23 +30,26 @@ Things to look for:
   - Pew's "God is necessary for morality" country median was 45% across 34 countries in 2019 and 31% across 25 countries in 2025. Same question, different country sample, different option.
 - **Prefer wide coverage.** For cross-country attitudes, prefer the World Values Survey or Gallup World Poll (90–140 countries) over a 25–34-country Pew wave when they carry the same item.
 - **Avoid single-index answers where you can.** If the answer is one organisation's classification (V-Dem regimes, SIPRI spending), name it in the prompt and say in the explanation that other indices differ.
-- **Watch the balance of the bank.** Spread topics across groups and regions. One growth batch ended with three Muslim-population items and four US items out of seven in "Populations & groups". In "Men & women", correct the overstatement error as often as the denial error.
+- **Watch the balance of the bank.** Spread topics across groups and regions. The 2026-12-grow batch drafted three Muslim-population items for "Populations & groups" (one was dropped at the check and one in the cross-vendor review), and four of that domain's nine items at the end of the batch are about the US. In "Men & women", correct the overstatement error as often as the denial error.
 
 ## 2. Research: find the number that holds up
 
 - **Go to the primary document.** Cite the PDF, table, workbook or API that contains the excerpt, not the landing page that links to it. Our World in Data, news stories and perception surveys can never be the only support.
-- **Copy, don't retype.** Excerpts are copied character for character from the raw text (`pdftotext`, raw HTML, the spreadsheet cell). Summarising fetch tools paraphrase silently. If you join text that isn't adjacent, mark the gap with `[…]`; one excerpt quietly ran two UN Women paragraphs together.
+- **Copy, don't retype.** Excerpts are copied character for character from the raw text (`pdftotext`, raw HTML, the spreadsheet cell). Summarising fetch tools paraphrase silently. If you join text that isn't adjacent, mark the gap with `[…]`.
+- **Record where you read it.** If the page was bot-blocked and you used a mirror or the Internet Archive, say so in `locator`. For working papers, record the version and date you quoted.
+- **Quote numbers for magnitudes.** When the answer depends on a size, quote a numeric excerpt; a qualitative abstract of a paywalled paper is not enough.
+- **Record survey definitions.** Note in `locator` how the survey defined its terms to respondents.
 - **Every number needs a home.** Each number in `prompt`, `figure` and `explanation` must appear in a cited source or be recomputed from one. If you recompute, write in the `locator`:
   - which rows you used;
   - whether the result is weighted or unweighted;
   - how "don't know" answers were handled;
   - the date of the API call.
 
-  The most common repair in both batches was a stray context sentence with no source behind it ("South Asia had the most not long ago", "much smaller").
-- **Check the arithmetic in someone else's headline.** "Larger than foreign investment and aid combined" contradicted the question's own figures (408 + 252 > 608). Pew's "majorities in 16 of 34 countries" is 17 in its own topline table.
+  A recurring repair in both batches was a stray context sentence with no source behind it ("South Asia had the most not long ago", "much smaller").
+- **Check the arithmetic in someone else's headline.** "Larger than foreign investment and aid combined" contradicted the draft's own figures. A draft's opposite error quoted Pew's "majorities in 16 of 34 countries"; Pew's own topline table shows 17.
 - **Check alternative definitions and populations.** For each answer, ask what a reasonable person could use instead, and whether that lands on another option:
   - a different year or edition (newest data first, but check the previous one);
-  - the publisher's own other estimate: Pew's figure for Muslim fertility in "Europe" included Russia and the Balkans, while its EU figure (2.6) made a wrong option defensible, so the question was dropped;
+  - the publisher's own other estimate: Pew's figure for Muslim fertility in "Europe" included Russia and the Balkans, while its estimate for the EU plus Norway and Switzerland (2.6) made a wrong option defensible, so the question was dropped;
   - a stricter or looser definition: counting only birth registrations with a certificate shrank Nigeria's 2018 urban–rural gap from 28 to 14 points; a broad "long-term health condition" gives a UK disability employment gap of 16.5 points against 29.4 on the standard definition;
   - a weighted share of people vs the median country vs an average of national figures;
   - an unrounded vs a rounded figure.
@@ -79,34 +82,34 @@ The owner could not follow the original heritability prompt on first read ("…t
   - the named index or survey and its year.
 
   Keep the qualifiers that decide the answer, and cut the ones that don't.
-- **Use the survey's own wording** for attitude items ("mostly or completely agree that men should have more right to a job when jobs are scarce"), and use its response categories. "Speak English less than very well" is not "speak little English".
+- **Use the survey's own wording** for attitude items ("men should have more right to a job than women when jobs are scarce"), and name its response categories separately (e.g. "completely or mostly agree"). "Speak English less than very well" is not "speak little English".
 - **Stay neutral.** No loaded verbs, no trick questions, no double negatives, no "which of these is NOT".
 
 ## 4. Write the options
 
-- 3–4 options, or 2 for a pure comparison, in ascending order.
+- Use 3–4 options by default (the schema allows 2–5; 2 for a pure comparison), in ascending order wherever they have a magnitude.
 - Space them so that only one option is defensible, even after allowing for uncertainty in the figure, other definitions and the large subgroups from section 2. Wide bands or orders of magnitude work best. Check the distance from the true figure to every option, not just the correct one.
 - Trend options should be things people can picture: "fallen by about 60%", "about the same", "doubled".
-- Don't use a modelled figure as the answer if the source doesn't report it. The "share of boys scoring above the average girl" figure was computed from a bell-curve model with equal spreads, but the OECD reports that boys' scores are more spread out. Ask about a reported figure instead, such as the share below the baseline proficiency level.
+- Prefer figures the source reports. A direct calculation from cited data (a median, a share, a ratio) is fine when the method is in the `locator`. A model-derived answer needs its assumptions disclosed and evidence that plausible alternatives leave the same option correct. The "share of boys scoring above the average girl" figure came from a bell-curve model with equal spreads, but the OECD reports that boys' scores are more spread out, so the cross-vendor review recommended asking about a reported figure instead, such as the share below the baseline proficiency level.
 
 ## 5. Write the explanation
 
 - 1–3 plain sentences: the figure, what it means, and the main caveat.
-- **Cover both errors.** Say what the people who guessed too high got wrong, and what the people who guessed too low got wrong.
+- **Cover both errors.** Say what the people who guessed too high got wrong, and what the people who guessed too low got wrong. This is required for sensitive topics and recommended everywhere.
 - **Give the counterweight when the source has one.** The immigrant fiscal question first gave only the reassuring total. The OECD's own report also says immigrants pay less per person than the native-born in most countries, and that the result depends on age and type of migration.
-- **Separate the measured fact from why it exists.** Explain a cause only if it is established, and then cite it. Never make a contested cause the answer.
+- **Separate the measured fact from why it exists.** Explain a cause only if it is established, and then cite it. If the cause is debated, the explanation may say so. Never make a contested cause the answer.
 - **Say that averages don't describe individuals.** This applies to country medians as well as group averages.
 
 ## 6. The misconception
 
 - `misconception.belief` must actually be false. Check it against the data. One draft stated a "wrong belief" that was true: most of the US poor are *not* non-Hispanic White.
 - Keep it within the measured population and the survey's categories. "Most of the world rates life poorly" needs data weighted by population, not a country median.
-- Back it with a perception survey (source kind `perception-survey`) where one exists. If none exists, write that the direction is argued.
+- Back it with a perception survey (source kind `perception-survey`) where one exists, listed after the source that supports the answer (it can never be the first source). If none exists, write that the direction is argued.
 
 ## 7. Sensitive topics (men & women, populations & groups, cultures)
 
 These are a core part of the bank, so they get the strictest treatment:
-- **Sources:** strict-tier only. A survey of what people believe never supports the answer itself.
+- **Sources:** at least one strict-tier source (meta-analysis, large study, national statistics, UN agency, OECD, World Bank or values survey), for every question in these domains and any question flagged `sensitive`. Other official sources can add evidence alongside it. A survey of what people believe never supports the answer itself.
 - **Fields:** `misconception.opposite` and an honest `causal_claim` are required.
 - **What to ask:** measured facts only: an effect size, how much two distributions overlap, the direction of a trend, how much countries vary. Never ask why a difference exists.
 - **Overstatement and denial:** correct both errors across the bank, and explain both in every question.
@@ -119,7 +122,7 @@ A fresh checker who didn't write the question:
 1. Opens every URL and confirms each excerpt in the raw text.
 2. Recomputes every computed number.
 3. Tries the alternatives from section 2 (definition, population, year, subgroup, weighting) and records where each lands.
-4. Checks that every number in the prompt and explanation is sourced (`pnpm audit:numbers` lists the ones to look at).
+4. Checks by hand that every number in the prompt, figure and explanation is sourced. `pnpm audit:numbers` gives leads (numbers no excerpt quotes literally), not a complete list.
 5. Reads the prompt once as a newcomer: is it plain, exact and neutral?
 6. Checks that the misconception is false and the source kinds are honest.
 7. Writes `pass`, `pass-with-edits` or `fail` with notes. A fix that would change what the question tests is a `fail`.
@@ -138,5 +141,5 @@ A fresh checker who didn't write the question:
 | Misconception actually true | US poor and race | Test the belief against the data |
 | One-sided explanation | immigrant fiscal balance | Add the source's own counterweight |
 | Wrong source kind | Pew population estimates as a values survey | Use the honest kind; drop if it isn't strict-tier |
-| Excerpt stitched from separate paragraphs | UN Women | Quote one passage or mark the gap with […] |
+| Excerpt joins non-adjacent text | two sentences or table rows | Quote one passage or mark the gap with […] |
 | Large subgroup lands on another option | poor children, adults 65+ | Say so in the explanation, or reframe |

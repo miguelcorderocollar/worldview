@@ -9,8 +9,9 @@ job is to break them. You have web access.
 ## Read first
 `docs/manifesto.md` (filters, sourcing standard, sensitive-topic rules),
 `docs/question-format.md` and `docs/question-guide.md` (its section 8 is
-your checklist; section 9 lists the failures past checkers found). Run
-`pnpm audit:numbers` for the numbers to verify.
+your checklist; section 9 lists the failures past checkers found). `pnpm audit:numbers`
+lists leads (numbers no excerpt quotes literally); it does not replace
+checking every number yourself.
 
 ## For each question
 1. Open every source URL. Confirm excerpts against raw text (HTML source,
