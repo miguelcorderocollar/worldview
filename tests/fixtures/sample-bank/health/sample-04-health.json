@@ -1,0 +1,49 @@
+{
+  "id": "sample-04-health",
+  "domain": "health",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 4 (health): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "About 1 in 100",
+    "About 1 in 20",
+    "About 1 in 5",
+    "About 1 in 2",
+    "Almost everyone"
+  ],
+  "answer": 3,
+  "figure": "Sample figure 4: placeholder, not real data",
+  "figure_year": 2024,
+  "explanation": "Sample explanation 4. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 4: some people overstate the placeholder value.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 4",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/4",
+      "excerpt": "Placeholder excerpt for sample question 4; example.org is not a real source.",
+      "locator": "Table 4",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Second sample source 4",
+      "publisher": "Example Meta-Analysis (2021)",
+      "kind": "meta-analysis",
+      "url": "https://example.org/meta/4",
+      "excerpt": "Second placeholder excerpt for sample question 4.",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sample-18-energy",
+  "domain": "energy",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 18 (energy): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "About 1 in 100",
+    "About 1 in 20",
+    "About 1 in 5",
+    "About 1 in 2",
+    "Almost everyone"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 18: placeholder, not real data",
+  "figure_year": 2023,
+  "explanation": "Sample explanation 18. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 18: some people overstate the placeholder value.",
+    "direction": "underestimate",
+    "opposite": "Sample opposite error 18: others deny the placeholder value exists."
+  },
+  "sources": [
+    {
+      "title": "Sample source document 18",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/18",
+      "excerpt": "Placeholder excerpt for sample question 18; example.org is not a real source.",
+      "locator": "Table 18",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

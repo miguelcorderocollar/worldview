@@ -1,0 +1,49 @@
+{
+  "id": "sample-24-government",
+  "domain": "government",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 24 (government): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Less than 10%",
+    "About 25%",
+    "About 50%",
+    "More than 75%"
+  ],
+  "answer": 0,
+  "figure": "Sample figure 24: placeholder, not real data",
+  "figure_year": 2024,
+  "explanation": "Sample explanation 24. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 24: some people overstate the placeholder value.",
+    "direction": "overestimate",
+    "opposite": "Sample opposite error 24: others deny the placeholder value exists."
+  },
+  "sources": [
+    {
+      "title": "Sample source document 24",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/24",
+      "excerpt": "Placeholder excerpt for sample question 24; example.org is not a real source.",
+      "locator": "Table 24",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Second sample source 24",
+      "publisher": "Example Meta-Analysis (2021)",
+      "kind": "meta-analysis",
+      "url": "https://example.org/meta/24",
+      "excerpt": "Second placeholder excerpt for sample question 24.",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "sample-25-government",
+  "domain": "government",
+  "tags": [
+    "sample"
+  ],
+  "type": "trend",
+  "prompt": "Sample question 25 (government): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Fallen by half",
+    "Stayed about the same",
+    "Doubled"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 25: placeholder, not real data",
+  "figure_year": 2020,
+  "explanation": "Sample explanation 25. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 25: some people overstate the placeholder value.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 25",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/25",
+      "excerpt": "Placeholder excerpt for sample question 25; example.org is not a real source.",
+      "locator": "Table 25",
+      "year": 2020,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

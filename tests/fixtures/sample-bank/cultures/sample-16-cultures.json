@@ -1,0 +1,51 @@
+{
+  "id": "sample-16-cultures",
+  "domain": "cultures",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 16 (cultures): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "About 1 in 100",
+    "About 1 in 20",
+    "About 1 in 5",
+    "About 1 in 2",
+    "Almost everyone"
+  ],
+  "answer": 2,
+  "figure": "Sample figure 16: placeholder, not real data",
+  "figure_year": 2021,
+  "explanation": "Sample explanation 16. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 16: some people overstate the placeholder value.",
+    "direction": "overestimate",
+    "opposite": "Sample opposite error 16: others deny the placeholder value exists."
+  },
+  "causal_claim": "contested",
+  "sources": [
+    {
+      "title": "Sample source document 16",
+      "publisher": "Example Statistics Office",
+      "kind": "national-statistics",
+      "url": "https://example.org/sample/16",
+      "excerpt": "Placeholder excerpt for sample question 16; example.org is not a real source.",
+      "locator": "Table 16",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Second sample source 16",
+      "publisher": "Example Meta-Analysis (2021)",
+      "kind": "meta-analysis",
+      "url": "https://example.org/meta/16",
+      "excerpt": "Second placeholder excerpt for sample question 16.",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "sample-07-psychology",
+  "domain": "psychology",
+  "tags": [
+    "sample"
+  ],
+  "type": "comparison",
+  "prompt": "Sample question 7 (psychology): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Group A",
+    "Group B"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 7: placeholder, not real data",
+  "figure_year": 2022,
+  "explanation": "Sample explanation 7. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 7: some people overstate the placeholder value.",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 7",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/7",
+      "excerpt": "Placeholder excerpt for sample question 7; example.org is not a real source.",
+      "locator": "Table 7",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

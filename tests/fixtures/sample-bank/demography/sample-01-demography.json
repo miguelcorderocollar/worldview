@@ -1,0 +1,39 @@
+{
+  "id": "sample-01-demography",
+  "domain": "demography",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 1 (demography): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Less than 10%",
+    "About 25%",
+    "About 50%",
+    "More than 75%"
+  ],
+  "answer": 3,
+  "figure": "Sample figure 1: placeholder, not real data",
+  "figure_year": 2021,
+  "explanation": "Sample explanation 1. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 1: some people overstate the placeholder value.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 1",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/1",
+      "excerpt": "Placeholder excerpt for sample question 1; example.org is not a real source.",
+      "locator": "Table 1",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

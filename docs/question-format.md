@@ -49,5 +49,14 @@ pnpm bank            # validate and write lib/generated/*.json for the site
 pnpm check           # validate, lint, typecheck, tests, build (what CI runs)
 ```
 
+To work on the site before the real bank is big enough, run it on the fake
+fixture bank in `tests/fixtures/sample-bank/` (25 placeholder questions over
+all 11 domains). The site shows a "Sample bank" banner, and the build refuses
+the flag on Vercel production.
+
+```sh
+WORLDVIEW_SAMPLE_BANK=1 pnpm dev
+```
+
 Drafts are validated but not shipped. Only `checked` and `approved` questions
 reach the site.

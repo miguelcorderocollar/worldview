@@ -1,0 +1,40 @@
+{
+  "id": "sample-09-sex-differences",
+  "domain": "sex-differences",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 9 (sex-differences): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Under 1 million",
+    "About 10 million",
+    "About 100 million"
+  ],
+  "answer": 0,
+  "figure": "Sample figure 9: placeholder, not real data",
+  "figure_year": 2024,
+  "explanation": "Sample explanation 9. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 9: some people overstate the placeholder value.",
+    "direction": "too-pessimistic",
+    "opposite": "Sample opposite error 9: others deny the placeholder value exists."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Sample source document 9",
+      "publisher": "Example Statistics Office",
+      "kind": "national-statistics",
+      "url": "https://example.org/sample/9",
+      "excerpt": "Placeholder excerpt for sample question 9; example.org is not a real source.",
+      "locator": "Table 9",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

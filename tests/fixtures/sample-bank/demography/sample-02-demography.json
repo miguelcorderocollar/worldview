@@ -1,0 +1,38 @@
+{
+  "id": "sample-02-demography",
+  "domain": "demography",
+  "tags": [
+    "sample"
+  ],
+  "type": "trend",
+  "prompt": "Sample question 2 (demography): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Fallen by half",
+    "Stayed about the same",
+    "Doubled"
+  ],
+  "answer": 2,
+  "figure": "Sample figure 2: placeholder, not real data",
+  "figure_year": 2022,
+  "explanation": "Sample explanation 2. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 2: some people overstate the placeholder value.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 2",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/2",
+      "excerpt": "Placeholder excerpt for sample question 2; example.org is not a real source.",
+      "locator": "Table 2",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

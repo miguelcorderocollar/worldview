@@ -1,0 +1,39 @@
+{
+  "id": "sample-17-cultures",
+  "domain": "cultures",
+  "tags": [
+    "sample"
+  ],
+  "type": "comparison",
+  "prompt": "Sample question 17 (cultures): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Group A",
+    "Group B"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 17: placeholder, not real data",
+  "figure_year": 2022,
+  "explanation": "Sample explanation 17. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 17: some people overstate the placeholder value.",
+    "direction": "too-pessimistic",
+    "opposite": "Sample opposite error 17: others deny the placeholder value exists."
+  },
+  "causal_claim": "established",
+  "sources": [
+    {
+      "title": "Sample source document 17",
+      "publisher": "Example Statistics Office",
+      "kind": "national-statistics",
+      "url": "https://example.org/sample/17",
+      "excerpt": "Placeholder excerpt for sample question 17; example.org is not a real source.",
+      "locator": "Table 17",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}
