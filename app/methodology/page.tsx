@@ -43,7 +43,7 @@ export default function MethodologyPage() {
             Every question and its sources
           </h2>
           <p className="max-w-prose leading-relaxed text-muted">
-            The complete bank, with the answer, the exact figure and the quoted excerpt from each source. Found an error or a better source?{" "}
+            Every question in the bank with its sources. Open a question to see its answer, the exact figure and the quoted evidence. Found an error or a better source?{" "}
             <a href={`${REPO_URL}/issues/new`} className="text-ink underline">
               Open an issue
             </a>
@@ -58,13 +58,6 @@ export default function MethodologyPage() {
           </p>
         ) : (
           <>
-            <nav aria-label="Domains" className="flex flex-wrap gap-2 text-sm">
-              {groups.map((g) => (
-                <a key={g.id} href={`#d-${g.id}`} className="rounded-full border border-line bg-surface px-3 py-1.5 no-underline hover:border-accent">
-                  {g.name} <span className="text-muted tabular-nums">{g.questions.length}</span>
-                </a>
-              ))}
-            </nav>
             <DomainFilter domains={groups.map((g) => ({ id: g.id, name: g.name, count: g.questions.length }))}>
               {groups.map((g) => (
                 <section key={g.id} id={`d-${g.id}`} data-domain={g.id} aria-labelledby={`d-${g.id}-h`} className="flex scroll-mt-6 flex-col gap-3">
@@ -87,21 +80,34 @@ export default function MethodologyPage() {
 }
 
 function QuestionSources({ q }: { q: Question }) {
+  // The answer, figure and quoted excerpts sit behind the expander so browsing
+  // the list doesn't give the bank away; the sources themselves stay visible.
   return (
-    <li id={q.id} className="scroll-mt-6">
-      <details className="group rounded-xl border border-line bg-surface">
-        <summary className="flex min-h-12 cursor-pointer list-none items-start gap-3 p-4">
-          <span className="flex flex-1 flex-col gap-1">
-            <span className="leading-snug">{q.prompt}</span>
-            <span className="text-sm text-muted">
-              Answer: <span className="text-ink">{q.options[q.answer]}</span>
-            </span>
+    <li id={q.id} className="flex scroll-mt-6 flex-col gap-3 rounded-xl border border-line bg-surface p-4">
+      <p className="leading-snug">{q.prompt}</p>
+      <p className="text-sm text-muted">
+        {q.sources.length === 1 ? "Source: " : "Sources: "}
+        {q.sources.map((s, i) => (
+          <span key={i}>
+            {i > 0 && "; "}
+            <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-ink underline">
+              {s.publisher}, {s.title} ({s.year})
+            </a>
           </span>
-          <span aria-hidden="true" className="text-muted transition group-open:rotate-90">
+        ))}
+      </p>
+      <details className="group">
+        <summary className="flex min-h-10 cursor-pointer list-none items-center gap-2 text-sm font-medium text-accent">
+          <span aria-hidden="true" className="transition group-open:rotate-90">
             ›
           </span>
+          Answer, figure and quoted evidence
         </summary>
-        <div className="flex flex-col gap-4 border-t border-line px-4 py-4 text-sm leading-relaxed">
+        <div className="mt-2 flex flex-col gap-4 border-t border-line pt-4 text-sm leading-relaxed">
+          <p>
+            <span className="font-medium">Answer: </span>
+            {q.options[q.answer]}
+          </p>
           <p>
             <span className="font-medium">Figure: </span>
             {q.figure} ({q.figure_year})
@@ -109,19 +115,19 @@ function QuestionSources({ q }: { q: Question }) {
           <ul className="flex flex-col gap-4">
             {q.sources.map((s, i) => (
               <li key={i} className="flex flex-col gap-1.5">
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className="font-medium underline">
-                  {s.publisher}, {s.title} ({s.year})
-                </a>
+                <span className="font-medium">
+                  {s.publisher} ({s.year})
+                </span>
                 <blockquote className="border-l-2 border-line pl-3 text-muted italic">“{s.excerpt}”</blockquote>
                 {s.locator && <p className="text-xs text-muted">Location: {s.locator}</p>}
               </li>
             ))}
           </ul>
-          <p className="text-xs text-muted">
-            Last verified {q.last_verified} · review after {q.review_after} · id <code className="font-mono">{q.id}</code>
-          </p>
         </div>
       </details>
+      <p className="text-xs text-muted">
+        Last verified {q.last_verified} · review after {q.review_after} · id <code className="font-mono">{q.id}</code>
+      </p>
     </li>
   );
 }
