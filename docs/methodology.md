@@ -58,9 +58,10 @@ figures get re-verified.
 
 ## Sensitive topics
 
-Differences between men and women, between populations and groups, and
-between countries and cultures are a core part of the test (see
-[Why this matters](/why)). They get stricter rules at every step:
+Some topics are ones where people's beliefs are often shaped by identity or
+politics, and where errors run in both directions: some people overstate a
+measured difference, others deny it. These topics are a core part of the test
+(see [Why this matters](/why)), and they get stricter rules at every step:
 
 - **Sourcing**: at least one source must be a meta-analysis, a large study, a
   national statistics office, a UN agency, the OECD, the World Bank or a major

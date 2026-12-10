@@ -47,6 +47,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   Methodology
                 </Link>
               </li>
+              <li className="hidden sm:list-item">
+                <Link href="/questions" className="rounded-md px-2 py-2 hover:text-ink">
+                  Questions
+                </Link>
+              </li>
               <li className="flex">
                 <PrivacyNote />
               </li>

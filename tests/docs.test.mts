@@ -21,3 +21,22 @@ test("relative links point at GitHub, links to site docs point at their pages", 
   assert.ok(d);
   assert.match(d.html, /href="https:\/\/github\.com\/miguelcorderocollar\/worldview\/blob\/main\/lib\/schema\.ts"/);
 });
+
+test("methodology splits into sections at its ## headings", async () => {
+  const { readDocSections } = await import("../lib/docs");
+  const d = readDocSections("methodology.md");
+  assert.ok(d);
+  assert.doesNotMatch(d.intro, /<h1/);
+  assert.match(d.intro, /pipeline/);
+  const ids = d.sections.map((s) => s.id);
+  assert.ok(ids.includes("1-generate"), ids.join(", "));
+  assert.ok(ids.includes("sensitive-topics"));
+  assert.ok(d.sections.every((s) => !/<h2/.test(s.html)));
+});
+
+test("the sensitive topics section describes the topics in general terms", async () => {
+  const { readDocSections } = await import("../lib/docs");
+  const s = readDocSections("methodology.md")?.sections.find((x) => x.id === "sensitive-topics");
+  assert.ok(s);
+  assert.doesNotMatch(s.html, /men and women|populations and groups|countries and cultures/i);
+});
