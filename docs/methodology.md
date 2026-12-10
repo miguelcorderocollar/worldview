@@ -87,8 +87,11 @@ between countries and cultures are a core part of the test (see
   report overconfidence (average stated confidence minus accuracy) and the
   Brier score (the mean squared gap between your confidence and the outcome;
   lower is better).
-- **Tests** of 20, 50 or 100 questions are drawn evenly across the 11
-  domains, then shuffled.
+- **Tests** of 20, 50 or 100 questions give each of the 11 domains an equal
+  share. When the length doesn't divide evenly, the leftover places go first
+  to the three sensitive pillar domains (men & women, populations & groups,
+  countries & cultures), then to other domains at random. The questions are
+  then shuffled.
 
 Nothing is stored. Scoring runs in your browser, and a shared result link
 contains only the summary numbers.
