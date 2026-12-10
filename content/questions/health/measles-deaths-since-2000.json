@@ -1,0 +1,46 @@
+{
+  "id": "measles-deaths-since-2000",
+  "domain": "health",
+  "tags": [
+    "measles",
+    "vaccination",
+    "who"
+  ],
+  "type": "trend",
+  "prompt": "Since 2000, how has the estimated number of measles deaths worldwide each year changed?",
+  "options": [
+    "Roughly unchanged",
+    "Fallen by about a third",
+    "Fallen by about half",
+    "Fallen by about 90%"
+  ],
+  "answer": 3,
+  "figure": "Estimated measles deaths fell from 770,000 in 2000 to 72,000 in 2025 (about 90% lower)",
+  "figure_year": 2025,
+  "explanation": "Measles deaths fell from about 770,000 in 2000 to about 72,000 in 2025, and vaccination averted more than 60 million deaths over the period. Progress is fragile: first-dose coverage was 84% in 2025, slightly below its 2019 level.",
+  "misconception": {
+    "belief": "Measles is still killing as many children as it did decades ago, or vaccination has made little difference.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Measles (fact sheet, 27 November 2026 edition)",
+      "publisher": "World Health Organization",
+      "kind": "un-agency",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/measles",
+      "year": 2025,
+      "excerpt": "Vaccination decreased an estimated measles deaths from 770 000 in 2000 to 72 000 in 2025",
+      "locator": "Overview section. Key facts on the same page: 'Measles vaccination averted more than 60 million deaths between 2000 and 2025.' and 'The proportion of children receiving a first dose of measles vaccine was 84% in 2025, slightly below the 2019 le[vel]'. The roughly 90% decline is computed from 770,000 and 72,000 (-90.6%). Source uses non-breaking spaces in numbers.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw HTML of WHO fact sheet (27 Nov 2026 edition, latest): 770 000 in 2000 to 72 000 in 2025, 60 million averted, 84% vs 86% in 2019 all present. Decline recomputed -90.6%. Modelled estimates with uncertainty, but a 90% fall is far from the other options."
+  }
+}

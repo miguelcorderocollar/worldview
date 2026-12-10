@@ -1,0 +1,48 @@
+{
+  "id": "immigrants-net-fiscal-contribution-oecd",
+  "domain": "government",
+  "tags": [
+    "global",
+    "oecd",
+    "immigration",
+    "public-finances"
+  ],
+  "type": "level",
+  "prompt": "In 25 OECD countries in 2006–18, what was the typical annual balance of government revenue minus spending assigned to foreign-born residents, as a share of GDP? Count shared costs equally per adult.",
+  "options": [
+    "A net cost of more than 3% of GDP",
+    "Small: within 1% of GDP either way in most countries",
+    "A net gain of more than 3% of GDP"
+  ],
+  "answer": 1,
+  "figure": "Within ±1% of GDP in 19 of 25 OECD countries, median −0.28% (2006–18 average, all government revenue and spending, shared costs split equally per adult)",
+  "figure_year": 2018,
+  "explanation": "The balance for foreign-born residents was within 1% of GDP either way in 19 of 25 countries (median −0.28%) and negative in 18, versus 20 for native-born residents. Excluding shared costs such as defence made it positive in 22 countries, and the per-person balance was higher for immigrants in about half. Counting health and education spending on native-born children aged 15 or younger who live with an immigrant parent reduced the balance by about 0.5% of GDP on average, with their later tax contributions assigned to the native-born group.",
+  "misconception": {
+    "belief": "Immigrants are a large net drain on public finances.",
+    "direction": "overestimate",
+    "opposite": "Immigrants are a large net gain that could by itself close budget deficits or fund pensions."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "International Migration Outlook 2021, Executive summary and Chapter 4 (fiscal impact of immigration)",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/en/publications/international-migration-outlook-2021_29f23e9d-en/full-report/component-8.html",
+      "year": 2021,
+      "excerpt": "When pure public goods are apportioned per capita to immigrants and natives alike (Columns C2), the total net fiscal contribution of immigrants is negative in 18 out of 25 countries, as is the total net fiscal contribution of the native-born in 20 out of 25 countries. This is because most countries were running budget deficits over the years 2006-18. In these estimations, the total net fiscal contribution of immigrants is between minus one and plus 1% of GDP for most countries, which is in line with the literature.",
+      "locator": "Chapter 4, printed p. 122 (PDF p. 124). Immigrants = the foreign-born. Table 4.1 (printed p. 120, PDF p. 122), 'The net fiscal contribution of the foreign and native-born, in percentage of GDP, 2006-18 average': column C2 (pure public goods such as defence and public debt charges apportioned per capita to foreign- and native-born adults) is within ±1% in 19 of 25 countries (outside: BEL -1.28, CAN -1.19, EST -1.53, LVA -1.58, LUX 2.89, NOR 1.22), median DEU -0.28 (computed by us); column B (no pure public goods) is positive in 22 of 25 (negative: EST, LTU, LVA). Executive summary (PDF p. 16): 'The total net fiscal contribution of immigrants was persistently small during 2006-18, between -1% and +1% of GDP for most countries.' Chapter 4 key findings (PDF p. 114): 'When all public expenditure is included, the total net fiscal contribution of immigrants remains positive in about a third of the countries covered by the study. Larger per capita contribution for immigrants compared to the native-born are recorded in approximately half the countries.' and 'Including the native-born children of immigrants in the calculation adds a relatively large education cost. The total net fiscal contribution of immigrants decreases by half a percentage point of GDP on average.' Children counted (Chapter 4, PDF p. 117): native-born children of immigrants 'as long as they are aged 15 or younger, and are part of their immigrant parent’s household'. Chapter 4 HTML, Table 4.1 and Box 4.1. The published table also gives a mean of −0.16% for C2. No perception survey of this exact quantity was identified.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Official PDF downloaded; pdftotext of PDF p. 16 (executive summary) and p. 114 (Chapter 4 key findings) contains the excerpt and the locator quotes verbatim (dash normalisation only). Latest OECD cross-country estimate of this quantity (IMO 2021, data 2006-18). Edits: (1) source year 2018 -> 2021 (publication year; figure_year stays 2018). (2) The explanation gave only the reassuring total; added the OECD's own counterweights from the same key-findings page (lower per-capita contribution than the native-born in practically all countries; dependence on age and labour vs humanitarian composition), with verbatim quotes added to the locator. Answer unchanged: 'between -1% and +1% for most countries' is the source's wording, and the -3%/+3% distractors are clearly separated. Remaining caveat: national lifetime studies (e.g. Denmark, Netherlands) find larger net costs for some origin groups; these are per-group, not the cross-country total asked here. Both errors named; causal_claim none correct. Fix round (coordinator): per the Codex review, the prompt now names foreign-born residents and the per-person split of shared costs (Table 4.1 column C2), the explanation gives 19 of 25 within ±1% (median −0.28%), negative in 18, positive in 22 of 25 without pure public goods, replaces the ambiguous 'contributed less per capita' with the OECD's 'larger per capita contribution in about half the countries', and describes the children estimate as those aged 15 or younger living with an immigrant parent; excerpt switched to the C2 passage (p. 122); options say 'GDP' in plain words. Re-check (Codex): OECD Chapter 4 Table 4.1 confirms 19 within ±1%, median −0.28%, 18 negative (20 native-born), and 22 positive without pure public goods. Columns B and C2 also allocate other revenue and split shared costs by adult. The key findings and Box 4.1 specify an average 0.5-point change for native-born children. The size stays small under the alternative accounting rule."
+  }
+}

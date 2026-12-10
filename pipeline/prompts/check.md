@@ -26,7 +26,10 @@ checking every number yourself.
    definitions (e.g. $2.15 vs $3.00 poverty line), or other authoritative
    sources? Is the correct option clearly separated?
 3. Is the wording ambiguous, leading, or loaded? Could a careful reader
-   misread the time frame, unit or population?
+   misread the time frame, unit or population? Is it easy to understand on
+   one read for someone with no background (plain words, jargon explained or
+   moved to the explanation, no stacked clauses)? Rewrite it if not, keeping
+   the meaning the source supports.
 4. Does it pass the five filters (decision-relevant, magnitude/direction,
    prone to systematic error, stable for years, authoritative source)?
 5. Is the misconception claim reasonable (ideally backed by a survey)?

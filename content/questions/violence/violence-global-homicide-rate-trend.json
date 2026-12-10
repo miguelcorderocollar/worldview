@@ -1,0 +1,56 @@
+{
+  "id": "violence-global-homicide-rate-trend",
+  "domain": "violence",
+  "tags": [
+    "homicide",
+    "global",
+    "trend"
+  ],
+  "type": "trend",
+  "prompt": "Has the global intentional homicide rate (victims per 100,000 people) risen, stayed about the same or fallen since 2015?",
+  "options": [
+    "Risen by more than 20%",
+    "Stayed about the same",
+    "Fallen by about 14%",
+    "Halved"
+  ],
+  "answer": 2,
+  "figure": "Fell from 5.9 to 5.1 victims per 100,000 (2015 to 2024), a 14% fall",
+  "figure_year": 2024,
+  "explanation": "The global homicide rate fell from 5.9 per 100,000 in 2015 to 5.1 in 2024, a 14% drop, although UNODC found 2021 exceptionally lethal. Women's rate fell at only half the pace of men's, and the fall is too slow to meet the UN goal.",
+  "misconception": {
+    "belief": "Violence is rising around the world.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "The Sustainable Development Goals Report 2026: Goal 16, Peace, justice and strong institutions",
+      "publisher": "United Nations",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/report/2026/goal-16/",
+      "excerpt": "The global intentional homicide rate has fallen steadily, from 5.9 victims per 100,000 people in 2015 to 5.1 in 2024. The female homicide rate, however, declined at only half the pace of the male rate.",
+      "locator": "Section 'Fewer lives lost to homicide, but the world remains off track on ending violence'; the 14 per cent fall is stated in the page summary",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Fifty-two people lost their lives to homicide globally every hour in 2021, says new report from UNODC (press release, Global Study on Homicide 2023)",
+      "publisher": "UNODC",
+      "kind": "un-agency",
+      "url": "https://unodc.org/unodc/press/releases/2023/December/fifty-two-people-lost-their-lives-to-homicide-globally-every-hour-in-2021--says-new-report-from-unodc.html",
+      "excerpt": "2021 was an exceptionally lethal year with 458,000 deaths, a spike linked, in part, to the economic consequences of COVID-19 and a rise in organized crime and gang-related and sociopolitical violence.",
+      "locator": "Second paragraph; context for the 2021 spike",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "5.9 to 5.1 and the 14 per cent fall confirmed in the raw SDG 2026 Goal 16 page, along with 'falling short' of the SDG target and the female/male pace. Edit: the explanation said 'fell steadily' and 'spiked in 2021' in one breath, and the UNODC 2021 rate (5.8) is below the SDG-series 2015 value (5.9), so the spike claim mixes two data vintages; reworded to attribute the lethal 2021 to UNODC and not imply a spike above 2015. Answer unchanged. Overlap: related to violence-world-homicide-rate (5.8 in 2021, 'exceptionally high'), which now reads inconsistently next to 5.9 in 2015; coordinator should reconcile that older item or avoid pairing them in one test.",
+    "checker_verdict": "pass-with-edits"
+  }
+}

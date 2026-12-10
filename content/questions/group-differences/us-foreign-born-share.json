@@ -7,7 +7,7 @@
     "foreign-born"
   ],
   "type": "level",
-  "prompt": "About what share of people living in the United States in 2025 were born in another country?",
+  "prompt": "About what share of people living in the US in 2025 were foreign-born, meaning not US citizens at birth?",
   "options": [
     "About 5%",
     "About 15%",
@@ -43,6 +43,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "data.census.gov renders the table in JavaScript and the Census API needs a key, so the excerpt layout could not be matched character for character; the figures (50.4 million, 14.7%, 2025 ACS 1-year) are confirmed by CRS report R48940 (Nov 2026), and the variable label DP02_0094PE matches the Census API metadata. Changed the misconception: no Ipsos 2018 figure of 29% could be found; Ipsos reports US guesses of 32.3% (2014, actual 13%) and 33% (2015, actual 14%). 'About 15%' is clearly separated. Definition of foreign-born and the opposite error are fair; causal_claim none correct. Note the ACS reflects mid-2025; CPS suggests a fall in 2025-26, a reason to recheck at review_after."
+    "checker_notes": "data.census.gov renders the table in JavaScript and the Census API needs a key, so the excerpt layout could not be matched character for character; the figures (50.4 million, 14.7%, 2025 ACS 1-year) are confirmed by CRS report R48940 (Nov 2026), and the variable label DP02_0094PE matches the Census API metadata. Changed the misconception: no Ipsos 2018 figure of 29% could be found; Ipsos reports US guesses of 32.3% (2014, actual 13%) and 33% (2015, actual 14%). 'About 15%' is clearly separated. Definition of foreign-born and the opposite error are fair; causal_claim none correct. Note the ACS reflects mid-2025; CPS suggests a fall in 2025-26, a reason to recheck at review_after. Fix round (coordinator): plain-language pass: prompt uses the Census definition of foreign-born (not 'born in another country', which would include children of US citizens born abroad)."
   }
 }

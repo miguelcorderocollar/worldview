@@ -1,0 +1,46 @@
+{
+  "id": "tertiary-gross-enrolment-ratio-world-2024",
+  "tags": [
+    "higher-education",
+    "enrolment"
+  ],
+  "type": "level",
+  "prompt": "Worldwide in 2024, the number of students in higher education equalled roughly what share of the population of the usual university age?",
+  "options": [
+    "About 10%",
+    "About 20%",
+    "About 45%",
+    "About 70%",
+    "About 90%"
+  ],
+  "answer": 2,
+  "figure": "43.6% gross enrolment ratio in tertiary education, world (2024); 19.5% in 2000",
+  "figure_year": 2024,
+  "explanation": "UNESCO Institute for Statistics data, as published by the World Bank, give a world tertiary gross enrolment ratio of 43.6% in 2024, up from 19.5% in 2000. It is a ratio of enrolment to an age group, not the share of young people who attend, because enrolled students of any age are counted.",
+  "misconception": {
+    "belief": "University-level education is still reserved for a small elite worldwide.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "School enrollment, tertiary (% gross), World, 2024 (World Development Indicators; UNESCO Institute for Statistics)",
+      "publisher": "World Bank (World Development Indicators; UNESCO Institute for Statistics)",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/v2/country/WLD/indicator/SE.TER.ENRR?format=json&date=2000:2024",
+      "excerpt": "Gross enrollment ratio is the ratio of total enrollment, regardless of age, to the population of the age group that officially corresponds to the level of education shown. Tertiary education, whether or not to an advanced research qualification, normally requires, as a minimum condition of admission, the successful completion of education at the secondary level. [API data rows:] {\"indicator\":{\"id\":\"SE.TER.ENRR\",\"value\":\"School enrollment, tertiary (% gross)\"},\"country\":{\"id\":\"1W\",\"value\":\"World\"},\"countryiso3code\":\"WLD\",\"date\":\"2024\",\"value\":43.6151390075684}",
+      "locator": "Definition: indicator SE.TER.ENRR sourceNote (https://api.worldbank.org/v2/indicator/SE.TER.ENRR?format=json). Data rows for date 2024 (43.6151390075684) and 2000 (19.484260559082) are in the cited API URL (lastupdated 2026-11-11); the data excerpt is the JSON row quoted without the trailing unit/obs_status fields.",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Re-fetched World Bank API: world SE.TER.ENRR = 43.615 (2024), 43.198 (2023), 19.484 (2000), matches figure; definition text matches sourceNote verbatim. Edit: the excerpt contained no figure, so the JSON data row for 2024 was added to the excerpt and the locator clarified. Answer (about 45%) clearly separated from 20% and 70%. Caveats: GER counts students of any age, so is not a share of young people (explanation already says so); the misconception 'tertiary is still elite' has no cited survey; the source is the UIS series as republished by the World Bank, no second source (UNESCO UIS) checked. Fix round (coordinator): plain-language pass: prompt simplified; the gross-ratio definition (students of any age) stays in the explanation."
+  }
+}

@@ -16,7 +16,7 @@
   "answer": 1,
   "figure": "5.8 homicide victims per 100,000 population (about 458,000 victims)",
   "figure_year": 2021,
-  "explanation": "The global homicide rate is about 6 per 100,000, and 2021 was exceptionally high. Rates range from about 2 in Europe and Asia to about 15 in the Americas.",
+  "explanation": "The global homicide rate is about 6 per 100,000 people a year (5.8 in 2021, the year of UNODC's latest global study). Asia, Europe and Oceania sit well below that average, at under 3 per 100,000.",
   "misconception": {
     "belief": "The world is extremely violent, with rates in the tens per 100,000.",
     "direction": "overestimate"
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass",
-    "checker_notes": "UNODC excerpt verbatim on the press release; 458,000 victims, 2021 'exceptionally lethal', Americas 15 per 100,000, Asia 2.3 / Europe 2.2 all confirmed on the page. Answer ~6 robust to year. Note: single source (UN agency, acceptable) and 2021 is the latest Global Study edition found; newer UNODC portal data exist and could be added as a second source."
+    "checker_notes": "UNODC excerpt verbatim on the press release; 458,000 victims, 2021 'exceptionally lethal', Americas 15 per 100,000, Asia 2.3 / Europe 2.2 all confirmed on the page. Answer ~6 robust to year. Note: single source (UN agency, acceptable) and 2021 is the latest Global Study edition found; newer UNODC portal data exist and could be added as a second source. Coordinator edit (2026-12-grow): explanation trimmed so it no longer gives away the Americas-vs-Europe question or calls 2021 exceptionally high (conflicted with the SDG trend series); all remaining numbers are in the UNODC excerpt."
   }
 }

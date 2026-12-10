@@ -1,0 +1,49 @@
+{
+  "id": "raw-pay-gap-oecd-median",
+  "domain": "sex-differences",
+  "tags": [
+    "pay-gap",
+    "earnings",
+    "oecd",
+    "cross-country"
+  ],
+  "type": "level",
+  "prompt": "Across OECD countries, how much less did the median female full-time employee earn than her male counterpart? Use the average of national gaps for 2024 or the latest year.",
+  "options": [
+    "About 2%",
+    "About 10%",
+    "About 25%",
+    "About 40%"
+  ],
+  "answer": 1,
+  "figure": "OECD average gap in median full-time earnings 10.1% (2024 or latest), ranging from 29.0% in Korea to -8.4% in Luxembourg",
+  "figure_year": 2024,
+  "explanation": "The average national gap in median full-time earnings was 10.1% (2024 or latest), down 8.4 percentage points since 2000. It ranged from 29.0% in Korea to −8.4% in Luxembourg, so neither equal pay at the median everywhere nor a large gap everywhere fits the data. The OECD generally uses gross earnings and compares full-time employees across jobs, so the gap alone cannot tell us how much pay differs for the same work.",
+  "misconception": {
+    "belief": "Full-time working women typically earn a quarter or more less than men across rich countries.",
+    "direction": "overestimate",
+    "opposite": "Claiming there is no raw earnings gap; on the OECD average the median full-time woman still earns about a tenth less, and 20% or more less in Japan, Korea and Israel."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "OECD Family Database, LMF1.5: Gender pay gaps for full-time workers and earnings differentials by educational attainment",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://webfs.oecd.org/els-com/Family_Database/LMF_1_5_Gender_pay_gaps_for_full_time_workers.pdf",
+      "excerpt": "In 2024 (or latest available year), the gender gap in median earnings ranged from as high as 29.0% in Korea to as low as -8.4% in Luxembourg, with the gap in most OECD countries somewhere between 5% and 15% and an OECD average of 10.1%. The widest gender pay gaps (20% or more) are in the two East Asian OECD countries (Japan and Korea), and Israel.",
+      "locator": "Key findings, p. 1 (updated September 2026). Same page, also verbatim: \"Overall, the OECD average gender pay gap has fallen by 8.4 percentage points since 2000.\" Definition, p. 1: \"The gender gap in median earnings of full-time employees, defined as the difference between the median earnings of men and of women as a proportion of the median earnings of men. The gap is unadjusted, that is, not corrected for gender differences in observable characteristics that may explain part of the earnings gap.\" Source data: OECD Employment Database. PDF line breaks replaced by spaces. Chart note, p. 2: \"Estimates of earnings used in the calculations refer to gross earnings of full-time wage and salary workers. However, this definition may slightly vary from one country to another\".",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "OECD Family Database LMF1.5 PDF (created 8 Sep 2026): key-findings excerpt, 'fallen by 8.4 percentage points since 2000' and the definition all verbatim. 10.1% clearly 'about 10%'; median full-time measure stated in the prompt. Edits: (1) explanation said the raw gap 'is not a measure of unequal pay for equal work', which reads as implying the gap is not discrimination; reworded so it measures neither discrimination nor its absence, quoting the source's 'observable characteristics that may explain part of the earnings gap', and saying the discriminatory share of the remainder is debated; causal_claim none -> contested accordingly (no cause is the answer). (2) opposite said 'over 20%' for Japan, Korea, Israel; source says '20% or more'. Both errors named; individual caveat present. Fix round (coordinator): per the Codex review, the prompt asks for the OECD average of national gaps in median gross full-time earnings for 2024 or the latest year; the uncited sentence on how much of the residual reflects discrimination is dropped, so the explanation makes no causal claim and causal_claim is set back to none. Re-check (Codex): OECD LMF 1.5, Figure 1 and comparability notes: the series covers full-time employees and generally uses gross pay, but the national definitions may use net pay. Restored the employee population and moved the comparability caveat to the explanation."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "acceptance-of-homosexuality-median-country",
+  "domain": "cultures",
+  "tags": [
+    "values",
+    "homosexuality",
+    "pew"
+  ],
+  "type": "level",
+  "prompt": "Pew asked people in 34 countries in 2019 whether homosexuality should be accepted by society. In the middle (median) country, what share said it should?",
+  "options": [
+    "About 10%",
+    "About 30%",
+    "About 50%",
+    "About 75%"
+  ],
+  "answer": 2,
+  "figure": "34-country median of 52% say homosexuality should be accepted (38% should not), ranging from 7% in Nigeria to 94% in Sweden; 2019",
+  "figure_year": 2019,
+  "explanation": "In the median country about half said homosexuality should be accepted, but the spread is huge: 7% in Nigeria, 9% in Indonesia, 81% in Australia, 94% in Sweden. Acceptance rose by double digits since 2002 in many of the countries surveyed then. The 34 countries are not a sample of the world, and views differ within countries too: younger adults were more accepting in 22 of them.",
+  "misconception": {
+    "belief": "That acceptance of homosexuality was the majority view in nearly all of the 34 countries Pew surveyed in 2019, as it is in Western Europe and North America.",
+    "direction": "overestimate",
+    "opposite": "Assuming acceptance is a minority view everywhere outside the West, when about half of the 34 countries had majorities saying it should be accepted, including the Philippines (73%) and South Africa (54%)."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "The Global Divide on Homosexuality Persists",
+      "publisher": "Pew Research Center (Global Attitudes)",
+      "kind": "values-survey",
+      "url": "https://www.pewresearch.org/global/2020/06/25/global-divide-on-homosexuality-persists/",
+      "excerpt": "Across the 34 countries surveyed, a median of 52% agree that homosexuality should be accepted with 38% saying that it should be discouraged.",
+      "locator": "Section 'Varied levels of acceptance for homosexuality across globe'. Question wording from the 'How we did this' box: \"And which one of these comes closer to your opinion? Homosexuality should be accepted by society OR Homosexuality should not be accepted by society.\" Don't know/refused was volunteered, not offered, and is in the denominator (shares need not sum to 100). Survey of 38,426 people in 34 countries, May 13 to Oct. 2, 2019. Same page: Sweden 94%, Nigeria 7%, Australia 81%, Philippines 73%, Indonesia 9%, South Africa 54%; 'Many of the countries surveyed in 2002 and 2019 have seen a double-digit increase in acceptance of homosexuality.' The page also says 'majorities in 16 of the 34 countries', but the rounded topline has 17 values above 50%, so the question relies only on the median. No newer Pew wave of this item found (checked 2026-12-10).",
+      "year": 2019,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Spring 2019 Global Attitudes Survey, topline questionnaire, Q31 (appendix to 'The Global Divide on Homosexuality Persists')",
+      "publisher": "Pew Research Center (Global Attitudes)",
+      "kind": "values-survey",
+      "url": "https://www.pewresearch.org/global/wp-content/uploads/sites/2/2020/06/PG_2020.06.25_Global-Views-Homosexuality_FINAL.pdf",
+      "excerpt": "Q31. And which one of these comes closer to your opinion? Homosexuality should be accepted by society OR Homosexuality should not be accepted by society",
+      "locator": "Topline questionnaire, PDF pp. 25-27, the 34 'Spring, 2019' rows (columns: should be accepted, should not be accepted, DK/Refused, total). Median computed by us, one value per country, unweighted: sorted values 7 9 9 13 14 14 14 25 28 32 37 44 44 47 47 48 49 54 59 67 68 69 72 73 75 76 81 85 86 86 86 89 92 94; the 17th and 18th are Hungary 49 and South Africa 54, median 51.5, which Pew reports as 52. With DK/refused dropped from the denominator the median is 57%.",
+      "year": 2019,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-31",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Excerpt verbatim in the page HTML; Australia 81, Philippines 73, Indonesia 9, South Africa 54, the double-digit-increase sentence, the item wording and 'volunteer don't know' all on the page. Recomputed the median from the topline (Q31, 34 Spring 2019 rows): (49+54)/2 = 51.5, Pew rounds to 52; DK in the denominator; excluding DK gives 57, still 'About 50%'. No newer Pew wave of this item found. Edits: the opposite error said 'majorities in 16 of 34' but the rounded topline has 17 above 50%, so it now says 'about half'; added within-country variation (younger adults more accepting in 22 of 34, on the page) to the explanation; added the recomputation to the locator. Prompt uses Pew's exact wording and discloses the 34 countries; 52% clearly separated from 30% and 75%; both errors named; causal_claim none correct. Data are from 2019 and the country set is Pew's, not the world (disclosed). Misconception has no survey backing. Fix round (coordinator): per the Codex review, the excerpt is now Pew's median sentence only, the Q31 topline is cited as its own source with the recomputed 51.5% median (17 rounded values above 50%, so Pew's '16 of 34' is not used), and the misconception is limited to the 34 countries surveyed in 2019; prompt simplified to plain language."
+  }
+}

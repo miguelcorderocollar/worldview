@@ -6,7 +6,7 @@
     "gapminder"
   ],
   "type": "level",
-  "prompt": "What share of the world's infants receive all three recommended doses of the DTP (diphtheria, tetanus, pertussis) vaccine in their first year?",
+  "prompt": "What share of babies worldwide got all three doses of the vaccine against diphtheria, tetanus and whooping cough in their first year, in 2025?",
   "options": [
     "About 20%",
     "About 40%",
@@ -40,6 +40,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass",
-    "checker_notes": "Excerpt confirmed verbatim on the UNICEF news release (dated 15 July 2026): 90 per cent / nearly 116 million at least one dose; 85 per cent / 110 million three doses. 13.5 million zero-dose children and 'one point below 2019 levels' also confirmed on the page. 85% clearly separated from the other options. Latest WUENIC data (2025)."
+    "checker_notes": "Excerpt confirmed verbatim on the UNICEF news release (dated 15 July 2026): 90 per cent / nearly 116 million at least one dose; 85 per cent / 110 million three doses. 13.5 million zero-dose children and 'one point below 2019 levels' also confirmed on the page. 85% clearly separated from the other options. Latest WUENIC data (2025). Fix round (coordinator): plain-language pass: prompt: acronym dropped, pertussis in plain words, year stated."
   }
 }

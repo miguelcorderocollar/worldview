@@ -1,0 +1,46 @@
+{
+  "id": "sub-saharan-africa-fertility-since-1970",
+  "domain": "demography",
+  "tags": [
+    "fertility",
+    "africa",
+    "trend"
+  ],
+  "type": "level",
+  "prompt": "At 1970 birth rates, a woman in sub-Saharan Africa would have about 6.7 children over her lifetime. About how many at 2024 rates, according to the UN?",
+  "options": [
+    "Still over 6",
+    "About 5.5",
+    "About 4.3",
+    "About 3"
+  ],
+  "answer": 2,
+  "figure": "Total fertility rate 4.2553 births per woman in 2024, down from 6.7158 in 1970",
+  "figure_year": 2024,
+  "explanation": "Fertility in sub-Saharan Africa has fallen by more than a third since 1970, from about 6.7 to about 4.3 births per woman.",
+  "misconception": {
+    "belief": "African women still have six or seven children each, as in the past.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "World Population Prospects 2024: Demographic Indicators, medium variant (CSV)",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "Location=Sub-Saharan Africa; Variant=Medium; Time=1970; TFR=6.7158 […] Location=Sub-Saharan Africa; Variant=Medium; Time=2024; TFR=4.2553",
+      "locator": "CSV column TFR (total fertility rate, live births per woman), rows for Location 'Sub-Saharan Africa' (LocID 1834, SDG region). Values quoted as field=value pairs from the raw rows."
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw CSV rows for Sub-Saharan Africa (SDG region) TFR 1970=6.7158, 2024=4.2553; fall 36.6% so 'more than a third' holds. Prompt gives the 1970 anchor; options well separated. Fix round (coordinator): plain-language pass: prompt says what the rate measures in plain words and names the year (2024)."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "oecd-average-corporate-tax-rate-since-2000",
+  "domain": "government",
+  "tags": [
+    "global",
+    "oecd",
+    "taxation",
+    "corporate-tax"
+  ],
+  "type": "trend",
+  "prompt": "How did the average official tax rate on company profits, including national, state and local taxes, change across OECD countries from 2000 to 2025?",
+  "options": [
+    "Rose by about 5 percentage points",
+    "Stayed about the same",
+    "Fell by about 4 percentage points",
+    "Fell by about 8 percentage points",
+    "Fell by about 15 percentage points"
+  ],
+  "answer": 3,
+  "figure": "OECD average statutory corporate income tax rate fell 8.2 percentage points, from 32.3% in 2000 to 24.1% in 2025",
+  "figure_year": 2025,
+  "explanation": "Averaged across OECD members, the combined statutory corporate tax rate fell from 32.3% in 2000 to 24.1% in 2025. Across all jurisdictions covered by the OECD, average rates have been relatively stable since 2019.",
+  "misconception": {
+    "belief": "Corporate tax rates have stayed flat or risen in rich countries over the past quarter century.",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "Corporate Tax Statistics 2025, Chapter 2: Statutory corporate income tax rates",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/corporate-tax-statistics-2025_09806d11/6a915941-en.pdf",
+      "year": 2025,
+      "excerpt": "The grouping with the most significant decline in the average STR has been OECD members (a decline of 8.2 p.p., from 32.3% in 2000 to 24.1% in 2025)",
+      "locator": "Section 'Corporate tax rate trends across regions' (PDF p. 25; Figure 2.3). STR = statutory corporate income tax rate, combined central and sub-central government rate; simple average over OECD member jurisdictions. Read from the official OECD PDF (oecd.org HTML pages are bot-blocked).",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "OECD Corporate Tax Statistics 2025 PDF text: excerpt verbatim (a footnote marker '4' sits before it). 32.3 to 24.1 = 8.2 pp; 'fell by about 8' is clearly separated from 4 and 15. Edit: the explanation's 'most of the decline came before 2019' is stated in the source only for all Inclusive Framework jurisdictions (28.0% in 2000 to 21.7% in 2019, relatively stable to 2025), not for OECD members, so the sentence now says that. Fix round (coordinator): plain-language pass: prompt: 'statutory corporate income tax rate' in plain words."
+  }
+}

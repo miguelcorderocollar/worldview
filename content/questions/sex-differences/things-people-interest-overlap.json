@@ -8,7 +8,7 @@
     "vocational-interests"
   ],
   "type": "level",
-  "prompt": "A meta-analysis of interest tests taken by about 500,000 people measured preference for working with things (machines, tools) versus people. Roughly what share of women lean further toward things than the average man?",
+  "prompt": "A review of interest tests from about 500,000 people measured preference for working with things versus people. Assuming bell-shaped scores with equal spread, what share of women lean further toward things than the average man?",
   "options": [
     "Almost none (under 2%)",
     "About 1 in 6 (18%)",
@@ -54,6 +54,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Verified the Su et al. 2009 excerpt and the 0.08–0.79 range verbatim against the PubMed abstract (via Europe PMC). Recomputed: Φ(−0.93) = 17.6% above the male mean; overlap 2Φ(−0.465) = 64.2%; both correct. Representativeness: Morris 2016 (N = 1,283,110, Strong Interest Inventory) found d = 1.01 on People-Things (16% above the male mean), so the answer survives the largest later dataset; 40% would need d ≈ 0.25 and is not defensible. Edits: removed the implied causal claim about occupational gaps from the misconception belief (now purely about the size of the interest gap); explanation notes Morris's replication and that the cause is debated; added Morris 2016 as a corroborating large-study source. causal_claim none is honest; equal-variance normal assumption is disclosed."
+    "checker_notes": "Verified the Su et al. 2009 excerpt and the 0.08–0.79 range verbatim against the PubMed abstract (via Europe PMC). Recomputed: Φ(−0.93) = 17.6% above the male mean; overlap 2Φ(−0.465) = 64.2%; both correct. Representativeness: Morris 2016 (N = 1,283,110, Strong Interest Inventory) found d = 1.01 on People-Things (16% above the male mean), so the answer survives the largest later dataset; 40% would need d ≈ 0.25 and is not defensible. Edits: removed the implied causal claim about occupational gaps from the misconception belief (now purely about the size of the interest gap); explanation notes Morris's replication and that the cause is debated; added Morris 2016 as a corroborating large-study source. causal_claim none is honest; equal-variance normal assumption is disclosed. Fix round (coordinator): plain-language pass: prompt now says the share is modelled from the effect size (bell-shaped scores with equal spread), as the explanation already did."
   }
 }

@@ -1,0 +1,58 @@
+{
+  "id": "us-black-population-share",
+  "domain": "group-differences",
+  "tags": [
+    "race-and-ethnicity",
+    "united-states",
+    "population"
+  ],
+  "type": "level",
+  "prompt": "On 1 July 2025, about what share of the US population did the Census Bureau estimate as Black or African American alone, not counting people of more than one race?",
+  "options": [
+    "About 4%",
+    "About 13%",
+    "About 25%",
+    "About 40%"
+  ],
+  "answer": 1,
+  "figure": "13.5%: 46.2 million of 341.8 million US residents were Black alone (Census Bureau estimate, 1 July 2025); 15.4% including people of more than one race",
+  "figure_year": 2025,
+  "explanation": "The Census Bureau estimates 46.2 million Black-alone residents on 1 July 2025, 13.5% of the population, or roughly 1 in 7. Counting everyone estimated as Black alone or with another race gives 52.8 million, 15.4%. Both estimates include people of Hispanic origin.",
+  "misconception": {
+    "belief": "That Black Americans are a much larger share of the population: in a 2022 YouGov poll, the average guess for Black adults was 41%, against about 12%.",
+    "direction": "overestimate",
+    "opposite": "Treating Black Americans as a marginal group: 46.2 million people (52.8 million including those of more than one race), roughly 1 in 7 Americans."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Annual Estimates of the Resident Population by Sex, Race, and Hispanic Origin for the United States: April 1, 2020 to July 1, 2025 (NC-EST2025-SR11H)",
+      "publisher": "U.S. Census Bureau",
+      "kind": "national-statistics",
+      "url": "https://www2.census.gov/programs-surveys/popest/tables/2020-2025/national/asrh/nc-est2025-sr11h.xlsx",
+      "excerpt": "TOTAL POPULATION | 331516113 | 331578104 | 332100166 | 333996304 | 336755052 | 340003797 | 341784857 .One Race: ..White | 244741351 | 244657844 | 244357942 | 244752134 | 245663399 | 246887063 | 247263993 ..Black or African American | 44292609 | 44311468 | 44501365 | 44875075 | 45356842 | 45874653 | 46248715 […] ..Black or African American | 49825821 | 49883848 | 50237911 | 50800213 | 51486079 | 52216748 | 52775575",
+      "locator": "Vintage 2025 national population estimates, sheet 1, both sexes. Columns: April 1, 2020 estimates base, then July 1 estimates for 2020 to 2025 (last column = 2025). Rows 5, 6, 7, 8 and, after the gap, row 15 (under '.Race Alone or in Combination:', which counts people reporting Black with any other race). Cells copied from the workbook and joined with ' | '. Shares computed by us: 46,248,715 / 341,784,857 = 13.5%; 52,775,575 / 341,784,857 = 15.4%. All ages; the YouGov comparison below refers to adults. The estimates are not pure self-reports: the Vintage 2025 methods statement (https://www2.census.gov/programs-surveys/popest/technical-documentation/methodology/2020-2025/methods-statement-v2025.pdf, p. 3) says the base is 'a county-level version of the 2020 Census with the race category “Some Other Race” redistributed to one or more of the official 1997 Office of Management and Budget (OMB) race categories'.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "From millionaires to Muslims, small subgroups of the population seem much larger to many Americans",
+      "publisher": "YouGov",
+      "kind": "perception-survey",
+      "url": "https://yougov.com/en-us/articles/41556-americans-misestimate-small-subgroups-population",
+      "excerpt": "And we find the same sorts of overestimates for racial and ethnic minorities, such as Native Americans (estimate: 27%, true: 1%), Asian Americans (estimate: 29%, true: 6%), and Black Americans (estimate: 41%, true: 12%).",
+      "locator": "Article by Taylor Orth, 15 March 2022, third paragraph. Two online surveys of 1,000 US adult citizens each, 14-20 January 2022. Respondents were asked 'to guess the percentage (ranging from 0% to 100%) of American adults who are members of 43 different groups'; the exact item wording is not published on the page. Figures are means; the article says medians 'tended to be more accurate than mean estimates, but with differences from the true estimates in the same direction'. YouGov's 'true' figures come from various sources and years and refer to adults.",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-07-01",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Workbook NC-EST2025-SR11H downloaded and parsed: rows 5, 7, 8 and 15 match the excerpt cell for cell (row 6 '.One Race:' and row 13 header are label-only). Recomputed 46,248,715 / 341,784,857 = 13.5% and 52,775,575 / 341,784,857 = 15.4%. YouGov excerpt verified verbatim in raw HTML (Taylor Orth, 15 March 2022; method 2 x 1,000 US adult citizens, 14-20 Jan 2022; medians noted as more accurate). Perception survey is not the first source. 13.5% (and 15.4% in combination) clearly picks 'About 13%'. Prompt defines race-alone; explanation notes self-report and Hispanic overlap. No subgroup reversal plausible (share differs little by age). Both errors named; causal_claim none correct; nothing invites judging individuals. Fix round (coordinator): prompt now asks for the share the Census Bureau estimated as Black alone (the base redistributes 'Some Other Race', methods statement p. 3), and the self-report sentence is replaced by 'Both estimates include people of Hispanic origin', as the Codex review asked; 13.53% and 15.44% unchanged."
+  }
+}

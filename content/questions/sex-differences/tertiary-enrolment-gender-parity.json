@@ -1,0 +1,60 @@
+{
+  "id": "tertiary-enrolment-gender-parity",
+  "domain": "sex-differences",
+  "tags": [
+    "tertiary-education",
+    "university",
+    "gender-parity-index",
+    "world-bank",
+    "cross-country"
+  ],
+  "type": "comparison",
+  "prompt": "Worldwide in 2024, how did women’s higher-education enrolment rate compare with men’s? Count students of any age relative to each group’s university-age population.",
+  "options": [
+    "Women's rate about 80% of men's (men well ahead)",
+    "Women's rate about 95% of men's (men slightly ahead)",
+    "About equal",
+    "Women's rate about 112% of men's (women ahead)"
+  ],
+  "answer": 3,
+  "figure": "World tertiary gender parity index 1.12 in 2024 (0.96 in 1995); Sub-Saharan Africa 0.79 (2021)",
+  "figure_year": 2024,
+  "explanation": "Each rate counts students of any age per 100 people of the official higher-education age, so the comparison adjusts for the size of each group. Women's rate was about 12% higher than men's in 2024 (gender parity index 1.12), a reversal since 1995, when the index was 0.96. This is not universal: in Sub-Saharan Africa it was 0.79 in 2021, the latest year with data, so men were still well ahead.",
+  "misconception": {
+    "belief": "That men still have a higher enrolment rate than women in higher education worldwide.",
+    "direction": "wrong-direction",
+    "opposite": "Assuming women are ahead everywhere; in Sub-Saharan Africa men's tertiary enrolment rate is still clearly higher."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "World Development Indicators: School enrollment, tertiary (gross), gender parity index (GPI), SE.ENR.TERT.FM.ZS, World",
+      "publisher": "World Bank (data from UNESCO Institute for Statistics)",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/v2/country/WLD;SSF/indicator/SE.ENR.TERT.FM.ZS?format=json&date=1995:2024&per_page=100",
+      "excerpt": "\"country\":{\"id\":\"1W\",\"value\":\"World\"},\"countryiso3code\":\"WLD\",\"date\":\"2024\",\"value\":1.12214994430542",
+      "locator": "JSON records for World (WLD): 2024 = 1.12214994430542, 2000 = 0.994579970836639, 1995 = 0.964250028133392; Sub-Saharan Africa (SSF): 2021 = 0.794170022010803 (latest non-null; 2022–2024 null). Dataset last updated 2026-11-11. Human-readable page: https://data.worldbank.org/indicator/SE.ENR.TERT.FM.ZS",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Indicator metadata: School enrollment, tertiary (gross), gender parity index (GPI)",
+      "publisher": "World Bank (source: UNESCO Institute for Statistics)",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/v2/indicator/SE.ENR.TERT.FM.ZS?format=json",
+      "excerpt": "Gender parity index for gross enrollment ratio in tertiary education is the ratio of women to men enrolled at tertiary level in public and private schools.",
+      "locator": "sourceNote field. The GPI divides the female gross enrolment ratio by the male one, so it adjusts for the size of each sex's age group. The gross enrolment ratio itself is defined in the SE.TER.ENRR sourceNote (https://api.worldbank.org/v2/indicator/SE.TER.ENRR?format=json): 'Gross enrollment ratio is the ratio of total enrollment, regardless of age, to the population of the age group that officially corresponds to the level of education shown.'",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "World Bank API (lastupdated 2026-11-11): WLD 2024 = 1.12215, 2000 = 0.99458, 1995 = 0.96425; SSF 2021 = 0.79417, 2022-2024 null; excerpt string matches the raw JSON. Metadata sourceNote verbatim. 1.12 well separated from 1.0; stable 1.12-1.13 since 2021. Opposite error (assuming women ahead everywhere, Sub-Saharan Africa 0.79) named. Descriptive, no causal claim, nothing about individuals. Fix round (coordinator): misconception now about enrolment rates (the measured ratio of gross enrolment ratios), not headcounts, as the Codex review asked; Sub-Saharan Africa 0.794 dated as 2021, the latest year with data (2022–2024 null, re-checked in the API); prompt simplified with the definition moved to the explanation, and options restated as percentages of men's rate (0.8/0.95/1.0/1.12 unchanged). Re-check (Codex): The World Bank series compares gross enrolment rates. Added the all-ages numerator and official-age denominator to the question because enrolment among people of university age is a different measure."
+  }
+}

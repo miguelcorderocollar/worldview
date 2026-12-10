@@ -1,0 +1,46 @@
+{
+  "id": "lmic-share-of-world-gdp",
+  "tags": [
+    "gdp",
+    "ppp",
+    "global-trends"
+  ],
+  "type": "level",
+  "prompt": "What share of the world's economic output came from low- and middle-income countries in 2024, after adjusting for price differences between countries?",
+  "options": [
+    "About one in five",
+    "About one in three",
+    "A little over half",
+    "About four in five"
+  ],
+  "answer": 2,
+  "figure": "Low- and middle-income countries: about 52% of world GDP at PPP in 2024 ($104.6 trillion of $199.8 trillion, current international $), up from about 37% in 2000",
+  "figure_year": 2024,
+  "explanation": "Measured at purchasing power parity, countries classified as low- or middle-income, including China and India, now produce a little over half of world output, up from about 37% in 2000. At market exchange rates their share is smaller.",
+  "misconception": {
+    "belief": "Rich countries still produce most of the world's economic output.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "World Development Indicators: GDP, PPP (current international $) (NY.GDP.MKTP.PP.CD)",
+      "publisher": "World Bank (International Comparison Program)",
+      "kind": "world-bank",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.CD",
+      "excerpt": "PPPs account for the different price levels across countries and thus PPP-based comparisons of economic output are more appropriate for comparing the output of economies and the average material well-being of their inhabitants than exchange-rate based comparisons.",
+      "locator": "Indicator definition (WDI metadata). Data via World Bank API (database last updated 2026-11-11), current international $: aggregate 'Low & middle income' (LMY) 2024 = 104,618,007,872,100 and World (WLD) = 199,814,055,759,344 (52.4%); 2000: LMY 18,134,337,976,155 and WLD 49,560,066,314,828 (36.6%). 2025 values (112.18 and 211.17 trillion, 53.1%) are the latest in the dataset but may be projections. Constant-2021-PPP series (NY.GDP.MKTP.PP.KD) gives 91.5 of 174.2 trillion (52.5%) for 2024. Shares are our computation.",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "economics",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "WDI definition excerpt verbatim in API metadata. Recomputed from API: LMY 2024 104,618,007,872,100 / WLD 199,814,055,759,344 = 52.36%; 2000: 18,134,337,976,155 / 49,560,066,314,828 = 36.59%. Both match the figure. Edit: explanation said LMIC share at market exchange rates is 'much smaller'; no cited source gives that, so it now says 'smaller' (WDI NY.GDP.MKTP.CD gives about 35%, so the direction is right). 'A little over half' is clearly separated. Fix round (coordinator): plain-language pass: prompt simplified (PPP in plain words, year 2024 stated)."
+  }
+}

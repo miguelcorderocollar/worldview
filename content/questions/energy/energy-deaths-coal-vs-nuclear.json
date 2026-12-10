@@ -8,7 +8,7 @@
     "electricity"
   ],
   "type": "comparison",
-  "prompt": "Counting both accidents and air pollution, how do deaths per unit of electricity from coal power compare with those from nuclear power?",
+  "prompt": "For the same amount of electricity, how do deaths from coal power compare with deaths from nuclear power, counting both accidents and air pollution?",
   "options": [
     "About the same",
     "Coal causes about 3 times as many deaths",
@@ -52,6 +52,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Markandya & Wilkinson Table 2 confirmed in pdftotext of the gwern.net mirror: coal 0·02/0·10/24·5, nuclear 0·003/0·019/0·052 (totals 24.62 vs 0.074, ratio ~330). OWID excerpt verbatim in the page HTML; coal 24.62 and nuclear 0.03 (incl. Chernobyl and Fukushima) confirmed in the OWID grapher CSV (ratio ~820). 'More than 100 times' holds under both estimates and their uncertainty; no other option defensible. Edits: marked the excerpt as two joined table rows with […] (it was presented as contiguous) and dropped the trailing empty (··) cell; corrected the mirror description (third-party, not author-circulated), added the DOI; fixed OWID dates (first published 2017, not 2020). Note: Markandya is a Lancet review of ExternE estimates, not a formal meta-analysis; kept as the underlying source OWID cites. Misconception reasonable but not survey-backed."
+    "checker_notes": "Markandya & Wilkinson Table 2 confirmed in pdftotext of the gwern.net mirror: coal 0·02/0·10/24·5, nuclear 0·003/0·019/0·052 (totals 24.62 vs 0.074, ratio ~330). OWID excerpt verbatim in the page HTML; coal 24.62 and nuclear 0.03 (incl. Chernobyl and Fukushima) confirmed in the OWID grapher CSV (ratio ~820). 'More than 100 times' holds under both estimates and their uncertainty; no other option defensible. Edits: marked the excerpt as two joined table rows with […] (it was presented as contiguous) and dropped the trailing empty (··) cell; corrected the mirror description (third-party, not author-circulated), added the DOI; fixed OWID dates (first published 2017, not 2020). Note: Markandya is a Lancet review of ExternE estimates, not a formal meta-analysis; kept as the underlying source OWID cites. Misconception reasonable but not survey-backed. Fix round (coordinator): plain-language pass: prompt simplified to an equal-output comparison."
   }
 }

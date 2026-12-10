@@ -1,0 +1,48 @@
+{
+  "id": "men-priority-jobs-scarce",
+  "domain": "cultures",
+  "tags": [
+    "gender-roles",
+    "values",
+    "pew"
+  ],
+  "type": "level",
+  "prompt": "Pew asked people in 34 countries in 2019 whether men should have more right to a job than women when jobs are scarce. In the middle (median) country, what share agreed (completely or mostly)?",
+  "options": [
+    "About 10%",
+    "About 25%",
+    "About 40%",
+    "About 65%"
+  ],
+  "answer": 2,
+  "figure": "34-country median of 40% agree (56% disagree), ranging from 7% in Sweden to 81% in Tunisia; Spring 2019",
+  "figure_year": 2019,
+  "explanation": "About two in five people in the median country agreed that men should get priority for scarce jobs. Agreement ranged from 7% in Sweden and 11% in Canada to 79% in India and 81% in Tunisia, and was a majority in all the African countries surveyed. The 34 countries are not a sample of the world, and views vary within countries: in 30 of them, people with less education were more likely to agree.",
+  "misconception": {
+    "belief": "Few people anywhere still say men should get priority for jobs; the view is a fringe one.",
+    "direction": "underestimate",
+    "opposite": "Assuming most people worldwide hold this view, when a median of 56% disagree and roughly eight in ten or more disagree in countries such as Sweden, Canada, Spain and the US."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Worldwide Optimism About Future of Gender Equality, Even as Many See Advantages for Men",
+      "publisher": "Pew Research Center (Global Attitudes)",
+      "kind": "values-survey",
+      "url": "https://www.pewresearch.org/global/wp-content/uploads/sites/2/2020/04/PG_2020.04.30_Global-Gender-Equality_FINAL.pdf",
+      "excerpt": "Across the 34 countries surveyed, a median of 56% disagree with the notion that men should have more right to a job than women when jobs are scarce; 40% agree that men should receive preferential treatment in this situation.",
+      "locator": "PDF p. 14 (printed page 13), chart 'Views differ across globe on whether men should have more right to a job than women when jobs are scarce': Agree Sweden 7, Canada 11, India 79, Tunisia 81; 34-country median Disagree 56, Agree 40 ('Don't know responses not shown'). Same page: 'majorities in the African countries surveyed, as well as in India, the Philippines, Indonesia, Turkey and Lebanon, agree'. Item wording, topline PDF p. 37: \"Q62. Please tell me whether you completely agree, mostly agree, mostly disagree, or completely disagree with the following statement: when jobs are scarce, men should have more right to a job than women\". Agree = completely + mostly agree. Spring 2019 Global Attitudes Survey, 38,426 people, May 13 to Oct. 2, 2019. Men agreed more than women in some countries (double-digit gaps in nine). Median recomputed from the 34 'Agree' values in the chart (unweighted, one per country): 17th and 18th values are both 40 (Bulgaria, Italy), so 40; 'Disagree' median 56. Agree in the chart excludes DK, which stays in the denominator (topline DK/Refused 0–9%).",
+      "year": 2019,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-31",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Excerpt verbatim in the raw PDF text (p. 14, printed 13). Chart values Sweden 7, Canada 11, India 79, Tunisia 81 and the 'majorities in the African countries' sentence confirmed; Q62 wording confirmed on topline printed p. 36 (PDF p. 37). Recomputed the medians from the 34 chart values: Agree 40, Disagree 56. Gender gaps in nine countries and education gap in 30 of 34 on the report pages. No newer Pew wave found (2010 earlier wave only). WVS wave 7 asks a five-point version of the item; not used, but the question pins Pew 2019. Edits: explanation now notes within-country variation (education); locator adds the recomputation and DK handling. Prompt uses Pew's exact statement; 40% clearly separated; both errors named; causal_claim none correct. Misconception has no survey backing. Fix round (coordinator): plain-language pass: prompt simplified, keeping Pew's 'more right to a job' wording and both agreement levels."
+  }
+}

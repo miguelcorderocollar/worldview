@@ -7,7 +7,7 @@
     "muslims"
   ],
   "type": "level",
-  "prompt": "About what share of Europe's population (including Russia and the Balkans) was Muslim in 2020?",
+  "prompt": "What share of people in Europe were Muslim in 2020, using Pew's definition of Europe, which includes Russia and the Balkans?",
   "options": [
     "About 2%",
     "About 6%",
@@ -53,6 +53,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Both excerpts verified verbatim (Pew 'Religion in Europe' page, incl. 'Around 6% of Europe's residents are Muslims' and '46 million (up 16%)'; ONS Census 2021 main points). Pew page gives Germany 7% and Sweden 8% (2020) but no France figure, so the unsourced 'France about 9%' was removed from the explanation and the opposite error. Ipsos 2016 France guess 31% vs 7.5% confirmed by secondary reports of the Ipsos release (not cited as a source). Prompt discloses Russia and the Balkans, which include long-established Muslim populations. Note: Pew's composition estimate is a census/survey-based demographic estimate, not a values survey; 'values-survey' is the nearest accepted kind and the locator says so; strict tier is also met by ONS. 6% is clearly separated from 2% and 15%. causal_claim none is correct."
+    "checker_notes": "Both excerpts verified verbatim (Pew 'Religion in Europe' page, incl. 'Around 6% of Europe's residents are Muslims' and '46 million (up 16%)'; ONS Census 2021 main points). Pew page gives Germany 7% and Sweden 8% (2020) but no France figure, so the unsourced 'France about 9%' was removed from the explanation and the opposite error. Ipsos 2016 France guess 31% vs 7.5% confirmed by secondary reports of the Ipsos release (not cited as a source). Prompt discloses Russia and the Balkans, which include long-established Muslim populations. Note: Pew's composition estimate is a census/survey-based demographic estimate, not a values survey; 'values-survey' is the nearest accepted kind and the locator says so; strict tier is also met by ONS. 6% is clearly separated from 2% and 15%. causal_claim none is correct. Fix round (coordinator): plain-language pass: prompt names Pew's definition of Europe."
   }
 }

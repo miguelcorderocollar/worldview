@@ -1,0 +1,47 @@
+{
+  "id": "tax-revenue-share-gdp-africa-vs-oecd",
+  "domain": "government",
+  "tags": [
+    "global",
+    "africa",
+    "oecd",
+    "taxation"
+  ],
+  "type": "level",
+  "prompt": "In 2023, taxes (including social security contributions) averaged roughly what share of GDP across the 38 African countries in the OECD's Revenue Statistics in Africa?",
+  "options": [
+    "About 6%",
+    "About 16%",
+    "About 25%",
+    "About 34%"
+  ],
+  "answer": 1,
+  "figure": "Africa average (unweighted, 38 countries) 16.1% of GDP in 2023, versus 33.9% for OECD countries",
+  "figure_year": 2023,
+  "explanation": "The average African country collects about 16% of GDP in taxes, less than half the 33.9% OECD average. The Africa figure is an unweighted average across countries, and the level is below 15% in 20 of the 38 countries.",
+  "misconception": {
+    "belief": "Tax collection in African countries is close to the level in rich OECD countries.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Revenue Statistics in Africa 2025",
+      "publisher": "OECD, African Union Commission and African Tax Administration Forum",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/revenue-statistics-in-africa-2025_d880cbe4/8d3bf3af-en.pdf",
+      "year": 2023,
+      "excerpt": "The unweighted average tax-to-GDP ratio of the 38 countries in this report was 16.1% in 2023 (Figure 1.1) an increase of 0.5 percentage points (p.p.) from the level in 2022. The tax-to-GDP ratio is measured as tax revenues (including compulsory social security contributions paid to general government) as a proportion of gross domestic product (GDP). In comparison, the average tax-to-GDP ratios in Asia and the Pacific, the LAC region, and OECD countries were 19.6%, 21.3% and 33.9% respectively in 2023.",
+      "locator": "Chapter 1, Figure 1.1 text (PDF p. 15); executive summary (PDF p. 12): 'Tax-to-GDP ratios varied widely across African countries in 2023, from 2.9% in Somalia to 34.0% in Tunisia; the level was below 15% in 20 of the 38 countries.' Read from the official OECD PDF (oecd.org HTML pages are bot-blocked). A newer 2026 edition (2024 data: Africa 15.8%, OECD 34.1%) gives the same answer but its HTML pages are bot-blocked and no PDF was reachable.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "OECD Revenue Statistics in Africa 2025 PDF text: excerpt verbatim (apart from a footnote marker), and the executive-summary 'below 15% in 20 of the 38 countries' sentence is present. 16.1 / 33.9 = 47.5%, so 'less than half' holds. Prompt states unweighted average, 38 countries, and includes social security contributions. Caveat: the 2026 edition (2024 data, Africa 15.8%, OECD 34.1% per the locator) exists but its pages were not reachable; the answer is the same either way. Consider refreshing the figure year once the PDF is reachable. Fix round (coordinator): plain-language pass: prompt simplified, keeping the 38-country average and social security contributions."
+  }
+}

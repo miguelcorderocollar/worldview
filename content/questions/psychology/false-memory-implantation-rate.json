@@ -1,0 +1,45 @@
+{
+  "id": "false-memory-implantation-rate",
+  "tags": [
+    "memory",
+    "suggestion"
+  ],
+  "type": "level",
+  "prompt": "In eight studies, researchers suggested made-up childhood events to adults. What share were judged to have formed a memory of the event, based on what they described?",
+  "options": [
+    "Almost none (under 2%)",
+    "About 10%",
+    "About 30%",
+    "About 70%"
+  ],
+  "answer": 2,
+  "figure": "30.4% classified as false memories (N = 423, eight implantation studies); another 23% accepted the event to some degree",
+  "figure_year": 2017,
+  "explanation": "Re-coding the transcripts of eight implantation studies, 30.4% of participants were classified as having formed a false memory and another 23% accepted the event to some degree. This applies to suggested, plausible childhood events in research settings; it does not mean 30% of everyday memories are false.",
+  "misconception": {
+    "belief": "A vivid memory must be accurate, and a false memory of a whole event cannot be planted by suggestion.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "A mega-analysis of memory reports from eight peer-reviewed false memory implantation studies",
+      "publisher": "Scoboria et al., Memory",
+      "kind": "meta-analysis",
+      "url": "https://doi.org/10.1080/09658211.2016.1260747",
+      "excerpt": "We explored ways of defining false memory based on memory science and developed a reliable coding system that we applied to reports from eight published implantation studies (N = 423). Independent raters coded transcripts using seven criteria: accepting the suggestion, elaboration beyond the suggestion, imagery, coherence, emotion, memory statements, and not rejecting the suggestion. Using this scheme, 30.4% of cases were classified as false memories and another 23% were classified as having accepted the event to some degree.",
+      "locator": "Abstract (PMID 27892833). A mega-analysis (re-coding of raw transcripts), which the authors say is not amenable to standard meta-analysis. No survey of the public's belief about implantation was cited; the misconception direction is argued.",
+      "year": 2017,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "psychology",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Europe PMC abstract (PMID 27892833) re-read: excerpt verbatim; N=423, eight studies, 30.4% and another 23% match. Explanation scoped correctly (suggested plausible childhood events, lab). Concern noted: 30.4% depends on the authors' seven-criterion coding;  the figure rises to 46.1% under favourable conditions (not used). Misconception direction has no cited survey. Options spaced widely (about 10% vs 30%) the correct option is the best-supported. Fix round (coordinator): plain-language pass: prompt simplified and tied to the eight studies behind the 30.4% figure."
+  }
+}

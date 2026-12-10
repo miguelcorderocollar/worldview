@@ -1,0 +1,59 @@
+{
+  "id": "life-expectancy-gap-women-men",
+  "domain": "sex-differences",
+  "tags": [
+    "life-expectancy",
+    "mortality",
+    "un-wpp",
+    "cross-country"
+  ],
+  "type": "level",
+  "prompt": "According to UN estimates for 2023, how much higher was women's life expectancy at birth than men's, worldwide?",
+  "options": [
+    "Under 1 year",
+    "About 2 years",
+    "About 5 years",
+    "About 10 years"
+  ],
+  "answer": 2,
+  "figure": "World life expectancy at birth 75.9 years for women vs 70.5 for men in 2023: a gap of 5.3 years (5.34 from unrounded values; UN WPP 2024)",
+  "figure_year": 2023,
+  "explanation": "Worldwide, women's life expectancy at birth (75.9 years) exceeded men's (70.5) by 5.3 years in 2023. Women had the higher figure in all 237 countries and areas in the UN data, but the gap varies a lot: under half a year in Togo, about 12 years in Russia. Life expectancy is an average over a population, not a prediction for any individual.",
+  "misconception": {
+    "belief": "Men and women now have about the same life expectancy, or the gap is only a year or two.",
+    "direction": "underestimate",
+    "opposite": "Assuming the gap is large everywhere; in two countries (Togo, Nigeria) it is under one year, while in others it is over ten."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "World Population Prospects 2024, Demographic Indicators (medium variant), CSV",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "excerpt": "1,900,a,,,1,1,World,0,World,2,Medium,2023,[…],73.1694,70.5472,75.8857",
+      "locator": "Row Location = World, Time = 2023 (an estimate year; projections start in 2024); the three values are columns LEx, LExMale, LExFemale (life expectancy at birth, both sexes, male, female). Gap 75.8857 − 70.5472 = 5.34 years, computed by us. Country range computed by us from the 237 rows with LocTypeName = Country/Area, Time = 2023: female minus male is positive in all 237, smallest in Togo (62.9226 − 62.5356 = 0.39) and 11.78 in the Russian Federation (79.0375 − 67.2561); war-affected Ukraine (13.30) and State of Palestine (11.81) are higher. Under one year only in Togo and Nigeria (0.57).",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "World Population Prospects 2024: Summary of Results (UN DESA/POP/2024/TR/NO. 9)",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "excerpt": "Because women live longer than men on average, they outnumber men at older ages in almost all populations.",
+      "locator": "Key messages, PDF p. 12. WPP 2024 is the latest edition as of the access date.",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-07-11",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Recomputed from the raw WPP 2024 CSV: World 2023 LEx/LExMale/LExFemale = 73.1694/70.5472/75.8857 (gap 5.34); 237 Country/Area rows all female > male; Togo 0.39 lowest, Russia 11.78, Ukraine 13.30, Palestine 11.81. Summary-of-Results excerpt verbatim on PDF p. 12; WPP 2024 is the latest edition. 5.3 is clearly 'about 5'. Edit: misconception.opposite said 'several countries' are under one year; only two (Togo, Nigeria), so reworded and noted in locator. Descriptive, both errors named, individual caveat present. Misconception not survey-backed."
+  }
+}

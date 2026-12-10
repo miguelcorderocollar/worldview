@@ -1,0 +1,45 @@
+{
+  "id": "maternal-mortality-since-2000",
+  "domain": "health",
+  "tags": [
+    "maternal-health",
+    "who"
+  ],
+  "type": "trend",
+  "prompt": "Worldwide, how did deaths from pregnancy or childbirth per 100,000 live births change from 2000 to 2023?",
+  "options": [
+    "Barely changed",
+    "Fallen by about 40%",
+    "Fallen by about 70%",
+    "Risen by about 40%"
+  ],
+  "answer": 1,
+  "figure": "Maternal mortality ratio down about 40% between 2000 and 2023; 197 per 100,000 live births and about 260,000 deaths in 2023",
+  "figure_year": 2023,
+  "explanation": "The risk of a woman dying from pregnancy or childbirth fell by about 40% between 2000 and 2023. It is still high: about 260,000 women died in 2023, and the ratio is well above the 2030 target of under 70.",
+  "misconception": {
+    "belief": "Dying in childbirth is no less common today than it was a generation ago.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Maternal mortality (fact sheet)",
+      "publisher": "World Health Organization",
+      "kind": "un-agency",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/maternal-mortality",
+      "year": 2023,
+      "excerpt": "Between 2000 and 2023, the maternal mortality ratio (MMR, number of maternal deaths per 100 000 live births) dropped by about 40% worldwide.",
+      "locator": "Key facts; page text accessed 2026-12-10. Also in the same page: 'About 260 000 women died during and following pregnancy and childbirth in 2023.' and 'The global MMR in 2023 was 197 per 100 000 live births'. Estimates from UN MMEIG 'Trends in maternal mortality 2000 to 2023'. Source uses non-breaking spaces in numbers.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw WHO fact sheet HTML: 'dropped by about 40% worldwide' (2000-2023), 197 per 100 000, 260 000 deaths, target below 70 by 2030 all present. Sub-Saharan Africa also fell 40%, so no regional reversal. Fix round (coordinator): plain-language pass: prompt: maternal mortality ratio in plain words, end year stated."
+  }
+}

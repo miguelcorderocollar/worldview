@@ -1,0 +1,45 @@
+{
+  "id": "africa-share-of-world-population",
+  "domain": "demography",
+  "tags": [
+    "africa",
+    "population-structure"
+  ],
+  "type": "level",
+  "prompt": "Roughly what share of the world's population lives in Africa today?",
+  "options": [
+    "About 9%",
+    "About 14%",
+    "About 19%",
+    "About 25%"
+  ],
+  "answer": 2,
+  "figure": "1,515 million of 8,162 million people in mid-2024, about 18.6%",
+  "figure_year": 2024,
+  "explanation": "Africa is home to about one in five people (18.6% in mid-2024), well under a quarter of the world's population.",
+  "misconception": {
+    "belief": "Africa holds a quarter or more of humanity already, or only a small fraction of it.",
+    "direction": "other"
+  },
+  "sources": [
+    {
+      "title": "World Population Prospects 2024: Demographic Indicators, medium variant (CSV)",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "Location=Africa; Variant=Medium; Time=2024; TPopulation1July=1515140.849 […] Location=World; Variant=Medium; Time=2024; TPopulation1July=8161972.572",
+      "locator": "CSV column TPopulation1July (total population on 1 July, thousands), rows for Location 'Africa' (LocID 903, geographic region) and 'World' (LocID 900), Time 2024. Share computed: 1,515,140.849 / 8,161,972.572 = 18.6%."
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw CSV Africa 1,515,140.849 / World 8,161,972.572 = 18.56%, recomputed. 19% nearest option, others >=4 points away. Africa is the UN geographic region incl. North Africa, as the prompt implies."
+  }
+}

@@ -9,7 +9,7 @@
     "gender-similarities"
   ],
   "type": "level",
-  "prompt": "A 2015 review pooled 106 meta-analyses covering 386 measured psychological differences between males and females (cognition, personality, social behaviour, well-being). What share of those differences were small or very small?",
+  "prompt": "A 2015 review combined 106 research summaries on differences between males and females, including in thinking, personality, social behaviour and well-being. What share of the 386 differences were rated small or very small?",
   "options": [
     "About 15%",
     "About 50%",
@@ -64,6 +64,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Verified Zell et al. 2015, Hyde 2005 and Su et al. 2009 excerpts verbatim against the PubMed abstracts (via Europe PMC; the Zell excerpt uses a marked [...] ellipsis). Recomputed overlap at d = 0.21: 2Φ(−0.105) ≈ 91.6%, correct. Zell 2015 is the largest metasynthesis of its kind and the answer is a fact about it, so 85% is the only defensible option (15/50 far off). Wider literature: the main critiques (Del Giudice et al. on multivariate D, e.g. Morris 2016 D = 1.61 for interests; Zell's generous 'small' band up to d = 0.35) do not change the share but do qualify the takeaway, so the explanation now says so. Also clarified that d = 0.93 comes from a separate meta-analysis, not from the 386 effects. causal_claim none is honest."
+    "checker_notes": "Verified Zell et al. 2015, Hyde 2005 and Su et al. 2009 excerpts verbatim against the PubMed abstracts (via Europe PMC; the Zell excerpt uses a marked [...] ellipsis). Recomputed overlap at d = 0.21: 2Φ(−0.105) ≈ 91.6%, correct. Zell 2015 is the largest metasynthesis of its kind and the answer is a fact about it, so 85% is the only defensible option (15/50 far off). Wider literature: the main critiques (Del Giudice et al. on multivariate D, e.g. Morris 2016 D = 1.61 for interests; Zell's generous 'small' band up to d = 0.35) do not change the share but do qualify the takeaway, so the explanation now says so. Also clarified that d = 0.93 comes from a separate meta-analysis, not from the 386 effects. causal_claim none is honest. Fix round (coordinator): plain-language pass: prompt: 'meta-analyses' in plain words; ratings attributed to the review."
   }
 }

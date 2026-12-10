@@ -1,0 +1,48 @@
+{
+  "id": "violence-homicide-victims-male-share",
+  "domain": "violence",
+  "tags": [
+    "homicide",
+    "sex",
+    "global"
+  ],
+  "type": "level",
+  "prompt": "Worldwide, about what share of homicide victims are men and boys?",
+  "options": [
+    "About 50%",
+    "About 65%",
+    "About 80%",
+    "About 95%"
+  ],
+  "answer": 2,
+  "figure": "81% of homicide victims were male, 19% female (2021)",
+  "figure_year": 2021,
+  "explanation": "Men and boys are 81% of homicide victims, but women are 66% of victims of intimate partner killings and 54% of killings in the home. These are group shares, not a statement about any one person's risk.",
+  "misconception": {
+    "belief": "Homicide victims are split roughly evenly between men and women.",
+    "direction": "underestimate",
+    "opposite": "Believing that homicide is overwhelmingly a male problem so women face no serious lethal risk, ignoring that most killings in the home and by partners have female victims."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Fifty-two people lost their lives to homicide globally every hour in 2021, says new report from UNODC (press release, Global Study on Homicide 2023)",
+      "publisher": "UNODC",
+      "kind": "un-agency",
+      "url": "https://unodc.org/unodc/press/releases/2023/December/fifty-two-people-lost-their-lives-to-homicide-globally-every-hour-in-2021--says-new-report-from-unodc.html",
+      "excerpt": "Men are the most likely victims and perpetrators of homicide, constituting 81 per cent of all homicide victims and 90 per cent of suspects brought into formal contact with police for homicide.",
+      "locator": "Section 'Men account for 81 per cent of homicide victims, but women are more likely to be killed by family members or intimate partners' (the 54 and 66 per cent figures are in the following sentences)",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "UNODC excerpt and the 54%/66%/19% figures confirmed in the raw HTML. Edit: set sensitive=true (it is a measured sex difference, so the strict tier applies; the UN-agency source, opposite error and causal_claim=none were already present). Wording is descriptive and the explanation warns against reading group shares as individual risk. Another option is not defensible (81% vs 65%/95%). Single source is acceptable at un-agency tier but a second (e.g. the Global Study PDF) would be better; no perception survey located.",
+    "checker_verdict": "pass-with-edits"
+  }
+}

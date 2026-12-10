@@ -5,7 +5,7 @@
     "global-trends"
   ],
   "type": "trend",
-  "prompt": "Since 1990, what has happened to the share of the world's population living in extreme poverty (on less than the World Bank's international poverty line, now $3 a day)?",
+  "prompt": "How does the World Bank estimate the global share living on less than $3 a day changed from 1990 to 2026, after adjusting for differences in local prices?",
   "options": [
     "It has risen",
     "It is about the same",
@@ -60,6 +60,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "Verified verbatim: World Bank overview sentence (2.3 billion to 811 million, under $3/day); PPP report sentence (811 million, 1 in 10, unchanged since 2019); WDI definition text via API metadata; World 1990 population 5,298,962,018 via World Bank API, so 2.3bn is about 43%. Share fell 43% to 10%, so 'more than half' is clearly separated from 'a quarter'. $3.00 (2021 PPP) line stated in prompt and figure. Edit: report title comma. Note the 2026 value is a nowcast; the third source excerpt is generic metadata with the data in the locator."
+    "checker_notes": "Verified verbatim: World Bank overview sentence (2.3 billion to 811 million, under $3/day); PPP report sentence (811 million, 1 in 10, unchanged since 2019); WDI definition text via API metadata; World 1990 population 5,298,962,018 via World Bank API, so 2.3bn is about 43%. Share fell 43% to 10%, so 'more than half' is clearly separated from 'a quarter'. $3.00 (2021 PPP) line stated in prompt and figure. Edit: report title comma. Note the 2026 value is a nowcast; the third source excerpt is generic metadata with the data in the locator. Fix round (coordinator): plain-language pass: prompt simplified, with the end year and price adjustment stated. Re-check (Codex): World Bank overview and 2026 Poverty, Prosperity, and Planet report confirm the $3 line and 2.3 billion to 811 million. The 2026 value is a World Bank estimate, now explicit in the prompt."
   }
 }

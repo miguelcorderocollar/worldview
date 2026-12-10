@@ -1,0 +1,49 @@
+{
+  "id": "reading-below-baseline-boys-vs-girls",
+  "domain": "sex-differences",
+  "tags": [
+    "pisa",
+    "reading",
+    "low-performance",
+    "education"
+  ],
+  "type": "level",
+  "prompt": "On average across OECD countries in PISA 2025, 25% of 15-year-old girls fell below the basic reading level the OECD uses as a baseline. What share of boys did?",
+  "options": [
+    "About 15%",
+    "About 25%, the same as girls",
+    "About 37%",
+    "About 60%"
+  ],
+  "answer": 2,
+  "figure": "37% of boys vs 25% of girls below baseline reading proficiency (Level 2), OECD average, PISA 2025",
+  "figure_year": 2025,
+  "explanation": "Across OECD countries, 37% of boys and 25% of girls scored below Level 2, PISA’s baseline for reading, and a higher share of boys fell below it in 84 of 89 countries and economies with comparable data. Most boys (about 63%) still reached the baseline. In maths, the average gap was smaller and ran the other way, with 33% of boys and 36% of girls below the maths baseline.",
+  "misconception": {
+    "belief": "That boys and girls read about equally well at 15, so about as many boys as girls fall below the basic level.",
+    "direction": "underestimate",
+    "opposite": "Picturing most boys as poor readers: about 63% of boys reached the baseline, and in mathematics slightly more girls than boys fell below it."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "PISA 2025 Results (Volume I): Future-Ready Students",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/pisa-2025-results-volume-i_5265bfb1/73451bc5-en.pdf",
+      "excerpt": "In reading, differences are more pronounced: boys performed significantly worse than girls. On average across OECD countries in PISA 2025, 37% of boys and 25% of girls did not attain the baseline level of proficiency in reading. In 84 out of 89 countries and economies with comparable data, a larger share of boys than girls are low performers in reading; in Montenegro, Greece, the Palestinian Authority and Croatia (in ascending order) this difference is larger than 20 percentage points (Table I.B1.2c.15).",
+      "locator": "Chapter 2, 'Gender and low performance', printed p. 133 (PDF p. 135), Table I.B1.2c.15 and Figure I.2.20. Mathematics comparison in the next paragraph, Table I.B1.2c.16. Level 2 definition on printed p. 77 (PDF p. 79). The share of boys reaching Level 2 or above is the complement of 37% (about 63%).",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "Fix round (coordinator): reworked from reading-gap-boys-above-average-girl, which failed cross-vendor review (its 38% of boys above the girls' mean came from an equal-spread normal model, while OECD reports more spread among boys); the new question asks for a share the OECD reports directly (37% of boys vs 25% of girls below baseline reading proficiency, PISA 2025 Vol. I p. 135, verified verbatim in the PDF text), with options 15/25/37/60% so only one is defensible; needs a fresh adversarial check. Re-check (Codex): The publisher's 377-page PDF (DOI 10.1787/73451bc5-en) downloaded directly with a browser user agent. The complete excerpt matches local pdftotext after folding whitespace. PDF pp. 79 and 135 confirm Level 2, 37% versus 25%, 84 of 89 and maths 33% versus 36%; about 63% is the complement of 37%. The nearest distractor is 12 percentage points away. The reading pattern varies across systems and the smaller maths gap goes the other way on the OECD average. The explanation addresses both reading errors and makes no causal claim. The gap matters for education; the proposed misconception is plausible but has no direct perception survey here.",
+    "checker_verdict": "pass-with-edits"
+  }
+}

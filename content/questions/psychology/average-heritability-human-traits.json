@@ -5,7 +5,7 @@
     "twin-studies"
   ],
   "type": "level",
-  "prompt": "Across virtually all published twin studies of human traits, what was the average heritability, meaning the share of the variation between people in a population that is statistically associated with genetic differences?",
+  "prompt": "Scientists study twins to estimate how much of the differences between people (in height, personality, health and so on) go along with differences in their genes. Averaged over nearly every trait twin studies have measured, how much is that?",
   "options": [
     "About 10%",
     "About 25%",
@@ -15,7 +15,7 @@
   "answer": 2,
   "figure": "49% average reported heritability across 17,804 traits (2,748 publications)",
   "figure_year": 2015,
-  "explanation": "A meta-analysis of virtually all twin studies found average heritability of 49%. Heritability describes variation between people in a population, not how much of any one person's traits is genetic, and it varies a lot between traits.",
+  "explanation": "A meta-analysis of virtually all twin studies, covering 17,804 traits, found an average heritability of 49%: about half of the differences between people were statistically associated with differences in their genes. Heritability describes variation between people in a population, not how much of any one person's traits is genetic, and it varies a lot between traits.",
   "misconception": {
     "belief": "Traits are mostly shaped by environment alone, or mostly fixed by genes.",
     "direction": "other"

@@ -1,0 +1,45 @@
+{
+  "id": "aids-deaths-since-2004-peak",
+  "domain": "health",
+  "tags": [
+    "hiv",
+    "unaids"
+  ],
+  "type": "trend",
+  "prompt": "Worldwide, how has the number of people dying each year from AIDS-related illnesses changed since its peak in 2004?",
+  "options": [
+    "Fallen by about a quarter",
+    "Fallen by about half",
+    "Fallen by about 75%",
+    "Risen"
+  ],
+  "answer": 2,
+  "figure": "AIDS-related deaths down 73% since the 2004 peak: about 570,000 in 2025 versus 2.1 million in 2004",
+  "figure_year": 2025,
+  "explanation": "Annual AIDS-related deaths have fallen by about three quarters since 2004, from 2.1 million to around 570,000. Roughly 570,000 deaths a year is still large.",
+  "misconception": {
+    "belief": "AIDS deaths are still rising or have not improved much.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Global HIV & AIDS statistics: Fact sheet",
+      "publisher": "UNAIDS",
+      "kind": "un-agency",
+      "url": "https://www.unaids.org/en/resources/fact-sheet",
+      "year": 2025,
+      "excerpt": "AIDS-related deaths have been reduced by 73% since the peak in 2004 and by 57% since 2010. In 2025, around 570 000 [430 000–780 000] people died from AIDS-related illnesses worldwide, compared to 2.1 million [1.6 million–3.0 million] people in 2004",
+      "locator": "Section 'AIDS-related deaths'; accessed 2026-12-10. Estimates carry uncertainty ranges shown in brackets; the 2004 and 2025 ranges do not overlap. Corroborated by WHO HIV fact sheet: 'In 2025, an estimated 570 000 people died from HIV-related causes'. Source uses non-breaking spaces in numbers.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Raw UNAIDS fact sheet HTML (the site blocks some user agents; fetched with plain curl): excerpt verbatim, 73% since 2004, 570 000 vs 2.1 million, ranges do not overlap. Recomputed 570/2100 = -73%. WHO HIV corroboration not re-opened."
+  }
+}

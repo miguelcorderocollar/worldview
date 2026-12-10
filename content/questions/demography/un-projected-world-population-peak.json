@@ -1,0 +1,45 @@
+{
+  "id": "un-projected-world-population-peak",
+  "domain": "demography",
+  "tags": [
+    "projections",
+    "population-peak"
+  ],
+  "type": "level",
+  "prompt": "What does the UN's main 2024 projection say will happen to world population this century?",
+  "options": [
+    "It has already peaked, at about 8 billion",
+    "It will peak at about 9 billion around 2050",
+    "It will peak at about 10.3 billion in the mid-2080s, then decline slightly",
+    "It will keep growing past 12 billion by 2100"
+  ],
+  "answer": 2,
+  "figure": "Peak of about 10.3 billion in the mid-2080s (up from 8.2 billion in 2024), then 10.2 billion by 2100",
+  "figure_year": 2084,
+  "explanation": "The UN projects that world population will keep growing for another 50 or 60 years, peak at about 10.3 billion in the mid-2080s and then start to fall slowly. There is real uncertainty: the UN puts the chance of a peak this century at 80 per cent.",
+  "misconception": {
+    "belief": "Population will keep exploding without limit, or it is already about to stop growing.",
+    "direction": "other"
+  },
+  "sources": [
+    {
+      "title": "World Population Prospects 2024: Summary of Results",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "The world’s population is expected to continue growing over the coming 50 or 60 years, reaching a peak of around 10.3 billion people in the mid-2080s, up from 8.2 billion in 2024.",
+      "locator": "Key messages, p. VI; Chapter I, first paragraph (PDF p. 17). 80 per cent probability of a peak this century: same paragraph."
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "2026-12-10 check. Read WPP2024 Summary PDF text: excerpt verbatim (Key messages); 10.3bn mid-2080s, 8.2bn 2024, 10.2bn by 2100 and 80 per cent peak probability all in the text; raw CSV max world population is 2084 (10,289,315 thousand). Distractors clearly separated; uncertainty stated in explanation. Fix round (coordinator): plain-language pass: prompt: 'medium projection' replaced by 'main projection'."
+  }
+}

@@ -6,7 +6,7 @@
     "gapminder"
   ],
   "type": "trend",
-  "prompt": "Since 1990, how has the global under-five mortality rate (the share of children who die before their fifth birthday) changed?",
+  "prompt": "Worldwide, how did a newborn's chance of dying before their fifth birthday change from 1990 to 2024?",
   "options": [
     "Barely changed",
     "Fallen by about a quarter",
@@ -50,6 +50,6 @@
   "pipeline": {
     "batch": "2026-12-pilot",
     "checker_verdict": "pass-with-edits",
-    "checker_notes": "4.9 million excerpt confirmed verbatim on the UNICEF/WHO release (18 March 2026). The key-facts PDF is behind bot protection (403), so the 60% excerpt was verified verbatim in the full UN IGME 2025 report text (mirror copy): 'At the global level, child survival has made remarkable gains, declining 60% since 1990 – but most progress occurred before 2015.' The full report also states U5MR 'declined by approximately 60 per cent' since 1990. 'About 60%' is clearly separated from a quarter and 90%. Page 5 locator not independently confirmed."
+    "checker_notes": "4.9 million excerpt confirmed verbatim on the UNICEF/WHO release (18 March 2026). The key-facts PDF is behind bot protection (403), so the 60% excerpt was verified verbatim in the full UN IGME 2025 report text (mirror copy): 'At the global level, child survival has made remarkable gains, declining 60% since 1990 – but most progress occurred before 2015.' The full report also states U5MR 'declined by approximately 60 per cent' since 1990. 'About 60%' is clearly separated from a quarter and 90%. Page 5 locator not independently confirmed. Fix round (coordinator): plain-language pass: prompt: under-five mortality rate in plain words, end year stated."
   }
 }

@@ -1,0 +1,46 @@
+{
+  "id": "oecd-government-spending-share-of-gdp",
+  "domain": "government",
+  "tags": [
+    "global",
+    "oecd",
+    "public-spending"
+  ],
+  "type": "level",
+  "prompt": "On average across OECD countries, what share of GDP (the economy's yearly output) did government spending at all levels, including social security funds, make up in 2023?",
+  "options": [
+    "About 15%",
+    "About 25%",
+    "About 43%",
+    "About 60%"
+  ],
+  "answer": 2,
+  "figure": "OECD average general government expenditure 42.6% of GDP in 2023 (peak of 48.3% in 2020)",
+  "figure_year": 2023,
+  "explanation": "Across OECD countries, government spending at all levels averaged 42.6% of GDP in 2023, down from a pandemic-era peak of 48.3% in 2020. In OECD countries that are also EU members it averaged 49.3% in 2024.",
+  "misconception": {
+    "belief": "Governments in rich countries spend only a small share of national income (around a quarter or less).",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Government at a Glance 2025, indicator 'General government expenditures'",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/government-at-a-glance-2025_70e14c6c/0efd0bcd-en.pdf",
+      "year": 2023,
+      "excerpt": "General government expenditures across the OECD averaged 42.6% of GDP in 2023 (Figure 15.1), confirming a declining trend after the 2020 peak at 48.3% of GDP due to the large-scale fiscal stimuluses deployed by governments to counteract the effects of the COVID-19 pandemic on their economies (Figure 15.2).",
+      "locator": "Chapter 15 (general government expenditures), PDF p. 196; also 'On average public spending in OECD countries that are also EU members was at 49.3% of GDP in 2024, above the OECD average'. Read from the official OECD PDF (oecd.org HTML pages are bot-blocked). General government = central, state and local governments and social security funds.",
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Verified in the official OECD PDF text: 42.6% in 2023, 2020 peak 48.3%, EU-member OECD average 49.3% in 2024 (excerpt verbatim; the Figure 15.2 parenthetical is in the text). 'About 43%' is clearly separated from 25% and 60%. Government at a Glance 2025 is the latest edition (biennial). The prompt defines general government. Fix round (coordinator): plain-language pass: prompt simplified, keeping all levels of government and social security funds."
+  }
+}

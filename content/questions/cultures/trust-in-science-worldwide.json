@@ -1,0 +1,59 @@
+{
+  "id": "trust-in-science-worldwide",
+  "domain": "cultures",
+  "tags": [
+    "trust",
+    "science",
+    "wellcome-global-monitor",
+    "gallup"
+  ],
+  "type": "level",
+  "prompt": "In Wellcome's 2025 survey of 140 countries, what share of people aged 15 and over said they trust science \"a lot\" or \"some\"? Each country counts in proportion to its population aged 15+.",
+  "options": [
+    "About 30%",
+    "About 50%",
+    "About 70%",
+    "About 90%"
+  ],
+  "answer": 2,
+  "figure": "70% trust science 'a lot' (26%) or 'some' (44%); 15% 'not much', 6% 'not at all' (population-weighted, 140 countries, 2025)",
+  "figure_year": 2025,
+  "explanation": "About seven in ten people trust science at least somewhat, but only about a quarter trust it 'a lot'. In the 108 countries surveyed in 2018, 2020 and 2025, 72% trusted science at least somewhat in 2025 (75% without China, whose survey method changed), and the share trusting it 'a lot' fell in all 14 world regions after 2020. Levels vary widely: in 16 countries half or more trust science 'a lot', in others fewer than one in ten.",
+  "misconception": {
+    "belief": "Trust in science has collapsed since the pandemic, so most people now distrust it.",
+    "direction": "too-pessimistic",
+    "opposite": "Assuming trust in science is near universal, when about one in five say they trust it 'not much' or 'not at all' and strong trust ('a lot') fell after 2020."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Wellcome Global Monitor 2026",
+      "publisher": "Wellcome / Gallup",
+      "kind": "values-survey",
+      "url": "https://cms.wellcome.org/sites/default/files/2026-10/Wellcome-Global-Monitor-2026.pdf",
+      "excerpt": "Across all 140 countries surveyed in 2025, 70% of people reported having either ‘a lot’ of trust in science (26%) or ‘some’ trust in science (44%). Around one in five said they trusted science either ‘not much’ (15%) or ‘not at all’ (6%).",
+      "locator": "PDF p. 15, section 1.1 (Figure 1.1; Q: \"In general, would you say that you trust science a lot, some, not much, or not at all?\"). Same page: 'In 16 countries, half or more of the population had ‘a lot’ of trust in science' and 'less than one in 10 people reported having ‘a lot’ of trust' in Togo, North Macedonia, Somalia, Georgia and Pakistan. PDF p. 14, key finding 1.2: 'The proportion of people who trust science ‘a lot’ fell in all 14 global regions between 2020 and 2025.' (trend on the 108 countries in all three waves). PDF p. 12: estimates are population-weighted, some charts exclude don't know; China's 2025 sample was a non-probability online panel. PDF p. 16: 'Whether or not China is included, however, there has been a decline in those who trust science ‘a lot’ between 2020 and 2025'. The report does not give the 2025 140-country figure excluding China. Robustness: Figure 1.3 (PDF p. 16, 108 countries in all three waves, excluding China) gives 31% 'a lot' and 44% 'some' in 2025, so 75%; Figure 1.2 (108 countries incl. China) 27% + 45% = 72%. Don't know/refused (about 9–10%) is in the denominator. PDF p. 11: 'To ensure comparability over time, trend analyses only used data from the 108 countries that were included in all three waves of fieldwork (2018, 2020 and 2025).' Key finding 1.1 (PDF p. 14): 'In 2025, 72% of people reported ‘some’ or ‘a lot’ of trust in science' (108-country panel).",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Wellcome Global Monitor 2026: Technical report",
+      "publisher": "Wellcome / Gallup",
+      "kind": "values-survey",
+      "url": "https://cms.wellcome.org/sites/default/files/2026-10/wellcome-global-monitor-2026-technical-report.pdf",
+      "excerpt": "All results, with the exception of the multilevel modelling and the cross-country Gini correlation, presented in the Wellcome Global Monitor report were weighted by the population aged 15+ of the countries included in the analysis. This process gave more populated countries more weight than less populated countries.",
+      "locator": "PDF p. 15, 'Presentation of cross-country results' (PDF line breaks replaced by spaces).",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-31",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Excerpt verbatim in the raw PDF text (p. 15). Item wording, 16 countries with half or more 'a lot', the five under-10% countries, 'fell in all 14 global regions' (p. 14), population weighting and China's 2025 non-probability panel (p. 12) and the 'Whether or not China' sentence (p. 16) all confirmed. Recomputed robustness: ex-China (Fig. 1.3, 108 countries) 75%, incl. China 72%, DK dropped about 77%; all closest to 'About 70%'. Edit: the prompt now says the figure is a population-weighted share of people across the 140 countries, so it is not read as a median country (the rest of the batch asks for medians). Locator adds the robustness figures. Both errors named; causal_claim none correct. Misconception ('trust has collapsed') has no survey backing. Fix round (coordinator): prompt now says 'people aged 15 and over' with each country counted by its 15+ population (technical report p. 15 added as a source); explanation identifies the 108-country three-wave panel behind the trend claims (72% in 2025, 75% without China) instead of mixing it with the 140-country headline; 26% + 44% = 70% re-checked."
+  }
+}

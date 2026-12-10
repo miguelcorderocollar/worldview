@@ -1,0 +1,46 @@
+{
+  "id": "upper-secondary-completion-2024",
+  "tags": [
+    "school-completion",
+    "sdg4"
+  ],
+  "type": "level",
+  "prompt": "According to the UN, what share of young people worldwide finished upper secondary school (the last stage of high school) in 2024?",
+  "options": [
+    "About 25%",
+    "About 40%",
+    "About 60%",
+    "About 80%",
+    "About 95%"
+  ],
+  "answer": 2,
+  "figure": "61% global upper-secondary completion rate (2024), up from 53% in 2015",
+  "figure_year": 2024,
+  "explanation": "The global upper-secondary completion rate was 61% in 2024, up from 53% in 2015. In sub-Saharan Africa it was just 28%.",
+  "misconception": {
+    "belief": "Finishing secondary school is the norm worldwide.",
+    "direction": "too-optimistic"
+  },
+  "sources": [
+    {
+      "title": "The Sustainable Development Goals Report 2026: Goal 4, Quality education",
+      "publisher": "United Nations (UN DESA / UNSD)",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/report/2026/Goal-04/",
+      "excerpt": "Between 2015 and 2024, completion rates rose across all levels of education: from 85 to 88 per cent for primary, 75 to 78 per cent for lower secondary and 53 to 61 per cent for upper secondary. Though this trend is encouraging on a global level, other signals point to large and persistent disparities. In sub-Saharan Africa, only 68 per cent of children complete primary education, 47 per cent complete lower secondary, and just 28 per cent complete upper secondary.",
+      "locator": "Section \"While more children and youth are completing school, 273 million still lack access to education\"; the page reports 'completion rates' without defining them",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2027-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass",
+    "checker_notes": "Raw HTML of unstats.un.org SDG Report 2026 Goal 4 re-read: excerpt verbatim (53 to 61 per cent upper secondary; sub-Saharan Africa 28 per cent). Completion rate undefined on page (flagged). Option 60% clearly separated from 40% and 80%. Same source as the out-of-school question, so the two are not independent. No duplicate among existing education files (girls-primary-completion, learning-poverty, adult-literacy cover other topics). Fix round (coordinator): plain-language pass: prompt simplified; the proposed cohort definition was not added because the cited SDG page does not define the rate."
+  }
+}

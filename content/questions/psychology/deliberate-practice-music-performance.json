@@ -1,0 +1,66 @@
+{
+  "id": "deliberate-practice-music-performance",
+  "tags": [
+    "expertise",
+    "practice",
+    "music"
+  ],
+  "type": "level",
+  "prompt": "In reviews of music studies, how much of the variation in musicians’ performance was statistically linked to how much structured practice they had done?",
+  "options": [
+    "Almost none (under 5%)",
+    "About a fifth to two-fifths",
+    "About two-thirds to four-fifths",
+    "Nearly all (over 90%)"
+  ],
+  "answer": 1,
+  "figure": "23% of variance in music performance after the 2018 corrigendum (21% originally; Macnamara et al. 2014); r = 0.61, 13 studies, N = 788 (Platz et al. 2014)",
+  "figure_year": 2014,
+  "explanation": "Practice matters a lot in music, but the best meta-analytic estimate is that deliberate practice accounts for about a fifth to a quarter of the variance in performance (21% as first published, 23% in the 2018 correction), leaving most of it unexplained. A separate music meta-analysis found a correlation of r = 0.61 with practice (about 37% of variance), so estimates depend on what counts as practice.",
+  "misconception": {
+    "belief": "Hours of deliberate practice almost fully explain who becomes an expert musician.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Deliberate practice and performance in music, games, sports, education, and professions: a meta-analysis",
+      "publisher": "Macnamara, Hambrick & Oswald, Psychological Science",
+      "kind": "meta-analysis",
+      "url": "https://doi.org/10.1177/0956797614535810",
+      "excerpt": "We found that deliberate practice explained 26% of the variance in performance for games, 21% for music, 18% for sports, 4% for education, and less than 1% for professions. We conclude that deliberate practice is important, but not as important as has been argued.",
+      "locator": "Abstract (PMID 24986855), text from Europe PMC/PubMed. The abstract still shows the original 21%. The 2018 corrigendum (Psychol Sci 29(7):1202-1204, doi 10.1177/0956797618769891; PMID 29733772) corrects a sample-size adjustment and reports music as 23% (r = .48), up from 21% (r = .46), overall r .35 to .38, with 'no impact whatsoever on the substance of our findings'. Corrigendum read as PDF text (Table 1, music row).",
+      "year": 2014,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Corrigendum: Deliberate Practice and Performance in Music, Games, Sports, Education, and Professions: A Meta-Analysis",
+      "publisher": "Macnamara, Hambrick & Oswald, Psychological Science",
+      "kind": "meta-analysis",
+      "url": "https://doi.org/10.1177/0956797618769891",
+      "excerpt": "the changes had no impact whatsoever on the substance of our findings and conclusions.",
+      "locator": "Corrigendum text and Table 1, row 'Variance in performance explained by deliberate practice for music': originally 21% (r– = .46, p < .001), corrected 23% (r– = .48, p < .001) using the Cheung and Chan (2004, 2008) adjustment. The Table 1 row is split across lines in the PDF text, so only the sentence above is quoted verbatim. Read from a PDF copy hosted by Purdue (hhs.purdue.edu skill-learning-and-performance-lab); the SAGE page is bot-blocked.",
+      "year": 2018,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "The influence of deliberate practice on musical achievement: a meta-analysis",
+      "publisher": "Platz, Kopiez, Lehmann & Wolf, Frontiers in Psychology",
+      "kind": "meta-analysis",
+      "url": "https://doi.org/10.3389/fpsyg.2014.00646",
+      "excerpt": "A final sample size of 13 studies (total N = 788) was carefully extracted to satisfy the following criteria: reported durations of task-specific accumulated practice as predictor variables and objectively assessed musical achievement as the target variable. We identified an aggregated effect size of r c = 0.61; 95% CI [0.54, 0.67] for the relationship between task-relevant practice (which by definition includes DP) and musical achievement.",
+      "locator": "Abstract (PMID 25018742). r = 0.61 squares to about 0.37 of variance (derived, not stated in the abstract); this measure includes all task-relevant practice, not only deliberate practice as strictly defined.",
+      "year": 2014,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "psychology",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Abstracts re-read from Europe PMC (Macnamara 2014 PMID 24986855: 21% for music; Platz PMID 25018742: 13 studies, N=788, rc=0.61 CI .54-.67; excerpts verbatim). Read the 2018 corrigendum PDF: it changes music from 21% to 23% (r .46 to .48), so the figure was out of date; edited figure/explanation and added the corrigendum as a source. Answer unchanged ('a fifth to two-fifths' contains 21-23% and 37%; other options far away). Representativeness: the two music meta-analyses disagree mostly on operationalisation (Platz r is attenuation-corrected, includes all task-relevant practice); Ericsson's critique that the studies are not true deliberate practice and Hambrick et al.'s reply (about one third of reliable variance) are in the literature but not cited; wording 'can be statistically accounted for' avoids a causal claim. Not checked: Macnamara & Maitra 2019 violin replication. Fix round (coordinator): plain-language pass: prompt simplified, keeping 'explained' (share of variance) and the definition of deliberate practice. Re-check (Codex): Restored the statistical association wording. The reviews estimate variance accounted for and do not identify how much deliberate practice caused."
+  }
+}

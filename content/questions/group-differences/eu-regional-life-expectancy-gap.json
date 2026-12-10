@@ -1,0 +1,48 @@
+{
+  "id": "eu-regional-life-expectancy-gap",
+  "domain": "group-differences",
+  "tags": [
+    "life-expectancy",
+    "europe",
+    "regions"
+  ],
+  "type": "level",
+  "prompt": "In 2024, how many years separated the EU regions with the highest and lowest life expectancy at birth, using Eurostat's regional figures?",
+  "options": [
+    "About 3 years",
+    "About 6 years",
+    "About 12 years",
+    "About 20 years"
+  ],
+  "answer": 2,
+  "figure": "11.8 years: 85.7 years in Comunidad de Madrid vs 73.9 years in Severozapaden (2024, EU NUTS 2 regions, Eurostat)",
+  "figure_year": 2024,
+  "explanation": "Eurostat puts life expectancy at birth at 85.7 years in Comunidad de Madrid and 73.9 years in Severozapaden in 2024, a gap of almost 12 years, against an EU average of 81.5. The extremes are not typical: four regions reached 85 years or more, and the five lowest, all in Bulgaria, Hungary or France's Mayotte, were between 73.9 and 75.4 years.",
+  "misconception": {
+    "belief": "That life expectancy is broadly similar across the EU, with regional differences of a year or two. No survey measuring this guess was found; the direction is argued.",
+    "direction": "underestimate",
+    "opposite": "Picturing two separate Europes: the 12-year gap is between the two extremes, and most regions sit far closer to the EU average of 81.5 years; only five regions were below 75.5 years."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "EU life expectancy increases again and hits 81.5 years",
+      "publisher": "Eurostat",
+      "kind": "national-statistics",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260313-3",
+      "excerpt": "In 2024, life expectancy at birth in the EU was 81.5 years, indicating a 0.1-year increase from 2023. […] At regional level, 4 regions reached life expectancy of 85 years or above: the Spanish region of Comunidad de Madrid, with 85.7 years, and the Italian regions of Provincia Autonoma di Trento and Provincia Autonoma di Bolzano/Bozen and the Swedish capital region of Stockholm, all with 85.0 years. Conversely, among the 5 EU regions with the lowest life expectancy at birth, 3 were in Bulgaria: Severozapaden (73.9 years), Severen tsentralen (74.9 years), and Severoiztochen (75.4 years). The other 2 were Mayotte in France (74.5 years) and Észak-Magyarország in Hungary (75.1 years).",
+      "locator": "Eurostat news item of 13 March 2026, first paragraph and section 'Highest life expectancy in Comunidad de Madrid'; paragraph break between the two regional paragraphs joined with a space. Regions are NUTS 2. Gap computed by us: 85.7 − 73.9 = 11.8 years. Subgroup check against dataset demo_r_mlifexp (EU NUTS 2 regions only, 2024, read through the Eurostat API on 2026-12-10, dataset updated 13 November 2026): men 70.1 (Severozapaden) to 83.5 (Stockholm), a 13.4-year gap; women 76.3 (Mayotte) or 78.0 (Severozapaden) to 87.9 (Comunidad de Madrid), a 9.9–11.6-year gap. The answer 'about 12 years' holds for both sexes against the other options. The same dataset confirms that the next-lowest regions after the five named were at 75.5 years (Észak-Alföld, Nord-Est), so exactly five EU regions were below 75.5 years. The same dataset puts 160 of the 244 EU NUTS 2 regions within 2 years of the EU average (79.5–83.5 years), supporting 'most regions sit far closer to the EU average'.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-03-31",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Excerpt verified verbatim against the raw HTML of the Eurostat news item of 13 March 2026 (first paragraph and 'Highest life expectancy in Comunidad de Madrid' section). Re-queried demo_r_mlifexp through the Eurostat API (2024, age Y_LT1, updated 2026-11-13): total 85.7 (ES30) and 73.9 (BG31), gap 11.8; men 70.1–83.5 (13.4), women 76.3/78.0–87.9 (9.9–11.6); exactly 5 EU NUTS 2 regions below 75.5. The answer 'about 12 years' holds for both sexes. Edit: added to the locator the dataset count (160 of 244 regions within 2 years of the EU average) behind the 'most regions' claim in the opposite error, which no cited text supported. Both errors named (uniform Europe / two Europes); causal_claim none is honest (no cause asserted). Misconception is argued, not measured. Fix round (coordinator): plain-language pass: prompt leads with the gap; region names stay in the explanation."
+  }
+}

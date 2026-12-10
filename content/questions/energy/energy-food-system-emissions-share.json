@@ -1,0 +1,57 @@
+{
+  "id": "energy-food-system-emissions-share",
+  "domain": "energy",
+  "tags": [
+    "food",
+    "emissions",
+    "agriculture",
+    "climate"
+  ],
+  "type": "level",
+  "prompt": "Counting everything from farming and land-use change to processing, transport, packaging, retail and waste, roughly what share of global human-caused greenhouse gas emissions comes from the food system?",
+  "options": [
+    "Under 10%",
+    "10% to 19%",
+    "20% to 40%",
+    "More than 50%"
+  ],
+  "answer": 2,
+  "figure": "About one-third: 34% of total GHG emissions in 2015 (18 Gt CO2-eq); IPCC range 21–37% (10.8–19.1 GtCO2-eq per year)",
+  "figure_year": 2015,
+  "explanation": "Food systems, from land-use change and farming through to retail and waste, account for roughly a fifth to over a third of human-caused greenhouse gas emissions, depending on how the system is drawn. One 2015 estimate is 34%; IPCC summarises 21–37%.",
+  "misconception": {
+    "belief": "Food and farming are a small slice of the climate problem compared with energy and transport.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Climate Change 2022: Mitigation of Climate Change, Chapter 12: Cross-sectoral perspectives",
+      "publisher": "IPCC AR6 WGIII",
+      "kind": "ipcc",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter12.pdf",
+      "excerpt": "The SRCCL estimated overall global anthropogenic emissions from food systems to range between 10.8 and 19.1 GtCO2-eq yr –1, equivalent to 21–37% of total anthropogenic emissions",
+      "locator": "Chapter 12, section on sustainable healthy diets (chapter file PDF page 35, around report p. 1279); two-column layout, text read from the PDF. SRCCL = IPCC Special Report on Climate Change and Land (2019).",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Food systems are responsible for a third of global anthropogenic GHG emissions",
+      "publisher": "Crippa et al., Nature Food (EDGAR-FOOD, EU Joint Research Centre)",
+      "kind": "other-official",
+      "url": "https://www.nature.com/articles/s43016-021-00225-9",
+      "excerpt": "In 2015, food-system emissions amounted to 18 Gt CO 2 equivalent per year globally, representing 34% of total GHG emissions.",
+      "locator": "Abstract (the page shows the abstract; the full article is behind a preview). Raw text had 'CO 2' with a space from HTML markup.",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-grow",
+    "checker_notes": "IPCC AR6 WGIII Ch.12 excerpt confirmed in PDF text (two-column layout needs non-layout extraction) and the Crippa et al. 2021 Nature Food abstract (18 Gt, 34%, 2015) confirmed in raw HTML. Both sit in the 20-40% band; other well-known estimates (e.g. 26%) also do. Prompt defines the system boundary. Note the Nature paper is a single study (labelled other-official) but IPCC leads.",
+    "checker_verdict": "pass"
+  }
+}
