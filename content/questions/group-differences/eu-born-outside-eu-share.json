@@ -1,0 +1,58 @@
+{
+  "id": "eu-born-outside-eu-share",
+  "domain": "group-differences",
+  "tags": [
+    "immigration",
+    "europe",
+    "foreign-born"
+  ],
+  "type": "level",
+  "prompt": "On 1 January 2025, about what share of people living in the European Union had been born in a country outside the EU?",
+  "options": [
+    "About 3%",
+    "About 10%",
+    "About 20%",
+    "About 35%"
+  ],
+  "answer": 1,
+  "figure": "10.4% of the EU population: 46.7 million of 450.6 million people were born outside the EU (1 January 2025, Eurostat)",
+  "figure_year": 2025,
+  "explanation": "Eurostat counts 46.7 million residents born outside the EU on 1 January 2025, 10.4% of the population; a further 18.0 million (4.0%) were born in another EU country. Country of birth is not citizenship: the count includes people who have since become citizens. Shares of foreign-born residents vary widely, from 2.6% in Poland to 20.5% in Germany and 51.5% in Luxembourg.",
+  "misconception": {
+    "belief": "That people born outside the EU make up a much larger share of the population: in a 2017 Eurobarometer, the EU-average estimate for one's own country was 16.7%, against about 7% at the time.",
+    "direction": "overestimate",
+    "opposite": "Treating immigrants as a marginal presence: about 1 in 10 EU residents was born outside the EU, 18.0 million more were born in another EU country, and in several countries (Austria 22.5%, Sweden 20.8%, Germany 20.5%) about 1 in 5 residents was born abroad."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "EU population diversity by citizenship and country of birth (Statistics Explained)",
+      "publisher": "Eurostat",
+      "kind": "national-statistics",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/1275.pdf",
+      "excerpt": "On 1 January 2025, an estimated 46.7 million people born outside the EU were residing in an EU country, accounting for 10.4% of the EU population. This represents an increase of 1.9 million compared with the previous year. In addition, an estimated 18.0 million people living in 1 of the EU countries on 1 January 2025 were born in another EU country, representing an increase of 0.1 million compared with the previous year. In absolute terms, the largest numbers of foreign-born individuals living in EU countries on 1 January 2025 were found in Germany (17.2 million), France (9.6 million), Spain (9.5 million) and Italy (6.9 million). Foreign-born individuals in these 4 EU countries collectively represented 66.7% of the total number of foreign-born individuals living in the EU, while the same 4 EU countries had a 57.8% share of the EU’s population. The highest relative share of foreign-born individuals within the total population was in Luxembourg (51.5% of the resident population), followed by Malta (32.0%), Cyprus (27.6%), Ireland (23.3%), Austria (22.5%), Sweden (20.8%) and Germany (20.5%). By contrast, foreign-born individuals made up less than 5% of the population in Poland (2.6% of its resident population on 1 January 2025), Romania (3.6%), Bulgaria (3.8%) and Slovakia (4.0%).",
+      "locator": "PDF export of the Statistics Explained article (data extracted on 2 February 2026; planned update February 2027), page 1, section '46.7 million people born outside the EU living in the EU on 1 January 2025'. The Highlights box gives the total population: '46.7 million people (10.4%) of the 450.6 million people living in the EU on 1 January 2025 were born outside the EU.' Dataset migr_pop3ctb. Line breaks of the PDF joined with spaces. The EU aggregate uses Portugal's 1 January 2024 data.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Special Eurobarometer 469: Integration of immigrants in the European Union",
+      "publisher": "European Commission",
+      "kind": "perception-survey",
+      "url": "https://web.archive.org/web/20220411002019id_/https://ec.europa.eu/migrant-integration/sites/default/files/2021-05/ebs_469_en.pdf",
+      "excerpt": "In all but three cases, the average respondent overestimates the percentage of immigrants as a proportion of the population, in several cases by a significant margin. The exceptions are Croatia, where there is no difference between the estimate and the real figure, Estonia, where respondents actually slightly underestimate the proportion of immigrants (by a ratio of 0.9 to 1) and Sweden where respondents overestimate very slightly the proportion of immigrants (by a ratio of 1.1 to 1).",
+      "locator": "Report published April 2018, fieldwork October 2017, EU28. Section 2b 'Knowledge about the proportion of immigrants across the EU countries', PDF page 24. Question QA3: 'To your knowledge, what is the proportion of immigrants in the total population in (OUR COUNTRY)?', with immigrants defined to respondents as people born outside the EU who are staying legally, excluding EU citizens (so naturalised immigrants) and children of immigrants with the country's nationality; footnote 18 notes answers may reflect respondents' own idea of an immigrant. The defined group is narrower than all non-EU-born residents, so the true comparator was at most about 7% and the overestimate is if anything understated. Chart QA3T (PDF page 25) gives the EU28 average estimate as '16,7' (respondents who gave an estimate; 29% answered don't know and are excluded); PDF page 23 says the real share 'stands in reality around 7% on average in the EU' (Eurostat, 1 January 2017). Respondents estimated their own country, not the EU as a whole. Cited from the Internet Archive copy because the Commission's migrant-integration host no longer resolves.",
+      "year": 2018,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-03-01",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Eurostat excerpt verbatim in pdftotext of the Statistics Explained PDF; highlights (46.7 m, 10.4%, 18.0 m, 4.0%, 450.6 m), country shares (LU 51.5, AT 22.5, SE 20.8, DE 20.5, PL 2.6), data extraction 2 Feb 2026, planned update Feb 2027 and the Portugal 2024 imputation all confirmed; latest edition. Eurobarometer 469 excerpt verbatim; EU28 average 16,7 (QA3T), 29% don't know, 'around 7%' real share confirmed. Edit: locator now gives the full definition read to respondents (legally staying, non-EU-born, excluding EU citizens), which is narrower than the question's group, so the overestimate claim still holds. Sensitive check: neutral descriptive wording, causal_claim none correct, both errors named with sourced numbers, country-of-birth vs citizenship distinction stated, no individual judgement invited. 10% clearly separated from 3% and 20% (the all-foreign-born share, 14.4%, also rounds away from 20%). Misconception survey is from 2017, older than the figure."
+  }
+}

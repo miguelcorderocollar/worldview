@@ -1,0 +1,65 @@
+{
+  "id": "extreme-poverty-share-since-1990",
+  "tags": [
+    "poverty",
+    "global-trends"
+  ],
+  "type": "trend",
+  "prompt": "Since 1990, what has happened to the share of the world's population living in extreme poverty (on less than the World Bank's international poverty line, now $3 a day)?",
+  "options": [
+    "It has risen",
+    "It is about the same",
+    "It has fallen by about a quarter",
+    "It has fallen by more than half"
+  ],
+  "answer": 3,
+  "figure": "About 2.3 billion people (about 43% of world population) in extreme poverty in 1990 vs 811 million (about 10%, 1 in 10) in 2026, at $3.00/day (2021 PPP)",
+  "figure_year": 2026,
+  "explanation": "The number of people in extreme poverty fell from around 2.3 billion in 1990 to 811 million, even though world population grew from 5.3 to over 8 billion. The share therefore fell from roughly 4 in 10 to about 1 in 10. Progress has slowed since 2019.",
+  "misconception": {
+    "belief": "Extreme poverty has stayed the same or got worse over the last few decades.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Poverty overview (World Bank Group)",
+      "publisher": "World Bank Group",
+      "kind": "world-bank",
+      "url": "https://www.worldbank.org/en/topic/poverty/overview",
+      "excerpt": "From 1990 to 2026, the total number of people worldwide living in extreme poverty declined from around 2.3 billion to 811 million, each trying to survive on less than $3 per day.",
+      "locator": "Context section; nowcast for 2026",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Poverty, Prosperity, and Planet Report 2026: Jobs at the Center of Poverty Eradication",
+      "publisher": "World Bank Group",
+      "kind": "world-bank",
+      "url": "https://www.worldbank.org/en/publication/poverty-prosperity-and-planet",
+      "excerpt": "In 2026, 811 million people, 1 in 10, live on less than $3.00 a day, a rate unchanged since 2019.",
+      "locator": "Key findings, 'Extreme poverty reduction has stalled and might rise'",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "World Development Indicators: Population, total (SP.POP.TOTL)",
+      "publisher": "World Bank (data from UN Population Division, World Population Prospects)",
+      "kind": "world-bank",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "excerpt": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+      "year": 1990,
+      "accessed": "2026-12-10",
+      "locator": "World, 1990: 5,298,962,018 (used to convert 2.3 billion into a share, about 43%)"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "economics",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified verbatim: World Bank overview sentence (2.3 billion to 811 million, under $3/day); PPP report sentence (811 million, 1 in 10, unchanged since 2019); WDI definition text via API metadata; World 1990 population 5,298,962,018 via World Bank API, so 2.3bn is about 43%. Share fell 43% to 10%, so 'more than half' is clearly separated from 'a quarter'. $3.00 (2021 PPP) line stated in prompt and figure. Edit: report title comma. Note the 2026 value is a nowcast; the third source excerpt is generic metadata with the data in the locator."
+  }
+}

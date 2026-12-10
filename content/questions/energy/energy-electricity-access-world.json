@@ -1,0 +1,56 @@
+{
+  "id": "energy-electricity-access-world",
+  "domain": "energy",
+  "tags": [
+    "electricity",
+    "energy-access",
+    "sdg7"
+  ],
+  "type": "level",
+  "prompt": "What share of the world's population has access to electricity?",
+  "options": [
+    "About 1 in 2",
+    "About 2 in 3",
+    "About 4 in 5",
+    "About 9 in 10 or more"
+  ],
+  "answer": 3,
+  "figure": "About 92% of the world population (655 million people without access)",
+  "figure_year": 2024,
+  "explanation": "Roughly 9 in 10 people now have electricity, though 655 million still do not, most of them in sub-Saharan Africa. Progress has slowed in recent years.",
+  "misconception": {
+    "belief": "Large parts of the world, perhaps a third or more, still lack electricity.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Tracking SDG7 / SDG Report 2026 Extended Report, Goal 7 (indicator 7.1.1)",
+      "publisher": "United Nations (UN DESA Statistics Division)",
+      "kind": "un-agency",
+      "url": "https://unstats.un.org/sdgs/report/2026/extended-report/Extended-Report-2026_Goal-7.pdf",
+      "excerpt": "In 2024, the global access rate remained at 92 percent, leaving 655 million people without electricity",
+      "locator": "Indicator 7.1.1, opening paragraph",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Tracking SDG7: The Energy Progress Report 2026 (Executive Version)",
+      "publisher": "IEA, IRENA, UN Statistics Division, World Bank, WHO (SEforALL)",
+      "kind": "un-agency",
+      "url": "https://www.seforall.org/system/files/2026-07/SEforALL%20Tracking%20SDG7%20-%20The%20Energy%20Progress%20Report%202026_Executive%20Version_22Jul2026-2.pdf",
+      "excerpt": "655 million people still lack electricity (almost 92% global access), about 11 million fewer than 2023",
+      "locator": "Key messages, 7.1.1 Access to electricity",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "Both excerpts found verbatim in the 2026 SDG7 PDFs (UN Stats extended report; SEforALL executive version). 92% / 655 million matches figure. Two independent-publisher UN-family sources, latest edition. Options clearly separated; misconception plausible. No edits."
+  }
+}

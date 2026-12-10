@@ -1,0 +1,55 @@
+{
+  "id": "cash-transfers-and-work",
+  "tags": [
+    "cash-transfers",
+    "labor-supply",
+    "meta-analysis"
+  ],
+  "type": "trend",
+  "prompt": "Across randomised trials of cash transfers to poor households in low- and middle-income countries, what do pooled results show about recipients' work?",
+  "options": [
+    "Recipients work noticeably less",
+    "No reduction on average; if anything, slightly more work",
+    "Recipients work far more"
+  ],
+  "answer": 1,
+  "figure": "Labour force participation +3.0 pp (95% CI 1.5 to 4.5); hours worked +0.3/week (CI -0.2 to 0.8); 115 studies of 72 programmes (unconditional cash transfers, NBER WP revised August 2026)",
+  "figure_year": 2026,
+  "explanation": "A Bayesian meta-analysis of randomised evaluations of unconditional cash transfers (a working paper) and a peer-reviewed re-analysis of seven government programmes both find no sign that cash makes recipients work less. Labour force participation rises modestly, and hours worked are statistically indistinguishable from no change or slightly higher.",
+  "misconception": {
+    "belief": "Handing out cash makes poor people stop working (a 'dependency' effect).",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs",
+      "publisher": "Banerjee, Hanna, Kreindler and Olken, The World Bank Research Observer 32(2):155-184 (peer-reviewed re-analysis of seven randomised trials)",
+      "kind": "meta-analysis",
+      "url": "https://academic.oup.com/wbro/article/32/2/155/3111005",
+      "excerpt": "We re-analyze the data from seven randomized controlled trials of government-run cash transfer programs in six developing countries throughout the world, and find no systematic evidence that cash transfer programs discourage work.",
+      "locator": "Abstract, verbatim in the OpenAlex abstract record of DOI 10.1093/wbro/lkx002 (the OUP page is behind a bot check); seven trials in six countries (six conditional, one unconditional programme), a smaller set than the 115-study meta-analysis",
+      "year": 2017,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Unconditional Cash Transfers: A Bayesian Meta-Analysis of Randomized Evaluations in Low and Middle Income Countries (NBER Working Paper 32779; not peer-reviewed, no journal version found as of 2026-12-10)",
+      "publisher": "Crosta, Karlan, Ong, Rüschenpöhler and Udry, NBER",
+      "kind": "meta-analysis",
+      "url": "https://www.nber.org/papers/w32779",
+      "excerpt": "Considering the strong positive effects on income, this implies that unconditional cash transfers do not “demotivate” recipients.",
+      "locator": "Introduction, sixth conclusion (the sentence continues '(consistent with prior analysis of seven sites (Banerjee et al. 2017) ...'); Section on labour supply and Table 1, Panel A (treatment effect per total transfer amount at the median): LFP +3.0 pp (1.5, 4.5), hours +0.3/week (-0.2, 0.8); 115 studies of 72 programmes. Version 'August 2024, Revised August 2026', read from the Internet Archive copy of https://www.nber.org/system/files/working_papers/w32779/w32779.pdf (14 Nov 2026) because nber.org was down on 2026-12-10. The September 2024 version (Northwestern IPR WP-24-21, 114 studies) reported +4.4 pp and +0.4 h",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "economics",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "WBRO abstract sentence verbatim in OpenAlex (OUP page is Cloudflare-blocked). Crosta et al. excerpt verbatim in both the Sept 2024 IPR PDF and the latest NBER revision (August 2026, archived copy; nber.org down). The draft's numbers (+4.4 pp, +0.4 h, 114 studies) were from the superseded 2024 version; updated figure, year, locator and title to the August 2026 revision (+3.0 pp, CI 1.5-4.5; +0.3 h, CI -0.2-0.8; 115 studies, 72 programmes). Answer unchanged and robust: positive LFP, hours CI spans zero, Banerjee et al. (peer-reviewed, 7 RCTs) finds no systematic work disincentive, so the answer does not rest on the unpublished paper alone. Explanation now says the meta-analysis is a working paper and names the peer-reviewed re-analysis. 'Work far more' and 'work noticeably less' both clearly excluded. Misconception documented as a common concern in the Banerjee abstract; no survey."
+  }
+}

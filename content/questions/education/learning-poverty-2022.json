@@ -1,0 +1,47 @@
+{
+  "id": "learning-poverty-2022",
+  "tags": [
+    "learning",
+    "literacy",
+    "covid"
+  ],
+  "type": "level",
+  "prompt": "By the World Bank's 2022 estimate, about what share of 10-year-olds in low- and middle-income countries could not read and understand a simple text?",
+  "options": [
+    "About 10%",
+    "About 30%",
+    "About 50%",
+    "About 70%",
+    "About 90%"
+  ],
+  "answer": 3,
+  "figure": "About 70% of 10-year-olds in low- and middle-income countries in learning poverty (2022 estimate; 57% before the pandemic)",
+  "figure_year": 2022,
+  "explanation": "The World Bank, UNESCO and UNICEF estimated 70% of 10-year-olds in low- and middle-income countries were in learning poverty, up from 57% before COVID-19 school closures. It is a modelled estimate that includes children out of school.",
+  "misconception": {
+    "belief": "Most children who go to school learn to read by age 10.",
+    "direction": "too-optimistic"
+  },
+  "sources": [
+    {
+      "title": "70% of 10-Year-Olds now in Learning Poverty, Unable to Read and Understand a Simple Text (The State of Global Learning Poverty: 2022 Update)",
+      "publisher": "World Bank, UNESCO, UNICEF et al.",
+      "kind": "world-bank",
+      "url": "https://www.worldbank.org/en/news/press-release/2022/06/23/70-of-10-year-olds-now-in-learning-poverty-unable-to-read-and-understand-a-simple-text",
+      "excerpt": "learning poverty has increased by a third in low- and middle-income countries, with an estimated 70% of 10-year-olds unable to understand a simple written text, according to a new report published today by the World Bank, UNESCO, UNICEF, UK government Foreign Commonwealth and Development Office (FCDO), USAID, and the Bill & Melinda Gates Foundation. This rate was 57% before the pandemic",
+      "locator": "Press release, 23 June 2022, first paragraph",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2027-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Press release fetched as raw HTML; first paragraph matches the excerpt except a stray space before the comma (\"text , according\"), now removed. 70% and 57% confirmed. No newer global update found (World Bank pages in 2026 still cite 70%). Note: later in the same release it says \"up from around 50% pre-pandemic\", the figure 57% is the headline one used. Explanation already flags it is modelled."
+  }
+}

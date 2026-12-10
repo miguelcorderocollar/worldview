@@ -1,0 +1,53 @@
+{
+  "id": "over-65s-vs-under-5s",
+  "domain": "demography",
+  "tags": [
+    "ageing",
+    "population-structure"
+  ],
+  "type": "comparison",
+  "prompt": "Worldwide, which group is larger: people aged 65 and over, or children under the age of 5?",
+  "options": [
+    "Children under 5",
+    "People aged 65 and over"
+  ],
+  "answer": 1,
+  "figure": "People aged 65+ first outnumbered children under 5 globally in 2018, and the gap has widened since",
+  "figure_year": 2018,
+  "explanation": "Falling birth rates and longer lives mean older people now outnumber the youngest children worldwide. UN estimates put the first crossover in 2018, and the gap has widened since.",
+  "misconception": {
+    "belief": "The world is dominated by young children; very old people are a small group.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Ageing (UN global issues photo collection introduction, citing World Population Prospects)",
+      "publisher": "United Nations",
+      "kind": "un-agency",
+      "url": "https://media.un.org/photo/en/collections/global-issues/ageing",
+      "year": 2018,
+      "accessed": "2026-12-10",
+      "excerpt": "According to data from the World Population Prospects, in 2018 - for the first time in history - persons aged 65 or older outnumbered children under five years of age globally.",
+      "locator": "Introductory text of the collection page"
+    },
+    {
+      "title": "World Population Prospects 2024: Summary of Results",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "By the late 2070s, the number of persons at ages 65 years and higher globally is projected to reach 2.2 billion, surpassing the number of children (under age 18).",
+      "locator": "Key findings, 'By 2080, persons aged 65 or older will outnumber children under 18'; shows the ageing trend continues after 2018"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Both excerpts confirmed verbatim (UN media page; WPP2024 Summary of Results key findings). Answer robust today: 65+ exceeds under-5 and the gap is widening. Weakness: the 2018 crossover date comes from an older WPP edition cited via a UN photo-collection page, not WPP2024 itself, so explanation reworded to 'UN estimates put the first crossover in 2018'. The second excerpt (65+ vs under 18 by late 2070s) only supports the ageing trend, not 2018. Generator/sourcer: add a WPP2024 data table for 65+ and under-5 populations to replace the secondary source."
+  }
+}

@@ -51,3 +51,9 @@ test("OWID alone is not a primary source", () => {
 test("duplicate options are rejected", () => {
   assert.ok(issues({ ...base, options: ["A", "a", "B"] }).some((m) => m.startsWith("options")));
 });
+
+test("a perception survey can't be the first or only source", () => {
+  const poll = { ...base.sources[0], kind: "perception-survey" };
+  assert.ok(issues({ ...base, sources: [poll] }).some((m) => m.startsWith("sources.0.kind")));
+  assert.deepEqual(issues({ ...base, sources: [base.sources[0], poll] }), []);
+});

@@ -1,0 +1,69 @@
+{
+  "id": "psychological-differences-mostly-small",
+  "domain": "sex-differences",
+  "tags": [
+    "meta-analysis",
+    "effect-size",
+    "personality",
+    "cognition",
+    "gender-similarities"
+  ],
+  "type": "level",
+  "prompt": "A 2015 review pooled 106 meta-analyses covering 386 measured psychological differences between males and females (cognition, personality, social behaviour, well-being). What share of those differences were small or very small?",
+  "options": [
+    "About 15%",
+    "About 50%",
+    "About 85%"
+  ],
+  "answer": 2,
+  "figure": "85% of 386 meta-analytic effects were small (46%) or very small (39%); average absolute difference d = 0.21 (Zell, Krizan & Teeter, 2015)",
+  "figure_year": 2015,
+  "explanation": "Most measured psychological sex differences are small: the average gap was d = 0.21, at which, assuming normal distributions, the two groups' scores overlap about 92%, so averages say little about any individual. A minority are large, such as interest in working with things rather than people (d = 0.93 in a separate meta-analysis), so 'no real differences' is also wrong. Critics add that many small differences combined can add up to a larger overall (multivariate) difference, and that this review counted effects up to d = 0.35 as 'small'.",
+  "misconception": {
+    "belief": "Men and women are profoundly different psychologically, with most traits showing large, non-overlapping gaps.",
+    "direction": "overestimate",
+    "opposite": "Claiming there are no meaningful psychological sex differences at all; a minority are large, e.g. vocational interests (things vs people, d = 0.93)."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Evaluating gender similarities and differences using metasynthesis (American Psychologist 70(1):10-20)",
+      "publisher": "Zell, Krizan & Teeter (2015), American Psychological Association",
+      "kind": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25581005/",
+      "excerpt": "We utilized this enormous collection of 106 meta-analyses and 386 individual meta-analytic effects to reevaluate the gender similarities hypothesis. [...] The average, absolute difference between males and females across domains was relatively small (d = 0.21, SD = 0.14), with the majority of effects being either small (46%) or very small (39%).",
+      "locator": "Abstract (DOI 10.1037/a0038208)",
+      "year": 2015,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "The gender similarities hypothesis (American Psychologist 60(6):581-592)",
+      "publisher": "Hyde (2005), American Psychological Association",
+      "kind": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16173891/",
+      "excerpt": "the gender similarities hypothesis, which holds that males and females are similar on most, but not all, psychological variables. Results from a review of 46 meta-analyses support the gender similarities hypothesis.",
+      "locator": "Abstract (DOI 10.1037/0003-066X.60.6.581); earlier, smaller review superseded in size by Zell et al. 2015",
+      "year": 2005,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Men and things, women and people: a meta-analysis of sex differences in interests (Psychological Bulletin 135(6):859-884)",
+      "publisher": "Su, Rounds & Armstrong (2009), American Psychological Association",
+      "kind": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19883140/",
+      "excerpt": "Results showed that men prefer working with things and women prefer working with people, producing a large effect size (d = 0.93) on the Things-People dimension.",
+      "locator": "Abstract (DOI 10.1037/a0017364); separate meta-analysis supporting the opposite error (some differences are large)",
+      "year": 2009,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified Zell et al. 2015, Hyde 2005 and Su et al. 2009 excerpts verbatim against the PubMed abstracts (via Europe PMC; the Zell excerpt uses a marked [...] ellipsis). Recomputed overlap at d = 0.21: 2Φ(−0.105) ≈ 91.6%, correct. Zell 2015 is the largest metasynthesis of its kind and the answer is a fact about it, so 85% is the only defensible option (15/50 far off). Wider literature: the main critiques (Del Giudice et al. on multivariate D, e.g. Morris 2016 D = 1.61 for interests; Zell's generous 'small' band up to d = 0.35) do not change the share but do qualify the takeaway, so the explanation now says so. Also clarified that d = 0.93 comes from a separate meta-analysis, not from the 386 effects. causal_claim none is honest."
+  }
+}

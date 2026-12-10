@@ -1,0 +1,55 @@
+{
+  "id": "ego-depletion-multilab-replications",
+  "tags": [
+    "self-control",
+    "replication"
+  ],
+  "type": "level",
+  "prompt": "Two large preregistered multi-lab replications (2016 and 2021) tested the standard lab procedure for 'ego depletion' (a first self-control task impairing performance on a second). How large was the average effect in Cohen's d?",
+  "options": [
+    "Large (d about 0.8)",
+    "Medium (d about 0.5)",
+    "Small (d about 0.3)",
+    "Essentially zero (d below 0.1)"
+  ],
+  "answer": 3,
+  "figure": "d = 0.04 (95% CI -0.07 to 0.15; 23 labs, N = 2,141) in 2016; d = 0.06 (36 labs, N = 3,531) in 2021",
+  "figure_year": 2021,
+  "explanation": "Both registered multi-lab replications found effects near zero for the standard laboratory tasks. This does not show that self-control does not exist, only that this particular task-sequence effect did not replicate.",
+  "misconception": {
+    "belief": "Willpower is a depletable resource, as the classic lab effect (medium-sized in early meta-analyses) suggested.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+      "publisher": "Hagger et al., Perspectives on Psychological Science",
+      "kind": "large-study",
+      "url": "https://doi.org/10.1177/1745691616652873",
+      "excerpt": "Multiple laboratories (k = 23, total N = 2,141) conducted replications of a standardized ego-depletion protocol based on a sequential-task paradigm by Sripada et al. Meta-analysis of the studies revealed that the size of the ego-depletion effect was small with 95% confidence intervals (CIs) that encompassed zero (d = 0.04, 95% CI [−0.07, 0.15].",
+      "locator": "Abstract (PMID 27474142)",
+      "year": 2016,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect",
+      "publisher": "Vohs et al., Psychological Science",
+      "kind": "large-study",
+      "url": "https://doi.org/10.1177/0956797621989733",
+      "excerpt": "We conducted a preregistered multilaboratory project (k = 36; N = 3,531) to assess the size and robustness of ego-depletion effects using a novel replication method, termed the paradigmatic replication approach. Each laboratory implemented one of two procedures that was intended to manipulate self-control and tested performance on a subsequent measure of self-control. Confirmatory tests found a nonsignificant result (d = 0.06).",
+      "locator": "Abstract (PMID 34520296)",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2029-12-10",
+  "domain": "psychology",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Both abstracts verified (PubMed/Crossref): k=23, N=2,141, d=0.04 CI [-0.07,0.15]; k=36, N=3,531, d=0.06. Edit: source uses a true minus sign (U+2212) in the CI; excerpt now matches verbatim. Both d<0.1 (2021 exploratory full-sample d=0.08 is also <0.1). Explanation properly limits claim to the task paradigm."
+  }
+}

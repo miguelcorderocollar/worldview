@@ -1,0 +1,58 @@
+{
+  "id": "homicide-suspects-male-share",
+  "domain": "sex-differences",
+  "tags": [
+    "homicide",
+    "unodc",
+    "violence"
+  ],
+  "type": "level",
+  "prompt": "Of the people brought into formal contact with the police as suspects in intentional homicides (countries with data, 2021), roughly what share were male?",
+  "options": [
+    "About 50%",
+    "About 70%",
+    "About 90%",
+    "Over 99%"
+  ],
+  "answer": 2,
+  "figure": "90% of homicide suspects brought into formal contact with police were male (UNODC, 2021 data; 91% in a 50-country time series)",
+  "figure_year": 2021,
+  "explanation": "UNODC finds about 9 in 10 homicide suspects are male, a stable share over 2018–2021, and men are also 81% of victims. Homicide is rare, so the vast majority of men never commit one: the share describes offenders, not men in general. The data cover countries that report suspects by sex, not the whole world.",
+  "misconception": {
+    "belief": "Women commit a substantial minority of homicides, so the male share of suspects is well below 90% (for example, around two-thirds).",
+    "direction": "underestimate",
+    "opposite": "Treating men in general as violent; homicide is rare and the overwhelming majority of men never commit one."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Fifty-two people lost their lives to homicide globally every hour in 2021, says new report from UNODC (Global Study on Homicide 2023 press release)",
+      "publisher": "UNODC",
+      "kind": "un-agency",
+      "url": "https://www.unodc.org/unodc/press/releases/2023/December/fifty-two-people-lost-their-lives-to-homicide-globally-every-hour-in-2021--says-new-report-from-unodc.html",
+      "excerpt": "Men are the most likely victims and perpetrators of homicide, constituting 81 per cent of all homicide victims and 90 per cent of suspects brought into formal contact with police for homicide.",
+      "locator": "Section 'Men account for 81 per cent of homicide victims...'",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Global Study on Homicide 2023",
+      "publisher": "UNODC",
+      "kind": "un-agency",
+      "url": "https://www.unodc.org/documents/data-and-analysis/gsh/2023/Global_study_on_homicide_2023_web.pdf",
+      "excerpt": "Share of male and female suspects brought into formal contact with the police for intentional homicide",
+      "locator": "Chapter 5 (Criminal justice system response), Fig. 3, PDF p. 151: male share 91% (2018), 90% (2019), 90% (2020), 91% (2021); complete time series from 50 countries. Figure title text only; values read from the chart.",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified the press-release excerpt verbatim (raw HTML) and the GSH 2023 Fig. 3 title and values (91/90/90/91%, 50-country series) on PDF p. 151. GSH 2023 is still the latest (4th) edition per the UNODC study page. Options are well separated; both errors named fairly; causal_claim none is honest. Edits: made the misconception belief a more plausible error (male share well below 90%) and corrected the locator to the PDF page. Caveat for Miguel: no survey backs the misconception and many people may already guess ~90%, so filter 3 (prone to systematic error) is the weakest point; consider replacing if pilot data show high accuracy."
+  }
+}

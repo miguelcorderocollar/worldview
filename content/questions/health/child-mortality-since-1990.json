@@ -1,0 +1,55 @@
+{
+  "id": "child-mortality-since-1990",
+  "domain": "health",
+  "tags": [
+    "child-mortality",
+    "gapminder"
+  ],
+  "type": "trend",
+  "prompt": "Since 1990, how has the global under-five mortality rate (the share of children who die before their fifth birthday) changed?",
+  "options": [
+    "Barely changed",
+    "Fallen by about a quarter",
+    "Fallen by about 60%",
+    "Fallen by about 90%"
+  ],
+  "answer": 2,
+  "figure": "Under-five mortality down 60% since 1990; 4.9 million under-5 deaths in 2024",
+  "figure_year": 2024,
+  "explanation": "Child survival has improved enormously: the chance of a child dying before age five is about 60% lower than in 1990. Progress has slowed since 2015, and 4.9 million children still died in 2024.",
+  "misconception": {
+    "belief": "Child mortality has hardly improved, or the world is not making progress on child survival.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Levels & Trends in Child Mortality 2025: Key facts",
+      "publisher": "UN Inter-agency Group for Child Mortality Estimation (UNICEF, WHO, World Bank, UN DESA)",
+      "kind": "un-agency",
+      "url": "https://data.unicef.org/wp-content/uploads/2026/05/UNICEF-2025-Child-Mortality-Report_Key-facts.pdf",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "At the global level, child survival has made remarkable gains, declining 60% since 1990 – but most progress occurred before 2015.",
+      "locator": "Key facts PDF, page 5 'Snapshot'; under-five mortality rate (deaths per 1,000 live births)"
+    },
+    {
+      "title": "Progress in reducing child deaths slows as 4.9 million children under five die in 2024",
+      "publisher": "UNICEF and WHO",
+      "kind": "un-agency",
+      "url": "https://www.unicef.org/press-releases/progress-reducing-child-deaths-slows-49-million-children-under-five-die-2024",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "An estimated 4.9 million children died before their fifth birthday in 2024",
+      "locator": "Joint news release, 18 March 2026, opening paragraph"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "4.9 million excerpt confirmed verbatim on the UNICEF/WHO release (18 March 2026). The key-facts PDF is behind bot protection (403), so the 60% excerpt was verified verbatim in the full UN IGME 2025 report text (mirror copy): 'At the global level, child survival has made remarkable gains, declining 60% since 1990 – but most progress occurred before 2015.' The full report also states U5MR 'declined by approximately 60 per cent' since 1990. 'About 60%' is clearly separated from a quarter and 90%. Page 5 locator not independently confirmed."
+  }
+}

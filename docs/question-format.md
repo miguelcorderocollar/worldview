@@ -28,7 +28,10 @@ enforces it.
 ## Rules the validator enforces
 
 - Every source has a verbatim `excerpt` of at least 20 characters.
-- Source `kind` is from the accepted list (PLAN.md §3). Our World in Data or
+- Source `kind` is from the accepted list (PLAN.md §3). Polls that document
+  the misconception (Ipsos Perils of Perception, KFF, Gallup opinion polls)
+  use kind `perception-survey`: they never support the answer and can't be
+  the first source. Our World in Data or
   Gapminder alone is not enough; add the underlying primary source.
 - Sensitive domains (`sex-differences`, `group-differences`, `cultures`, or any
   question flagged `sensitive`) are a core pillar (issue #10) and use the

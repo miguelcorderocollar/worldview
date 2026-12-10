@@ -1,0 +1,58 @@
+{
+  "id": "europe-muslim-share",
+  "domain": "group-differences",
+  "tags": [
+    "religion",
+    "europe",
+    "muslims"
+  ],
+  "type": "level",
+  "prompt": "About what share of Europe's population (including Russia and the Balkans) was Muslim in 2020?",
+  "options": [
+    "About 2%",
+    "About 6%",
+    "About 15%",
+    "About 25%"
+  ],
+  "answer": 1,
+  "figure": "About 6% of Europe's population, roughly 46 million people (2020, Pew Research Center estimate)",
+  "figure_year": 2020,
+  "explanation": "Pew Research Center estimates that about 6% of Europe's residents (46 million people) were Muslim in 2020, up by less than 1 percentage point since 2010. Shares vary a lot by country: 7% in Germany and 8% in Sweden in 2020, and 6.5% in England and Wales in the 2021 census.",
+  "misconception": {
+    "belief": "That Muslims make up a large share of European populations: in a 2016 Ipsos survey, people in France guessed on average that 31% of the population was Muslim, against an estimate of 7.5%.",
+    "direction": "overestimate",
+    "opposite": "Treating Muslims as a negligible presence in Europe: in several Western European countries the share is above the Europe-wide average (Sweden 8%, Germany 7% in 2020)."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Religion in Europe (How the Global Religious Landscape Changed From 2010 to 2020)",
+      "publisher": "Pew Research Center",
+      "kind": "values-survey",
+      "url": "https://www.pewresearch.org/religion/2025/06/09/religion-in-europe/",
+      "excerpt": "Overall, the share of Europe’s population that is Muslim grew by less than 1 percentage point, to 6% in 2020, but the change was not evenly distributed.",
+      "locator": "Section 'Muslim population change'; the page also states 'Around 6% of Europe’s residents are Muslims' and 'Muslims increased to 46 million (up 16%)'. Pew's Europe covers 42 countries including Russia. This is a Pew demographic estimate built from censuses and surveys, used because no official Europe-wide statistic on religion exists (Eurostat does not collect it).",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Religion, England and Wales: Census 2021",
+      "publisher": "Office for National Statistics",
+      "kind": "national-statistics",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/culturalidentity/religion/bulletins/religionenglandandwales/census2021",
+      "excerpt": "There were increases in the number of people who described themselves as “Muslim” (3.9 million, 6.5% in 2021, up from 2.7 million, 4.9% in 2011)",
+      "locator": "Section 1, 'Main points'. Census figure for one country, cited as an official cross-check of the order of magnitude.",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Both excerpts verified verbatim (Pew 'Religion in Europe' page, incl. 'Around 6% of Europe's residents are Muslims' and '46 million (up 16%)'; ONS Census 2021 main points). Pew page gives Germany 7% and Sweden 8% (2020) but no France figure, so the unsourced 'France about 9%' was removed from the explanation and the opposite error. Ipsos 2016 France guess 31% vs 7.5% confirmed by secondary reports of the Ipsos release (not cited as a source). Prompt discloses Russia and the Balkans, which include long-established Muslim populations. Note: Pew's composition estimate is a census/survey-based demographic estimate, not a values survey; 'values-survey' is the nearest accepted kind and the locator says so; strict tier is also met by ONS. 6% is clearly separated from 2% and 15%. causal_claim none is correct."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "world-adult-literacy-rate",
+  "tags": [
+    "literacy"
+  ],
+  "type": "level",
+  "prompt": "Worldwide, about what share of adults (aged 15 and over) can read and write with understanding a short simple statement about their everyday life?",
+  "options": [
+    "About 55%",
+    "About 70%",
+    "About 88%",
+    "About 98%"
+  ],
+  "answer": 2,
+  "figure": "87.7% of people aged 15 and above (2024)",
+  "figure_year": 2024,
+  "explanation": "UNESCO Institute for Statistics data give a world adult literacy rate of 87.7% in 2024, up from 86.0% in 2015. Roughly one adult in eight still cannot read or write a simple sentence.",
+  "misconception": {
+    "belief": "Illiteracy is still widespread among adults worldwide.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Literacy rate, adult total (% of people ages 15 and above), World, 2024",
+      "publisher": "World Bank (World Development Indicators; UNESCO Institute for Statistics)",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/v2/country/WLD/indicator/SE.ADT.LITR.ZS?format=json&date=2015:2025",
+      "excerpt": "Adult literacy rate is the percentage of people ages 15 and above who can both read and write with understanding a short simple statement about their everyday life.",
+      "locator": "Indicator definition (SE.ADT.LITR.ZS); World value for 2024 is 87.7399978637695 and for 2015 is 85.9599990844727",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "World Bank API re-queried: WLD SE.ADT.LITR.ZS 2024 = 87.74, 2015 = 85.96; indicator definition string matches excerpt verbatim."
+  }
+}

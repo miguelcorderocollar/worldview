@@ -1,0 +1,56 @@
+{
+  "id": "energy-habitable-land-agriculture",
+  "domain": "energy",
+  "tags": [
+    "land-use",
+    "agriculture",
+    "food"
+  ],
+  "type": "level",
+  "prompt": "Excluding glaciers and deserts and other barren land, roughly what share of the world's habitable land is used for agriculture (crops and grazing)?",
+  "options": [
+    "About 10%",
+    "About 25%",
+    "About half",
+    "About 75%"
+  ],
+  "answer": 2,
+  "figure": "About 44% (almost half) of habitable land (4.8 billion hectares of agricultural land, more than one-third of all land)",
+  "figure_year": 2023,
+  "explanation": "Around 10% of land is glacier and 14% desert or barren, leaving 'habitable' land. Nearly half of that is farmed, about two-thirds of it grazing land. Exact shares vary a few points by definition and year, but all analyses give close to half.",
+  "misconception": {
+    "belief": "Farming covers only a small part of the planet's habitable land.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Land statistics 2001-2023. Global, regional and country trends",
+      "publisher": "FAO (FAOSTAT highlights)",
+      "kind": "un-agency",
+      "url": "https://www.fao.org/statistics/highlights-archive/highlights-detail/land-statistics-2001-2023.-global--regional-and-country-trends/en",
+      "excerpt": "In 2023, world total agricultural land was 4 800 million hectares (ha), more than one-third of the global land area.",
+      "locator": "Main findings",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Half of the world's habitable land is used for agriculture",
+      "publisher": "Our World in Data (Ritchie & Roser), using FAO data",
+      "kind": "owid-gapminder",
+      "url": "https://ourworldindata.org/global-land-for-agriculture",
+      "excerpt": "Almost half (44%) of the world’s habitable land is used for agriculture.",
+      "locator": "Text: 'Around 10% is covered by glaciers, and a further 14% by deserts and other barren land. The rest is what researchers call ‘habitable land’.' Page archived Nov 2026; land-use topic page states 'Half of the world’s habitable land is used for agriculture.'",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Both excerpts found verbatim (FAO highlights page; OWID page, archived Nov 2026), plus OWID's 10% glacier / 14% barren text and 'grazing two-thirds'. Edited figure: the '44-48%' range and '37% of all land' were not on either page; now states the 44% OWID gives and FAO's 'more than one-third'. FAO supplies the underlying agricultural area so OWID is not the sole support. Answer 'about half' clearly separated from 25% and 75%."
+  }
+}

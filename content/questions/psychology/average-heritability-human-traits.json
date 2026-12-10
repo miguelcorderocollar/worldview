@@ -1,0 +1,45 @@
+{
+  "id": "average-heritability-human-traits",
+  "tags": [
+    "genetics",
+    "twin-studies"
+  ],
+  "type": "level",
+  "prompt": "Across virtually all published twin studies of human traits, what was the average heritability, meaning the share of the variation between people in a population that is statistically associated with genetic differences?",
+  "options": [
+    "About 10%",
+    "About 25%",
+    "About 50%",
+    "About 90%"
+  ],
+  "answer": 2,
+  "figure": "49% average reported heritability across 17,804 traits (2,748 publications)",
+  "figure_year": 2015,
+  "explanation": "A meta-analysis of virtually all twin studies found average heritability of 49%. Heritability describes variation between people in a population, not how much of any one person's traits is genetic, and it varies a lot between traits.",
+  "misconception": {
+    "belief": "Traits are mostly shaped by environment alone, or mostly fixed by genes.",
+    "direction": "other"
+  },
+  "sources": [
+    {
+      "title": "Meta-analysis of the heritability of human traits based on fifty years of twin studies",
+      "publisher": "Polderman et al., Nature Genetics",
+      "kind": "meta-analysis",
+      "url": "https://doi.org/10.1038/ng.3285",
+      "excerpt": "We report a meta-analysis of twin correlations and reported variance components for 17,804 traits from 2,748 publications including 14,558,903 partly dependent twin pairs, virtually all published twin studies of complex traits. Estimates of heritability cluster strongly within functional domains, and across all traits the reported heritability is 49%.",
+      "locator": "Abstract (Nat Genet 47:702-709; PMID 25985137)",
+      "year": 2015,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2030-12-10",
+  "domain": "psychology",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "Verified excerpt verbatim in PubMed abstract (Nat Genet 47:702); 49%, 17,804 traits, 2,748 publications confirmed. Wording defines heritability as population-level variation, explanation disclaims per-person reading. 49% clearly nearest to \"about 50%\"."
+  }
+}

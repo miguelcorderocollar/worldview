@@ -1,0 +1,48 @@
+{
+  "id": "us-foreign-born-share",
+  "domain": "group-differences",
+  "tags": [
+    "immigration",
+    "united-states",
+    "foreign-born"
+  ],
+  "type": "level",
+  "prompt": "About what share of people living in the United States in 2025 were born in another country?",
+  "options": [
+    "About 5%",
+    "About 15%",
+    "About 30%",
+    "About 45%"
+  ],
+  "answer": 1,
+  "figure": "14.7% of the US population (50.4 million of 341.8 million people), margin of error ±0.1 points (2025)",
+  "figure_year": 2025,
+  "explanation": "The US Census Bureau's American Community Survey counted about 50.4 million foreign-born residents in 2025, 14.7% of the population, or roughly 1 in 7 people. 'Foreign-born' covers everyone not a US citizen at birth, whatever their legal status or how long they have lived in the country.",
+  "misconception": {
+    "belief": "That roughly a third of US residents are immigrants: in Ipsos 'Perils of Perception' surveys Americans' average guess was about a third (32% in 2014 and 33% in 2015, when the measured share was 13-14%), more than double the real figure.",
+    "direction": "overestimate",
+    "opposite": "Treating immigrants as a marginal group: about 1 in 7 US residents was born abroad, among the highest shares the US has recorded, so the foreign-born population is far from negligible."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Selected Social Characteristics in the United States (table DP02), 2025 American Community Survey 1-Year Estimates",
+      "publisher": "U.S. Census Bureau",
+      "kind": "national-statistics",
+      "url": "https://data.census.gov/table/ACSDP1Y2025.DP02?g=010XX00US",
+      "excerpt": "PLACE OF BIRTH | Total population | 341,784,859 || Foreign-born | 50,409,320 | ±204,810 | 14.7% | ±0.1",
+      "locator": "Table DP02, section 'PLACE OF BIRTH', row 'Foreign-born', geography United States (estimate, margin of error, percent, percent margin of error). Variable DP02_0094PE, labelled 'Percent!!PLACE OF BIRTH!!Total population!!Foreign-born'. Released 29 October 2026.",
+      "year": 2026,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "data.census.gov renders the table in JavaScript and the Census API needs a key, so the excerpt layout could not be matched character for character; the figures (50.4 million, 14.7%, 2025 ACS 1-year) are confirmed by CRS report R48940 (Nov 2026), and the variable label DP02_0094PE matches the Census API metadata. Changed the misconception: no Ipsos 2018 figure of 29% could be found; Ipsos reports US guesses of 32.3% (2014, actual 13%) and 33% (2015, actual 14%). 'About 15%' is clearly separated. Definition of foreign-born and the opposite error are fair; causal_claim none correct. Note the ACS reflects mid-2025; CPS suggests a fall in 2025-26, a reason to recheck at review_after."
+  }
+}

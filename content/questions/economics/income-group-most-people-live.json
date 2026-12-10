@@ -1,0 +1,54 @@
+{
+  "id": "income-group-most-people-live",
+  "tags": [
+    "income-groups",
+    "development"
+  ],
+  "type": "comparison",
+  "prompt": "Using the World Bank's classification of countries by income, which group of countries is home to most of the world's population?",
+  "options": [
+    "Low-income countries",
+    "Middle-income countries",
+    "High-income countries"
+  ],
+  "answer": 1,
+  "figure": "Middle-income countries: 5.98 billion of 8.14 billion people, about 73% of world population (2024)",
+  "figure_year": 2024,
+  "explanation": "About three in four people live in middle-income countries (lower-middle plus upper-middle, including India and China). Fewer than one in ten live in low-income countries and about one in six in high-income countries.",
+  "misconception": {
+    "belief": "The world is divided into rich and poor countries, with most people living in poor (low-income) ones.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "World Development Indicators: Population, total (SP.POP.TOTL)",
+      "publisher": "World Bank (data from UN Population Division, World Population Prospects)",
+      "kind": "world-bank",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "excerpt": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "locator": "Aggregates, 2024: Middle income 5,975,818,672; Low income 747,152,629; High income 1,417,926,222; World 8,140,897,523 (fetched via World Bank API)"
+    },
+    {
+      "title": "How does the World Bank classify countries by income?",
+      "publisher": "Our World in Data (World Bank income classification, UN WPP population)",
+      "kind": "owid-gapminder",
+      "url": "https://ourworldindata.org/world-bank-income-groups-explained",
+      "excerpt": "Only a small share of the world’s population lives in low-income countries, while most live in middle-income countries.",
+      "locator": "Section on the number of countries and population in each group",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-07-01",
+  "domain": "economics",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified: World Bank API 2024 values match the locator (middle 5,975,818,672 / world 8,140,897,523 = 73.4%; low 9.2%; high 17.4%, consistent with the explanation). WDI definition excerpt matches API metadata; OWID excerpt appears verbatim (apostrophe typography fixed). Only middle-income exceeds 50%, so the options are clearly separated. Note the OWID source is secondary to the World Bank data, which is the underlying primary source."
+  }
+}
