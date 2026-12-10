@@ -98,8 +98,7 @@ measured difference, others deny it. These topics are a core part of the test
   Either-or questions with no scale ("which is larger?") have no distance.
 - **Tests** of 20, 50 or 100 questions give each of the 11 domains an equal
   share. When the length doesn't divide evenly, the leftover places go first
-  to the three sensitive pillar domains (men & women, populations & groups,
-  countries & cultures), then to other domains at random. The questions are
+  to the domains that cover sensitive topics, then to other domains at random. The questions are
   then shuffled.
 
 Nothing is stored on a server. Scoring runs in your browser, and a shared
