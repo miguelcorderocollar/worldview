@@ -6,7 +6,7 @@
     "informal-economy"
   ],
   "type": "level",
-  "prompt": "In 2025, about what share of employed people worldwide were in informal employment?",
+  "prompt": "According to the ILO estimate published by the UN, about what share of employed people worldwide were in informal employment in 2025, including agriculture?",
   "options": [
     "About 20%",
     "About 40%",
@@ -16,10 +16,11 @@
   "answer": 2,
   "figure": "57.9% of employed people worldwide were in informal employment in 2025 (ILO estimate).",
   "figure_year": 2025,
-  "explanation": "The ILO estimated that 57.9% of employed people worldwide worked informally in 2025. Informal employment can include workers in unregistered businesses as well as employees without standard job protections in formal businesses. The share varies widely across regions.",
+  "explanation": "The ILO estimated that 57.9% of employed people worldwide worked informally in 2025. Informal employment can include workers in unregistered businesses as well as employees without standard job protections in formal businesses. The share varies widely by region, and for the world as a whole a small minority understates it while an overwhelming majority overstates it.",
   "misconception": {
     "belief": "Informal employment accounts for only a small minority of workers worldwide (an argued misconception).",
-    "direction": "underestimate"
+    "direction": "underestimate",
+    "opposite": "Overestimating informal employment as an overwhelming majority of all employment worldwide."
   },
   "sources": [
     {
@@ -56,8 +57,10 @@
   "sensitive": false,
   "last_verified": "2026-12-10",
   "review_after": "2027-12-10",
-  "status": "draft",
+  "status": "checked",
   "pipeline": {
-    "batch": "2026-12-grow"
+    "batch": "2026-12-grow",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified all three PDF excerpts. ILOSTAT reports 57.893%, which rounds to 57.9%. About 60% stays closest for each sex worldwide across 2015–2025 and for the 57.7% ILO flagship estimate. Regional and age subgroup rates can favor other options. Specified the UN-published ILO estimate and all-sector scope, and made both errors explicit. The underestimation hypothesis is plausible and lacks a direct perception survey. No bank duplicate."
   }
 }
