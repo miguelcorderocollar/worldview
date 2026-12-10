@@ -1,0 +1,42 @@
+{
+  "id": "sample-14-group-differences",
+  "domain": "group-differences",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 14 (group-differences): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "About 1 in 100",
+    "About 1 in 20",
+    "About 1 in 5",
+    "About 1 in 2",
+    "Almost everyone"
+  ],
+  "answer": 3,
+  "figure": "Sample figure 14: placeholder, not real data",
+  "figure_year": 2024,
+  "explanation": "Sample explanation 14. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 14: some people overstate the placeholder value.",
+    "direction": "underestimate",
+    "opposite": "Sample opposite error 14: others deny the placeholder value exists."
+  },
+  "causal_claim": "established",
+  "sources": [
+    {
+      "title": "Sample source document 14",
+      "publisher": "Example Statistics Office",
+      "kind": "national-statistics",
+      "url": "https://example.org/sample/14",
+      "excerpt": "Placeholder excerpt for sample question 14; example.org is not a real source.",
+      "locator": "Table 14",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

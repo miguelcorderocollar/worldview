@@ -5,6 +5,12 @@
  *   pnpm validate --links    also check that every source URL responds
  *   pnpm validate --write    also write lib/generated/bank.json (used by the site)
  *
+ * WORLDVIEW_SAMPLE_BANK=1 reads the fake fixture bank in
+ * tests/fixtures/sample-bank instead of content/questions, for local
+ * development and previews of the site while the real bank is small. It is
+ * refused on Vercel production builds, and the site shows a banner when the
+ * sample bank is in use.
+ *
  * Exits non-zero on any error. Stale dates and unreachable links that answer
  * with 401/403/429 (bot protection) are warnings, not errors.
  */
@@ -13,7 +19,13 @@ import { basename, dirname, join, relative } from "node:path";
 import { DOMAIN_IDS, QuestionSchema, type ClientQuestion, type Question } from "../lib/schema";
 
 const ROOT = join(dirname(new URL(import.meta.url).pathname), "..");
-const QUESTIONS_DIR = join(ROOT, "content", "questions");
+const SAMPLE = process.env.WORLDVIEW_SAMPLE_BANK === "1";
+if (SAMPLE && process.env.VERCEL_ENV === "production") {
+  console.error("error WORLDVIEW_SAMPLE_BANK=1 is not allowed in production builds");
+  process.exit(1);
+}
+const QUESTIONS_DIR = SAMPLE ? join(ROOT, "tests", "fixtures", "sample-bank") : join(ROOT, "content", "questions");
+if (SAMPLE) console.warn("warn  using the SAMPLE bank (tests/fixtures/sample-bank): fake questions, never ship");
 const OUT = join(ROOT, "lib", "generated", "bank.json");
 const OUT_FULL = join(ROOT, "lib", "generated", "questions-full.json");
 
@@ -115,7 +127,7 @@ if (args.has("--write")) {
     source: { title: q.sources[0].title, publisher: q.sources[0].publisher, url: q.sources[0].url, year: q.sources[0].year },
   }));
   mkdirSync(dirname(OUT), { recursive: true });
-  writeFileSync(OUT, JSON.stringify({ generated: today, questions: client }));
-  writeFileSync(OUT_FULL, JSON.stringify({ generated: today, questions: shipped }));
+  writeFileSync(OUT, JSON.stringify({ generated: today, sample: SAMPLE, questions: client }));
+  writeFileSync(OUT_FULL, JSON.stringify({ generated: today, sample: SAMPLE, questions: shipped }));
   console.log(`wrote ${relative(ROOT, OUT)} and ${relative(ROOT, OUT_FULL)} with ${client.length} question(s)`);
 }

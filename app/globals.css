@@ -1,26 +1,132 @@
 @import "tailwindcss";
 
+/*
+ * Design tokens. Calm, editorial, data-literate: warm paper, ink, one navy
+ * accent for data, reserved status colors for right / wrong (always paired
+ * with an icon and a word, never color alone).
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --sunk: #f1efea;
+  --track: #d9d4ca;
+  --ink: #1a1c1e;
+  --muted: #565c63;
+  --line: #e2ded6;
+  --accent: #1f4e79;
+  --accent-soft: #dfe8f1;
+  --on-accent: #ffffff;
+  --good: #1b6e43;
+  --good-soft: #e5f2ea;
+  --bad: #a8261b;
+  --bad-soft: #fbeae8;
+  --chimp: #8a5a12;
+  --focus: #1f6fd1;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --bg: #121416;
+    --surface: #1a1d20;
+    --sunk: #22262a;
+    --track: #363b41;
+    --ink: #ecebe7;
+    --muted: #a3a9b0;
+    --line: #30353a;
+    --accent: #8ab8e6;
+    --accent-soft: #1e2c3a;
+    --on-accent: #0b1520;
+    --good: #6fcf97;
+    --good-soft: #15291e;
+    --bad: #f29589;
+    --bad-soft: #351a17;
+    --chimp: #e3ac5c;
+    --focus: #8ab8e6;
   }
 }
 
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunk: var(--sunk);
+  --color-track: var(--track);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-chimp: var(--chimp);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif), ui-serif, Georgia, serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: light dark;
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+a {
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+/* Keyboard hints only where there is a keyboard and a pointer that hovers. */
+.kbd-hint {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .kbd-hint {
+    display: inline-flex;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-rise {
+  animation: rise 220ms ease-out both;
+}
+
+/* Headings focused by script (tabindex=-1) to move screen readers along. */
+[tabindex="-1"]:focus {
+  outline: none;
 }

@@ -1,0 +1,38 @@
+{
+  "id": "sample-22-education",
+  "domain": "education",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 22 (education): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Under 1 million",
+    "About 10 million",
+    "About 100 million"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 22: placeholder, not real data",
+  "figure_year": 2022,
+  "explanation": "Sample explanation 22. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 22: some people overstate the placeholder value.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 22",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/22",
+      "excerpt": "Placeholder excerpt for sample question 22; example.org is not a real source.",
+      "locator": "Table 22",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "sample-12-group-differences",
+  "domain": "group-differences",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 12 (group-differences): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Less than 10%",
+    "About 25%",
+    "About 50%",
+    "More than 75%"
+  ],
+  "answer": 0,
+  "figure": "Sample figure 12: placeholder, not real data",
+  "figure_year": 2022,
+  "explanation": "Sample explanation 12. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 12: some people overstate the placeholder value.",
+    "direction": "overestimate",
+    "opposite": "Sample opposite error 12: others deny the placeholder value exists."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Sample source document 12",
+      "publisher": "Example Statistics Office",
+      "kind": "national-statistics",
+      "url": "https://example.org/sample/12",
+      "excerpt": "Placeholder excerpt for sample question 12; example.org is not a real source.",
+      "locator": "Table 12",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Second sample source 12",
+      "publisher": "Example Meta-Analysis (2021)",
+      "kind": "meta-analysis",
+      "url": "https://example.org/meta/12",
+      "excerpt": "Second placeholder excerpt for sample question 12.",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

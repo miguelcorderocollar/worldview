@@ -1,0 +1,40 @@
+{
+  "id": "sample-05-economics",
+  "domain": "economics",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 5 (economics): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "About 1 in 100",
+    "About 1 in 20",
+    "About 1 in 5",
+    "About 1 in 2",
+    "Almost everyone"
+  ],
+  "answer": 0,
+  "figure": "Sample figure 5: placeholder, not real data",
+  "figure_year": 2020,
+  "explanation": "Sample explanation 5. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 5: some people overstate the placeholder value.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 5",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/5",
+      "excerpt": "Placeholder excerpt for sample question 5; example.org is not a real source.",
+      "locator": "Table 5",
+      "year": 2020,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

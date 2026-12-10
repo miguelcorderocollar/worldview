@@ -1,0 +1,37 @@
+{
+  "id": "sample-19-energy",
+  "domain": "energy",
+  "tags": [
+    "sample"
+  ],
+  "type": "comparison",
+  "prompt": "Sample question 19 (energy): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Group A",
+    "Group B"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 19: placeholder, not real data",
+  "figure_year": 2024,
+  "explanation": "Sample explanation 19. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 19: some people overstate the placeholder value.",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 19",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/19",
+      "excerpt": "Placeholder excerpt for sample question 19; example.org is not a real source.",
+      "locator": "Table 19",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

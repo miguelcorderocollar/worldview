@@ -1,0 +1,39 @@
+{
+  "id": "sample-23-education",
+  "domain": "education",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 23 (education): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Less than 10%",
+    "About 25%",
+    "About 50%",
+    "More than 75%"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 23: placeholder, not real data",
+  "figure_year": 2023,
+  "explanation": "Sample explanation 23. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 23: some people overstate the placeholder value.",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 23",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/23",
+      "excerpt": "Placeholder excerpt for sample question 23; example.org is not a real source.",
+      "locator": "Table 23",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

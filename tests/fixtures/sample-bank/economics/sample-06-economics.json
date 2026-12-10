@@ -1,0 +1,38 @@
+{
+  "id": "sample-06-economics",
+  "domain": "economics",
+  "tags": [
+    "sample"
+  ],
+  "type": "comparison",
+  "prompt": "Sample question 6 (economics): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Group A",
+    "Group B"
+  ],
+  "answer": 0,
+  "figure": "Sample figure 6: placeholder, not real data",
+  "figure_year": 2021,
+  "explanation": "Sample explanation 6. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 6: some people overstate the placeholder value.",
+    "direction": "underestimate",
+    "opposite": "Sample opposite error 6: others deny the placeholder value exists."
+  },
+  "sources": [
+    {
+      "title": "Sample source document 6",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/6",
+      "excerpt": "Placeholder excerpt for sample question 6; example.org is not a real source.",
+      "locator": "Table 6",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

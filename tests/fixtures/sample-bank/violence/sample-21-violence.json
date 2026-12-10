@@ -1,0 +1,39 @@
+{
+  "id": "sample-21-violence",
+  "domain": "violence",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 21 (violence): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Under 1 million",
+    "About 10 million",
+    "About 100 million"
+  ],
+  "answer": 0,
+  "figure": "Sample figure 21: placeholder, not real data",
+  "figure_year": 2021,
+  "explanation": "Sample explanation 21. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 21: some people overstate the placeholder value.",
+    "direction": "too-pessimistic",
+    "opposite": "Sample opposite error 21: others deny the placeholder value exists."
+  },
+  "sources": [
+    {
+      "title": "Sample source document 21",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/21",
+      "excerpt": "Placeholder excerpt for sample question 21; example.org is not a real source.",
+      "locator": "Table 21",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

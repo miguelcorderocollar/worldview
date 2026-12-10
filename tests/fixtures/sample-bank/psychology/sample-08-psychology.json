@@ -1,0 +1,47 @@
+{
+  "id": "sample-08-psychology",
+  "domain": "psychology",
+  "tags": [
+    "sample"
+  ],
+  "type": "level",
+  "prompt": "Sample question 8 (psychology): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Under 1 million",
+    "About 10 million",
+    "About 100 million"
+  ],
+  "answer": 2,
+  "figure": "Sample figure 8: placeholder, not real data",
+  "figure_year": 2023,
+  "explanation": "Sample explanation 8. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 8: some people overstate the placeholder value.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Sample source document 8",
+      "publisher": "Example Statistics Office",
+      "kind": "other-official",
+      "url": "https://example.org/sample/8",
+      "excerpt": "Placeholder excerpt for sample question 8; example.org is not a real source.",
+      "locator": "Table 8",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Second sample source 8",
+      "publisher": "Example Meta-Analysis (2021)",
+      "kind": "meta-analysis",
+      "url": "https://example.org/meta/8",
+      "excerpt": "Second placeholder excerpt for sample question 8.",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}

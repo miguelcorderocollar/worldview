@@ -1,0 +1,40 @@
+{
+  "id": "sample-13-group-differences",
+  "domain": "group-differences",
+  "tags": [
+    "sample"
+  ],
+  "type": "trend",
+  "prompt": "Sample question 13 (group-differences): this is fake placeholder text, not a real fact. Which option is marked correct?",
+  "options": [
+    "Fallen by half",
+    "Stayed about the same",
+    "Doubled"
+  ],
+  "answer": 1,
+  "figure": "Sample figure 13: placeholder, not real data",
+  "figure_year": 2023,
+  "explanation": "Sample explanation 13. This fixture exists only to develop and test the site; it is not a real finding.",
+  "misconception": {
+    "belief": "Sample misconception 13: some people overstate the placeholder value.",
+    "direction": "too-pessimistic",
+    "opposite": "Sample opposite error 13: others deny the placeholder value exists."
+  },
+  "causal_claim": "contested",
+  "sources": [
+    {
+      "title": "Sample source document 13",
+      "publisher": "Example Statistics Office",
+      "kind": "national-statistics",
+      "url": "https://example.org/sample/13",
+      "excerpt": "Placeholder excerpt for sample question 13; example.org is not a real source.",
+      "locator": "Table 13",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2036-12-10",
+  "status": "checked"
+}
