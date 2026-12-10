@@ -1,0 +1,54 @@
+{
+  "id": "social-security-vs-defense-spending",
+  "tags": [
+    "united-states",
+    "federal-budget"
+  ],
+  "type": "comparison",
+  "prompt": "In fiscal year 2025, which was larger in US federal spending: Social Security benefits or national defense?",
+  "options": [
+    "National defense",
+    "Social Security",
+    "About the same"
+  ],
+  "answer": 1,
+  "figure": "Social Security $1,581 billion (22.5% of outlays) vs national defense $916 billion (13.1%), FY2025",
+  "figure_year": 2025,
+  "explanation": "Social Security outlays were about 70% larger than national defense spending. Social Security has been the largest function of the federal budget for years, and defense accounts for about one dollar in eight.",
+  "misconception": {
+    "belief": "Defense is the biggest item in the federal budget (in a 2010 CNN poll the most common guess for the military share was over 50%, against 19% actual).",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "publisher": "Office of Management and Budget (FY2027 Budget)",
+      "kind": "national-statistics",
+      "url": "https://www.whitehouse.gov/omb/budget/historical-tables/",
+      "year": 2025,
+      "accessed": "2026-12-10",
+      "title": "Historical Tables, Table 3.1: Outlays by Superfunction and Function: 1940-2031",
+      "excerpt": "Table 3.1 - OUTLAYS BY SUPERFUNCTION AND FUNCTION:  1940 - 2031 (In millions of dollars)",
+      "locator": "Spreadsheet hist03z1_fy2027.xlsx, column 2025 (actual): National Defense 916,140; Social Security 1,580,673; Total, Federal outlays 7,011,105."
+    },
+    {
+      "title": "Poll Suggests Conflicting Ideas About Public Knowledge of the Budget",
+      "publisher": "Committee for a Responsible Federal Budget (reporting a CNN/ORC poll)",
+      "kind": "perception-survey",
+      "url": "https://www.crfb.org/node/3844",
+      "excerpt": "As it turns out, the public has a pretty good idea of the size of Social Security but way overestimates the portion of the budget that is dedicated to certain other domestic spending, foreign aid, and defense.",
+      "locator": "Poll table, Military row (most common range more than 50%, median 30%, actual 2010 19%)",
+      "year": 2010,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2027-12-10",
+  "domain": "government",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified in hist03z1_fy2027.xlsx: FY2025 (column CJ) National Defense 916,140; Social Security 1,580,673; total outlays 7,011,105 (13.1% and 22.5%); title cell matches the excerpt verbatim (hyphen form; the excerpt is only the table title, the numbers are in the locator). Answer is unambiguous. CRFB page matches verbatim and its table (Military: most common range over 50%, actual 19% in 2010) matches the misconception text. Edit: CRFB kind was mislabelled other-official though it is a think tank; relabelled values-survey because it only relays the CNN/ORC poll, and it is context for the misconception, not primary support (OMB carries the answer). The poll is from 2010, so ideally replace with a more recent survey."
+  }
+}

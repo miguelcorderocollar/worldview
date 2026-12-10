@@ -1,0 +1,48 @@
+{
+  "id": "us-belief-in-god-trend",
+  "domain": "cultures",
+  "tags": [
+    "religion",
+    "united-states",
+    "gallup"
+  ],
+  "type": "trend",
+  "prompt": "In Gallup polls in the 1950s and 1960s, 98% of US adults said yes when asked if they believe in God. What share said yes in Gallup's 2022 poll?",
+  "options": [
+    "About 45%",
+    "About 60%",
+    "About 80%",
+    "About 95%"
+  ],
+  "answer": 2,
+  "figure": "81% of US adults said they believe in God (Gallup, May 2022), down from 98% in the 1950s–60s and 87% in 2017",
+  "figure_year": 2022,
+  "explanation": "Belief in God in the US fell from 98% to 81%, the lowest in Gallup's trend, but a large majority still says yes. The figure depends on the wording: questions offering more options or asking about certainty give lower numbers.",
+  "misconception": {
+    "belief": "Belief in God in the US is still close to universal.",
+    "direction": "overestimate",
+    "opposite": "Assuming belief in the US has fallen to Western European levels; in 2022 about four in five Americans still said they believe in God."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Belief in God in U.S. Dips to 81%, a New Low",
+      "publisher": "Gallup",
+      "kind": "values-survey",
+      "url": "https://news.gallup.com/poll/393737/belief-god-dips-new-low.aspx",
+      "excerpt": "The vast majority of U.S. adults believe in God, but the 81% who do so is down six percentage points from 2017 and is the lowest in Gallup's trend. Between 1944 and 2011, more than 90% of Americans believed in God.",
+      "locator": "Opening paragraph; also: \"In those latter four surveys, a consistent 98% said they believed in God.\" Values and Beliefs poll, May 2-22, 2022, n=1,007",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-31",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "Excerpt and the locator's '98%' quote verified verbatim on the Gallup page; fieldwork May 2-22, 2022, n=1,007 confirmed. No later Gallup yes/no reading found; Gallup's 2023 item with a 'not sure' option (74%) is a different format, which the explanation's wording caveat covers, and the prompt pins 2022. 81% (±4) clearly separated from 60% and 95%. Both errors named; causal_claim none correct."
+  }
+}

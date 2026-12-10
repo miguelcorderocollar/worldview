@@ -1,0 +1,46 @@
+{
+  "id": "violence-us-violent-victimization-since-1993",
+  "domain": "violence",
+  "tags": [
+    "crime",
+    "united-states",
+    "ncvs"
+  ],
+  "type": "trend",
+  "prompt": "Compared with 1993, how has the rate of violent crime victimization in the United States (as measured by the National Crime Victimization Survey, which includes unreported crime) changed by 2024?",
+  "options": [
+    "It is higher",
+    "It is about the same",
+    "It is lower by about a quarter",
+    "It is lower by about half or more"
+  ],
+  "answer": 3,
+  "figure": "79.8 violent victimizations per 1,000 persons age 12+ in 1993 vs 23.3 in 2024 (down about 71%)",
+  "figure_year": 2024,
+  "explanation": "Survey-measured violent victimization, which includes crimes not reported to police, fell by about 70% between 1993 and 2024. The 2024 survey ran a redesigned questionnaire alongside the legacy one; this comparison uses the legacy series.",
+  "misconception": {
+    "belief": "Violent crime in the US is higher than it was a generation ago.",
+    "direction": "wrong-direction"
+  },
+  "sources": [
+    {
+      "title": "Criminal Victimization, 2024",
+      "publisher": "Bureau of Justice Statistics (NCVS)",
+      "kind": "national-statistics",
+      "url": "https://bjs.ojp.gov/library/publications/criminal-victimization-2024",
+      "excerpt": "In 2024, there were 23.3 violent victimizations per 1,000 persons age 12 or older in the United States.",
+      "locator": "Page summary text; the bulletin PDF (https://bjs.ojp.gov/document/cv24.pdf) has the 'not significantly different from 2023' sentence and Appendix table 1: 1993 79.8 per 1,000 (95% CI 74.02-85.51); 2024 23.3 (19.80-26.79)",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Original excerpt was only in the PDF, not the cited HTML page; replaced with the page's verbatim sentence (23.3 per 1,000) and confirmed the original sentence plus 1993 value 79.8 in the PDF appendix table 1. Dropped unsupported explanation claims (police-recorded crime halved; '2025 preliminary figures') and replaced with PDF-verified note on the split-sample redesign (redesigned 2024 rate 28.7 is still far below 79.8, answer unaffected). Neutral wording; correct option clearly separated."
+  }
+}

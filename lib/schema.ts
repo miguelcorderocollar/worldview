@@ -21,6 +21,9 @@ export const SOURCE_KINDS = [
   "meta-analysis", // peer-reviewed meta-analysis or systematic review
   "large-study", // large replicated study / registered multi-site replication
   "other-official", // other intergovernmental or official body (e.g. SIPRI, IHME GBD)
+  // Evidence for the misconception only (Ipsos Perils of Perception, KFF, Gallup
+  // opinion polls…). Never supports the answer and can't be the first source.
+  "perception-survey",
 ] as const;
 
 /**
@@ -133,7 +136,10 @@ export const QuestionSchema = z
     if (SENSITIVE_DOMAINS.includes(q.domain) && !q.sensitive) {
       ctx.addIssue({ code: "custom", path: ["sensitive"], message: `questions in '${q.domain}' must set sensitive: true` });
     }
-    if (q.sources.every((s) => s.kind === "owid-gapminder")) {
+    if (q.sources[0]?.kind === "perception-survey") {
+      ctx.addIssue({ code: "custom", path: ["sources", 0, "kind"], message: "the first source must support the answer, not the misconception" });
+    }
+    if (q.sources.every((s) => s.kind === "owid-gapminder" || s.kind === "perception-survey")) {
       ctx.addIssue({
         code: "custom",
         path: ["sources"],

@@ -1,0 +1,56 @@
+{
+  "id": "us-foreign-aid-share-of-budget",
+  "tags": [
+    "united-states",
+    "federal-budget",
+    "foreign-aid"
+  ],
+  "type": "level",
+  "prompt": "In fiscal year 2025, roughly what share of total US federal spending went to international affairs, the budget category that includes foreign aid and diplomacy?",
+  "options": [
+    "Less than 2%",
+    "About 5%",
+    "About 10%",
+    "About 25%"
+  ],
+  "answer": 0,
+  "figure": "International affairs outlays $45.2 billion of $7,011 billion total federal outlays = 0.6% (FY2025); 0.8% in FY2024",
+  "figure_year": 2025,
+  "explanation": "Everything the US spends on international affairs, including foreign aid, is well under 1% of federal outlays. Foreign aid alone is smaller still. In a February 2025 KFF poll the average guess was 26%.",
+  "misconception": {
+    "belief": "Foreign aid takes up a quarter or more of the federal budget.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "publisher": "Office of Management and Budget (FY2027 Budget)",
+      "kind": "national-statistics",
+      "url": "https://www.whitehouse.gov/omb/budget/historical-tables/",
+      "year": 2025,
+      "accessed": "2026-12-10",
+      "title": "Historical Tables, Table 3.1: Outlays by Superfunction and Function: 1940-2031",
+      "excerpt": "Table 3.1 - OUTLAYS BY SUPERFUNCTION AND FUNCTION:  1940 - 2031 (In millions of dollars)",
+      "locator": "Spreadsheet hist03z1_fy2027.xlsx, column 2025 (actual): International Affairs 45,171; Total, Federal outlays 7,011,105. Column 2024: 56,396 and 6,735,261."
+    },
+    {
+      "title": "KFF Health Tracking Poll February 2025: The Public's Views on Global Health and USAID",
+      "publisher": "KFF",
+      "kind": "perception-survey",
+      "url": "https://www.kff.org/global-health-policy/poll-finding/kff-health-tracking-poll-february-2025-the-publics-views-on-global-health-and-usaid/",
+      "excerpt": "Nearly nine in ten (86%) adults overestimate the share of the federal budget spent on foreign aid, saying on average that the U.S. spends about a quarter (26%) of its budget on foreign aid.",
+      "locator": "Key findings",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2027-12-10",
+  "domain": "government",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "Verified in hist03z1_fy2027.xlsx: International Affairs FY2025 45,171 and total 7,011,105 = 0.64%; FY2024 56,396 / 6,735,261 = 0.84%. OMB title excerpt matches verbatim (title only; data in locator). KFF excerpt appears verbatim (86% overestimate, average 26%). Only 'Less than 2%' is defensible; FY2026 estimate (59,670 of 7,540,434, 0.8%) is also under 2%. Wording defines international affairs as the category including aid and diplomacy."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "child-dtp3-vaccination",
+  "domain": "health",
+  "tags": [
+    "vaccination",
+    "gapminder"
+  ],
+  "type": "level",
+  "prompt": "What share of the world's infants receive all three recommended doses of the DTP (diphtheria, tetanus, pertussis) vaccine in their first year?",
+  "options": [
+    "About 20%",
+    "About 40%",
+    "About 60%",
+    "About 85%"
+  ],
+  "answer": 3,
+  "figure": "85% completed three DTP doses (about 110 million infants); 90% received at least one dose (2025)",
+  "figure_year": 2025,
+  "explanation": "Most of the world's infants get the full basic vaccine series, though some 13.5 million still received no vaccine at all. Coverage is one point below its 2019 level.",
+  "misconception": {
+    "belief": "Most children in the world are not vaccinated.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "Global childhood immunization coverage inches forward despite conflict and hesitancy (WHO-UNICEF WUENIC 2025 data)",
+      "publisher": "WHO and UNICEF",
+      "kind": "un-agency",
+      "url": "https://www.unicef.org/press-releases/global-childhood-immunization-coverage-inches-forward-despite-conflict-and-hesitancy",
+      "year": 2025,
+      "accessed": "2026-12-10",
+      "excerpt": "In 2025, 90 per cent of infants globally – or nearly 116 million – received at least one dose of a diphtheria, tetanus and pertussis (DTP) vaccine, and 85 per cent – or 110 million – completed the full three-dose series",
+      "locator": "Joint news release, 15 July 2026, opening paragraph (annual WHO-UNICEF Estimates of National Immunization Coverage)"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2027-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "Excerpt confirmed verbatim on the UNICEF news release (dated 15 July 2026): 90 per cent / nearly 116 million at least one dose; 85 per cent / 110 million three doses. 13.5 million zero-dose children and 'one point below 2019 levels' also confirmed on the page. 85% clearly separated from the other options. Latest WUENIC data (2025)."
+  }
+}

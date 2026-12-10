@@ -1,0 +1,45 @@
+{
+  "id": "violence-world-homicide-rate",
+  "domain": "violence",
+  "tags": [
+    "homicide",
+    "global"
+  ],
+  "type": "level",
+  "prompt": "Roughly how many people per 100,000 are victims of intentional homicide worldwide each year?",
+  "options": [
+    "About 1",
+    "About 6",
+    "About 20",
+    "About 60"
+  ],
+  "answer": 1,
+  "figure": "5.8 homicide victims per 100,000 population (about 458,000 victims)",
+  "figure_year": 2021,
+  "explanation": "The global homicide rate is about 6 per 100,000, and 2021 was exceptionally high. Rates range from about 2 in Europe and Asia to about 15 in the Americas.",
+  "misconception": {
+    "belief": "The world is extremely violent, with rates in the tens per 100,000.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Global Study on Homicide 2023 (press release)",
+      "publisher": "UNODC",
+      "kind": "un-agency",
+      "url": "https://unodc.org/unodc/press/releases/2023/December/fifty-two-people-lost-their-lives-to-homicide-globally-every-hour-in-2021--says-new-report-from-unodc.html",
+      "excerpt": "The homicide rates in Asia (2.3), Europe (2.2), and Oceania (2.9) fell well below the global per capita average of 5.8 per 100,000 population.",
+      "locator": "Section 'Homicide rates vary by region'; the study (Key figures at a glance) gives 458,000 victims in 2021",
+      "year": 2021,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "UNODC excerpt verbatim on the press release; 458,000 victims, 2021 'exceptionally lethal', Americas 15 per 100,000, Asia 2.3 / Europe 2.2 all confirmed on the page. Answer ~6 robust to year. Note: single source (UN agency, acceptable) and 2021 is the latest Global Study edition found; newer UNODC portal data exist and could be added as a second source."
+  }
+}

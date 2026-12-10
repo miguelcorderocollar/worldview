@@ -1,0 +1,59 @@
+{
+  "id": "things-people-interest-overlap",
+  "domain": "sex-differences",
+  "tags": [
+    "meta-analysis",
+    "effect-size",
+    "overlap",
+    "vocational-interests"
+  ],
+  "type": "level",
+  "prompt": "A meta-analysis of interest tests taken by about 500,000 people measured preference for working with things (machines, tools) versus people. Roughly what share of women lean further toward things than the average man?",
+  "options": [
+    "Almost none (under 2%)",
+    "About 1 in 6 (18%)",
+    "About 4 in 10 (40%)",
+    "About half (no difference)"
+  ],
+  "answer": 1,
+  "figure": "Things-People effect size d = 0.93 (503,188 respondents, 47 inventories); under normality about 18% of women score above the male mean and the distributions overlap about 64%",
+  "figure_year": 2009,
+  "explanation": "This is one of the largest psychological sex differences measured (d = 0.93; a 2016 US study of 1.3 million people found d = 1.01). Assuming normal distributions, about 18% of women are more things-oriented than the average man, and the two distributions still overlap by about 64%, so many individual women prefer things-oriented work. Effect sizes varied across tests (some item designs shrink the gap), and this question is about the size of the gap, not its cause, which is debated.",
+  "misconception": {
+    "belief": "Men and women have essentially the same average interest in working with things versus people, or differ only slightly.",
+    "direction": "underestimate",
+    "opposite": "Assuming almost no women prefer working with things; the distributions overlap substantially and the average describes the group, not any individual."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "Men and things, women and people: a meta-analysis of sex differences in interests (Psychological Bulletin 135(6):859-884)",
+      "publisher": "Su, Rounds & Armstrong (2009), American Psychological Association",
+      "kind": "meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19883140/",
+      "excerpt": "Technical manuals for 47 interest inventories were used, yielding 503,188 respondents. Results showed that men prefer working with things and women prefer working with people, producing a large effect size (d = 0.93) on the Things-People dimension.",
+      "locator": "Abstract (DOI 10.1037/a0017364). Share above the male mean = Φ(−0.93) ≈ 17.6%; overlap coefficient = 2Φ(−0.93/2) ≈ 64%, both computed by us assuming normal distributions with equal variance. The abstract also notes average effect sizes ranged from 0.08 to 0.79 across inventories.",
+      "year": 2009,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Vocational interests in the United States: Sex, age, ethnicity, and year effects (Journal of Counseling Psychology, vol. 63)",
+      "publisher": "Morris (2016), American Psychological Association",
+      "kind": "large-study",
+      "url": "https://hk.themyersbriggs.com/content/Research%20and%20White%20Papers/Strong/Morris_2016_Vocational_Interests_in_the_United_States_JCounselingPsych.pdf",
+      "excerpt": "Using Prediger’s (1982) model, women were more interested in people (d = 1.01) and ideas (d = .18), while men were more interested in things and data.",
+      "locator": "Abstract (DOI 10.1037/cou0000164); N = 1,283,110 Strong Interest Inventory respondents, 2005–2014. Replicates Su et al. with a sample over twice as large; Φ(−1.01) ≈ 16% of women above the male mean, still 'about 1 in 6'. The PDF renders '=' as a special glyph.",
+      "year": 2016,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified the Su et al. 2009 excerpt and the 0.08–0.79 range verbatim against the PubMed abstract (via Europe PMC). Recomputed: Φ(−0.93) = 17.6% above the male mean; overlap 2Φ(−0.465) = 64.2%; both correct. Representativeness: Morris 2016 (N = 1,283,110, Strong Interest Inventory) found d = 1.01 on People-Things (16% above the male mean), so the answer survives the largest later dataset; 40% would need d ≈ 0.25 and is not defensible. Edits: removed the implied causal claim about occupational gaps from the misconception belief (now purely about the size of the interest gap); explanation notes Morris's replication and that the cause is debated; added Morris 2016 as a corroborating large-study source. causal_claim none is honest; equal-variance normal assumption is disclosed."
+  }
+}

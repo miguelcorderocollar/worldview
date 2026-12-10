@@ -11,10 +11,14 @@ job is to break them. You have web access.
 `docs/question-format.md`.
 
 ## For each question
-1. Open every source URL. Is the `excerpt` really on that page (verbatim, or
+1. Open every source URL. Confirm excerpts against raw text (HTML source,
+   PDF text, PubMed/Europe PMC abstracts), not a summarising fetch tool, which
+   can paraphrase. Check that every number in `figure` and `explanation`
+   appears in a cited source. Is the `excerpt` really on that page (verbatim, or
    in the named table/section)? Does it support the `figure` and the answer?
    Is it the latest edition, and is the source an accepted kind?
-2. Is any other option also defensible given the source's uncertainty,
+2. Does the comparison hold for the obvious subgroups (age, sex, working-age),
+   or does it reverse for a large one? Is any other option also defensible given the source's uncertainty,
    definitions (e.g. $2.15 vs $3.00 poverty line), or other authoritative
    sources? Is the correct option clearly separated?
 3. Is the wording ambiguous, leading, or loaded? Could a careful reader

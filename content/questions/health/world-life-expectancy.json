@@ -1,0 +1,45 @@
+{
+  "id": "world-life-expectancy",
+  "domain": "health",
+  "tags": [
+    "life-expectancy",
+    "gapminder"
+  ],
+  "type": "level",
+  "prompt": "What is the average life expectancy at birth for all people in the world today?",
+  "options": [
+    "About 60 years",
+    "About 67 years",
+    "About 73 years",
+    "About 80 years"
+  ],
+  "answer": 2,
+  "figure": "73.3 years (2024, both sexes), up 8.4 years since 1995",
+  "figure_year": 2024,
+  "explanation": "A baby born today can expect to live about 73 years on average, more than in 1995 by over eight years. Life expectancy dipped during COVID-19 and has since recovered.",
+  "misconception": {
+    "belief": "Life expectancy in much of the world is still around 50-60 years.",
+    "direction": "too-pessimistic"
+  },
+  "sources": [
+    {
+      "title": "World Population Prospects 2024: Summary of Results",
+      "publisher": "UN DESA Population Division",
+      "kind": "un-agency",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+      "year": 2024,
+      "accessed": "2026-12-10",
+      "excerpt": "Globally, life expectancy at birth reached 73.3 years in 2024, an increase of more than 8.4 years since 1995 (figure 1.6).",
+      "locator": "Chapter 1, life expectancy paragraph (PDF p. 24); also Key findings, p. VII"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "WPP2024 Summary: 'Globally, life expectancy at birth reached 73.3 years in 2024, an increase of more than 8.4 years since 1995 (figure 1.6)' confirmed verbatim in the PDF text (key findings says 'of 8.4 years'). 73 clearly separated from 67 and 80. Figure and explanation consistent. No edits needed beyond notes; COVID dip claim in the explanation is general knowledge about the same series (not quoted in the excerpt)."
+  }
+}

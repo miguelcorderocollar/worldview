@@ -1,0 +1,47 @@
+{
+  "id": "girls-primary-completion-low-income",
+  "tags": [
+    "girls",
+    "primary-school",
+    "gender"
+  ],
+  "type": "level",
+  "prompt": "In low-income countries, roughly what share of girls complete primary school (primary completion rate)?",
+  "options": [
+    "About 20%",
+    "About 40%",
+    "About 60%",
+    "About 80%",
+    "About 95%"
+  ],
+  "answer": 2,
+  "figure": "61% primary completion rate for girls in low-income countries (2023)",
+  "figure_year": 2023,
+  "explanation": "UNESCO Institute for Statistics data in the World Bank database show a female primary completion rate of 61% in low-income countries in 2023, against about 88% worldwide in 2024. The rate counts new entrants to the last primary grade regardless of age.",
+  "misconception": {
+    "belief": "Nearly all girls now finish primary school everywhere.",
+    "direction": "too-optimistic"
+  },
+  "sources": [
+    {
+      "title": "Primary completion rate, female (% of relevant age group), low income, 2023",
+      "publisher": "World Bank (World Development Indicators; UNESCO Institute for Statistics)",
+      "kind": "world-bank",
+      "url": "https://api.worldbank.org/v2/country/LIC/indicator/SE.PRM.CMPT.FE.ZS?format=json&date=2023",
+      "excerpt": "\"indicator\":{\"id\":\"SE.PRM.CMPT.FE.ZS\",\"value\":\"Primary completion rate, female (% of relevant age group)\"},\"country\":{\"id\":\"XM\",\"value\":\"Low income\"},\"countryiso3code\":\"\",\"date\":\"2023\",\"value\":61.0197296142578",
+      "locator": "API record for indicator SE.PRM.CMPT.FE.ZS, Low income, 2023 (database updated 2026-11-11; 2024 not yet available)",
+      "year": 2023,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2028-12-10",
+  "domain": "education",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass",
+    "checker_notes": "World Bank API re-queried: LIC female SE.PRM.CMPT.FE.ZS 2023 = 61.0197296142578, lastupdated 2026-11-11; excerpt matches the JSON. World female 2024 = 87.74 (explanation \"about 88%\") confirmed. 2024 LIC value not available."
+  }
+}

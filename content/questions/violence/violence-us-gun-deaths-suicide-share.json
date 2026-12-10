@@ -1,0 +1,46 @@
+{
+  "id": "violence-us-gun-deaths-suicide-share",
+  "domain": "violence",
+  "tags": [
+    "firearms",
+    "suicide",
+    "united-states"
+  ],
+  "type": "level",
+  "prompt": "Of all firearm deaths in the United States, what share are suicides (rather than homicides, accidents or other causes)?",
+  "options": [
+    "About 1 in 10",
+    "About 1 in 4",
+    "About 4 in 10",
+    "More than half"
+  ],
+  "answer": 3,
+  "figure": "More than half of firearm deaths were suicides and about one-third were homicides (more than 44,000 firearm deaths in 2024)",
+  "figure_year": 2024,
+  "explanation": "Most US gun deaths are suicides, not homicides. In 2024, more than half of firearm deaths were suicides and about one-third were homicides.",
+  "misconception": {
+    "belief": "Most gun deaths in the US are homicides.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Firearm Violence: Facts and Stats",
+      "publisher": "CDC (mortality data, NCHS / WONDER)",
+      "kind": "national-statistics",
+      "url": "https://www.cdc.gov/firearm-violence/data-research/facts-stats/index.html",
+      "excerpt": "More than half of firearm-related deaths were suicides and one-third were homicides.",
+      "locator": "Quick stats, 2024 data; page also states 'In 2024, there were more than 44,000 firearm-related deaths in the United States according to mortality data.'",
+      "year": 2024,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "CDC excerpt confirmed verbatim via fetch (CDC site blocked direct download; fetch tool quoted it and the 44,000 sentence). Removed the 62% / 27,593 figure and 'about 6 in 10' wording, which came from Pew, not the cited CDC page; answer 'More than half' is fully supported. Wording neutral. Only one source (national statistics, acceptable); consider adding CDC WONDER as a second."
+  }
+}

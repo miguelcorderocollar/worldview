@@ -1,0 +1,56 @@
+{
+  "id": "us-federal-debt-share-of-gdp",
+  "tags": [
+    "united-states",
+    "federal-debt",
+    "public-finance"
+  ],
+  "type": "level",
+  "prompt": "At the end of fiscal year 2025, roughly how large was US federal debt held by the public (debt owed to investors, the Federal Reserve and others outside federal government accounts) as a share of the country's annual economic output (GDP)?",
+  "options": [
+    "About 40%",
+    "About 65%",
+    "About 100%",
+    "About 150%"
+  ],
+  "answer": 2,
+  "figure": "Federal debt held by the public $30,167,224 million = 99.5% of GDP at the end of FY2025 (gross federal debt incl. intragovernmental holdings: 123.3%)",
+  "figure_year": 2025,
+  "explanation": "US debt held by the public was almost exactly the size of one year of GDP at the end of FY2025, and the broader gross measure was higher still. In a 13-country 2024 survey, a majority of respondents underestimated their own country's debt-to-GDP ratio, especially where debt exceeds 100% of GDP.",
+  "misconception": {
+    "belief": "Government debt is much smaller relative to the economy than it really is.",
+    "direction": "underestimate"
+  },
+  "sources": [
+    {
+      "title": "Historical Tables, Table 7.1: Federal Debt at the End of Year: 1940-2025",
+      "publisher": "Office of Management and Budget (FY2027 Budget)",
+      "kind": "national-statistics",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist07z1_fy2027.xlsx",
+      "excerpt": "Table 7.1 - FEDERAL DEBT AT THE END OF YEAR:  1940 - 2025",
+      "locator": "Spreadsheet hist07z1_fy2027.xlsx, linked from the OMB Historical Tables page (https://www.whitehouse.gov/omb/budget/historical-tables/), row 2025: Gross Federal Debt 37,374,964; Equals: Held by the Public (Total) 30,167,224 (millions of dollars); as percentages of GDP: Gross Federal Debt 123.3, Held by the Public Total 99.5 (2024: 97.4). Excerpt is the sheet's title cell; the data are in the spreadsheet cells.",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Debt, Distrust, and Democratic Dilemmas: How Public Perceptions Can Shape Fiscal Policy (SUERF Policy Brief No 1312, based on NBER Working Paper 34382)",
+      "publisher": "Bianchi, Dabla-Norris and Khalid, SUERF",
+      "kind": "perception-survey",
+      "url": "https://www.suerf.org/wp-content/uploads/2025/11/SUERF-Policy-Brief-1312_Bianchi-Dabla-Norris-Khalid.pdf",
+      "excerpt": "Notably, a majority of respondents systematically underestimate the debt-to-GDP ratio in their country, particularly in countries where public debt exceeds 100 percent of GDP.",
+      "locator": "Section 'What Citizens Know (and Don't Know) About Debt' and Figure 1; survey of 27,000 respondents in 13 countries, April-May 2024, question 'What do you think the current level of government debt is in percent of your country's Gross Domestic Product (GDP)?'. Country medians are shown only in the chart, not in text: for the United States the median estimate is roughly 70% and the upper quartile roughly 100%, against an actual value plotted near 120% (general government gross debt, a broader measure than this question's), so most US respondents also guessed below the 99.5% held-by-the-public figure; the underlying NBER paper PDF was not retrievable.",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "review_after": "2027-12-10",
+  "domain": "government",
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Parsed hist07z1_fy2027.xlsx (FY2027 Budget, latest): FY2025 held by the public 30,167,224 $m = 99.5% of GDP, gross 123.3%; title cell matches the excerpt verbatim (double space included). 'About 100%' clearly separated; the prompt defines the held-by-the-public measure, so the gross 123% does not make 150% defensible. SUERF excerpt verbatim in the PDF text; 13 countries, 27,000 respondents, April-May 2024 confirmed. Checked the US specifically in Figure 1: US median perceived ~70%, upper quartile ~100%, below both the plotted actual (~120%) and 99.5%, so the misconception holds for the US. Edits: source URL now points at the spreadsheet that contains the excerpt (landing page in locator); locator records the US chart reading. 'About 65%' is a good distractor near the US median guess."
+  }
+}

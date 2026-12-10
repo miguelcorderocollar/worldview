@@ -1,0 +1,69 @@
+{
+  "id": "math-score-gap-size",
+  "domain": "sex-differences",
+  "tags": [
+    "pisa",
+    "mathematics",
+    "effect-size",
+    "education"
+  ],
+  "type": "level",
+  "prompt": "In PISA 2025, which tests 15-year-olds, how large was the average gap in mathematics scores between boys and girls across OECD countries?",
+  "options": [
+    "No gap: boys and girls average the same",
+    "Small: boys ahead by about a tenth of a standard deviation",
+    "Moderate: boys ahead by about half a standard deviation",
+    "Large: boys ahead by a full standard deviation or more"
+  ],
+  "answer": 1,
+  "figure": "Boys ahead by 13 PISA score points on average across OECD countries (PISA 2025); with a scale SD of about 100, d ≈ 0.13",
+  "figure_year": 2025,
+  "explanation": "Boys averaged 13 points higher on a scale where the standard deviation is about 100 (d ≈ 0.13); assuming normal distributions, the scores overlap about 95%, so the average says almost nothing about an individual. The gap varies by country (in PISA 2022 girls were ahead in 17 systems, boys in 40), and a 2010 meta-analysis of 242 studies found d = 0.05. This concerns averages: among the highest performers the PISA 2025 gap favouring boys is larger (24 points).",
+  "misconception": {
+    "belief": "Boys are much better at maths than girls on average.",
+    "direction": "overestimate",
+    "opposite": "Claiming there is no average maths gap anywhere; PISA finds a small but statistically significant gap favouring boys on the OECD average and in many countries."
+  },
+  "causal_claim": "none",
+  "sources": [
+    {
+      "title": "PISA 2025 Results (Volume I): Future-Ready Students",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/pisa-2025-results-volume-i_5265bfb1/73451bc5-en.pdf",
+      "excerpt": "Girls outperformed boys in reading by 30 points on average across OECD countries, while boys outperformed girls in mathematics by 13 points.",
+      "locator": "Chapter 1 key findings (PDF p. 71); Chapter 2 (PDF p. 133): \"In mathematics, boys outperformed girls on average mean scores (by 13 score points), as well as at both extremes of the performance distribution\", with a 24-point gap among the highest performers; Box 1 (PDF p. 25): \"a one-point difference on the PISA scale therefore corresponds to an effect size (Cohen’s d) of 0.01\"",
+      "year": 2025,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "PISA 2022 Results (Volume I): The State of Learning and Equity in Education",
+      "publisher": "OECD",
+      "kind": "oecd",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/12/pisa-2022-results-volume-i_76772a36/53f23881-en.pdf",
+      "excerpt": "While boys outperformed girls in mathematics in 40 countries and economies, girls outperformed boys in another 17 countries or economies.",
+      "locator": "Chapter 4, 'Gender and mean performance' (PDF p. 125) (cross-country variation)",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "New trends in gender and mathematics performance: a meta-analysis (Psychological Bulletin 136(6):1123-35)",
+      "publisher": "Lindberg, Hyde, Petersen & Linn (2010), American Psychological Association",
+      "kind": "meta-analysis",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3057475/",
+      "excerpt": "we meta-analyzed data from 242 studies published between 1990 and 2007, representing the testing of 1,286,350 people. Overall, d = .05, indicating no gender difference",
+      "locator": "Abstract",
+      "year": 2010,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": true,
+  "last_verified": "2026-12-10",
+  "review_after": "2029-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Verified all three excerpts verbatim in the PDFs/PMC text (PISA 2025 key findings PDF p. 71, Chapter 2 PDF p. 133, Box 1 PDF p. 25; PISA 2022 PDF p. 125; Lindberg 2010 abstract). Recomputed overlap for d = 0.13: 2Φ(−0.065) ≈ 94.8%, correct. PISA 2025 is the latest cycle; the gap widened from 2022 (by 4 points on 35 OECD countries) but remains about a tenth of an SD, and the cross-national meta-analytic literature (Lindberg 2010; Else-Quest et al. 2010) agrees it is near zero to small, so only option 1 is defensible. Edits: Lindberg excerpt corrected to the verbatim 'd = .05'; explanation now names the larger top-tail gap (24 points) so the 'denying differences' side is fair; locators corrected to PDF pages. causal_claim none is honest."
+  }
+}

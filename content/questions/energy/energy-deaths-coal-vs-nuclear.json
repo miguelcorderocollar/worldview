@@ -1,0 +1,57 @@
+{
+  "id": "energy-deaths-coal-vs-nuclear",
+  "domain": "energy",
+  "tags": [
+    "nuclear",
+    "coal",
+    "safety",
+    "electricity"
+  ],
+  "type": "comparison",
+  "prompt": "Counting both accidents and air pollution, how do deaths per unit of electricity from coal power compare with those from nuclear power?",
+  "options": [
+    "About the same",
+    "Coal causes about 3 times as many deaths",
+    "Coal causes about 10 times as many deaths",
+    "Coal causes more than 100 times as many deaths"
+  ],
+  "answer": 3,
+  "figure": "Coal about 24.6 vs nuclear about 0.07 deaths per TWh in Europe (about 330 times; Markandya & Wilkinson 2007); OWID's nuclear estimate of 0.03 gives about 800 times",
+  "figure_year": 2007,
+  "explanation": "Coal is far deadlier per unit of electricity, mostly through air pollution. Even counting Chernobyl and Fukushima, nuclear causes hundreds of times fewer deaths. Estimates are uncertain, but the gap is far wider than any plausible error.",
+  "misconception": {
+    "belief": "Nuclear power is among the deadliest ways to make electricity.",
+    "direction": "overestimate"
+  },
+  "sources": [
+    {
+      "title": "Electricity generation and health",
+      "publisher": "Markandya A, Wilkinson P, The Lancet 370(9591):979-990 (peer-reviewed review)",
+      "kind": "meta-analysis",
+      "url": "https://gwern.net/doc/technology/2007-markandya.pdf",
+      "excerpt": "Coal31 0·02 (0·005–0·08) 0·10 (0·025–0·4) 24·5 (6·1–98·0) 225 (56·2–899) 13 288 (3322–53 150) […] Nuclear31,32 0·003 0·019 0·052 0·22",
+      "locator": "Table 2 (p. 980), 'Health effects of electricity generation in Europe by primary energy source (deaths/cases per TWh)'; the excerpt joins the coal row and the nuclear row ([…] = the gas, oil and biomass rows in between). Columns: accidents among the public, occupational accidents, air-pollution-related deaths (for nuclear, all cancer-related deaths), serious illness, minor illness; mean estimates, with 95% CI for coal. Row labels carry reference numbers 31 (and 32). Totals: coal 0.02+0.10+24.5 = 24.62, nuclear 0.003+0.019+0.052 = 0.074 deaths/TWh. DOI 10.1016/S0140-6736(07)61253-7 (paywalled); full text read from a third-party PDF mirror at gwern.net. A Lancet Series review of the EU ExternE estimates rather than a formal meta-analysis; it is the underlying source OWID cites",
+      "year": 2007,
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "What are the safest and cleanest sources of energy?",
+      "publisher": "Our World in Data (Hannah Ritchie), using Markandya & Wilkinson (2007) and Sovacool et al. (2016)",
+      "kind": "owid-gapminder",
+      "url": "https://ourworldindata.org/safest-sources-of-energy",
+      "excerpt": "Nuclear energy, for example, results in 99.9% fewer deaths than brown coal; 99.8% fewer than coal; 99.7% fewer than oil; and 97.6% fewer than gas.",
+      "locator": "Section 'Death rates from energy production'; chart 'Death rates per unit of electricity production' (grapher death-rates-from-energy-production-per-twh: coal 24.62, nuclear 0.03 deaths per TWh, nuclear including Chernobyl and Fukushima; sources Markandya & Wilkinson 2007, Sovacool et al. 2016, UNSCEAR 2008 and 2018). Text: in the 'Euroville' example nuclear kills one person every 33 years. Article first published 2017, last updated July 2022; carbon-intensity figures updated March 2024",
+      "year": 2022,
+      "accessed": "2026-12-10"
+    }
+  ],
+  "sensitive": false,
+  "last_verified": "2026-12-10",
+  "review_after": "2028-12-10",
+  "status": "checked",
+  "pipeline": {
+    "batch": "2026-12-pilot",
+    "checker_verdict": "pass-with-edits",
+    "checker_notes": "Markandya & Wilkinson Table 2 confirmed in pdftotext of the gwern.net mirror: coal 0·02/0·10/24·5, nuclear 0·003/0·019/0·052 (totals 24.62 vs 0.074, ratio ~330). OWID excerpt verbatim in the page HTML; coal 24.62 and nuclear 0.03 (incl. Chernobyl and Fukushima) confirmed in the OWID grapher CSV (ratio ~820). 'More than 100 times' holds under both estimates and their uncertainty; no other option defensible. Edits: marked the excerpt as two joined table rows with […] (it was presented as contiguous) and dropped the trailing empty (··) cell; corrected the mirror description (third-party, not author-circulated), added the DOI; fixed OWID dates (first published 2017, not 2020). Note: Markandya is a Lancet review of ExternE estimates, not a formal meta-analysis; kept as the underlying source OWID cites. Misconception reasonable but not survey-backed."
+  }
+}
